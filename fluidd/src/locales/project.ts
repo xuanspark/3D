@@ -4,7 +4,21 @@ import type { LocaleMessages } from 'vue-i18n'
 export const projectMessages: LocaleMessages = {
   en: {
     app: {
+      general: {
+        msg: { saved: 'Saved!' },
+        btn: { klippy_log: 'Download Klipper log', moonraker_log: 'Download Moonraker log' },
+        label: { part_fan: 'Part fan' }
+      },
+      mmu: { label: { guard: 'Guard' } },
+      peripherals: {
+        serial: 'Serial', usb: 'USB', video: 'Video', can: 'CAN',
+        device_path: 'Device path', path_by_id: 'Path by ID', path_by_hardware: 'Hardware path',
+        driver_name: 'Driver name', usb_location: 'USB location', protocol: 'Protocol',
+        class: 'Device class', device_name: 'Device name', libcamera_id: 'Libcamera ID'
+      },
       klippy: {
+        title: 'Klipper status',
+        original_message: 'Original diagnostic message',
         state: {
           startup: 'Connecting',
           ready: 'Ready',

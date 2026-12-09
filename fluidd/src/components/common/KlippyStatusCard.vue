@@ -1,6 +1,6 @@
 <template>
   <collapsable-card
-    :title="`Klippy: ${localizedState}`"
+    :title="`${$t('app.klippy.title')}: ${localizedState}`"
     icon="$error"
     icon-color="error"
   >
@@ -41,6 +41,13 @@
                 class="ma-0"
               >
                 <span class="text-pre-wrap">{{ localizedMessage }}</span>
+                <details
+                  v-if="showOriginalMessage"
+                  class="mt-2"
+                >
+                  <summary>{{ $t('app.klippy.original_message') }}</summary>
+                  <span class="text-pre-wrap">{{ klippyStateMessage }}</span>
+                </details>
               </v-alert>
             </v-col>
             <v-col
@@ -59,7 +66,7 @@
 <script lang="ts">
 import { Component, Mixins } from 'vue-property-decorator'
 import StateMixin from '@/mixins/state'
-import { getKlippyMessageKey, getKlippyStateKey } from '@/util/klippy-status'
+import { getKlippyStateKey, localizeKlippyMessage } from '@/util/klippy-status'
 
 @Component({})
 export default class KlippyStatusCard extends Mixins(StateMixin) {
@@ -70,9 +77,13 @@ export default class KlippyStatusCard extends Mixins(StateMixin) {
   }
 
   get localizedMessage(): string {
-    const key = getKlippyMessageKey(this.klippyStateMessage)
+    return localizeKlippyMessage(this.klippyStateMessage, this.$i18n.locale, (key, values) =>
+      this.$t(key, values).toString()
+    )
+  }
 
-    return key ? this.$t(key).toString() : this.klippyStateMessage
+  get showOriginalMessage(): boolean {
+    return this.$i18n.locale === 'zh-CN' && this.localizedMessage !== this.klippyStateMessage
   }
 }
 </script>

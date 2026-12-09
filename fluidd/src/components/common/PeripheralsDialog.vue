@@ -15,7 +15,7 @@
           :key="peripheralGroup.type"
         >
           <div>
-            {{ $filters.prettyCase(peripheralGroup.type) }}
+            {{ $t(`app.peripherals.${peripheralGroup.type}`) }}
             <v-chip
               small
               link
@@ -87,7 +87,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.device_path"
-                          label="device_path"
+                          :label="$t('app.peripherals.device_path')"
                           outlined
                           persistent-placeholder
                           dense
@@ -101,7 +101,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.path_by_id"
-                          label="path_by_id"
+                          :label="$t('app.peripherals.path_by_id')"
                           outlined
                           persistent-placeholder
                           dense
@@ -115,7 +115,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.path_by_hardware"
-                          label="path_by_hardware"
+                          :label="$t('app.peripherals.path_by_hardware')"
                           outlined
                           persistent-placeholder
                           dense
@@ -131,11 +131,11 @@
                   <v-simple-table dense>
                     <tbody>
                       <tr>
-                        <th>driver_name</th>
+                        <th>{{ $t('app.peripherals.driver_name') }}</th>
                         <td>{{ device.driver_name }}</td>
                       </tr>
                       <tr v-if="device.usb_location">
-                        <th>usb_location</th>
+                        <th>{{ $t('app.peripherals.usb_location') }}</th>
                         <td>{{ device.usb_location }}</td>
                       </tr>
                     </tbody>
@@ -166,23 +166,23 @@
                   <v-simple-table dense>
                     <tbody>
                       <tr>
-                        <th>usb_location</th>
+                        <th>{{ $t('app.peripherals.usb_location') }}</th>
                         <td>{{ device.usb_location }}</td>
                       </tr>
                       <tr v-if="device.manufacturer">
-                        <th>manufacturer</th>
+                        <th>{{ $t('app.system_info.label.manufacturer') }}</th>
                         <td>{{ device.manufacturer }}</td>
                       </tr>
                       <tr v-if="device.protocol">
-                        <th>protocol</th>
+                        <th>{{ $t('app.peripherals.protocol') }}</th>
                         <td>{{ device.protocol }}</td>
                       </tr>
                       <tr v-if="device.serial">
-                        <th>serial</th>
+                        <th>{{ $t('app.system_info.label.serial_number') }}</th>
                         <td>{{ device.serial }}</td>
                       </tr>
                       <tr v-if="device.class">
-                        <th>class</th>
+                        <th>{{ $t('app.peripherals.class') }}</th>
                         <td>{{
                           device.subclass ? `${device.class}, ${device.subclass}` : device.class
                         }}</td>
@@ -209,7 +209,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.device_path"
-                          label="device_path"
+                          :label="$t('app.peripherals.device_path')"
                           outlined
                           persistent-placeholder
                           dense
@@ -223,7 +223,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.path_by_id"
-                          label="path_by_id"
+                          :label="$t('app.peripherals.path_by_id')"
                           outlined
                           persistent-placeholder
                           dense
@@ -237,7 +237,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.path_by_hardware"
-                          label="path_by_hardware"
+                          :label="$t('app.peripherals.path_by_hardware')"
                           outlined
                           persistent-placeholder
                           dense
@@ -253,11 +253,11 @@
                   <v-simple-table dense>
                     <tbody>
                       <tr>
-                        <th>device_name</th>
+                        <th>{{ $t('app.peripherals.device_name') }}</th>
                         <td>{{ device.device_name }}</td>
                       </tr>
                       <tr v-if="device.usb_location">
-                        <th>usb_location</th>
+                        <th>{{ $t('app.peripherals.usb_location') }}</th>
                         <td>{{ device.usb_location }}</td>
                       </tr>
                       <tr
@@ -287,7 +287,7 @@
                       <v-col>
                         <app-text-field-with-copy
                           :value="device.libcamera_id"
-                          label="libcamera_id"
+                          :label="$t('app.peripherals.libcamera_id')"
                           outlined
                           persistent-placeholder
                           dense

@@ -83,7 +83,7 @@
       >
         $download
       </v-icon>
-      Klippy.log
+      {{ $t('app.general.btn.klippy_log') }}
     </app-btn>
 
     <app-btn
@@ -97,7 +97,7 @@
       >
         $download
       </v-icon>
-      Moonraker.log
+      {{ $t('app.general.btn.moonraker_log') }}
     </app-btn>
   </div>
 </template>

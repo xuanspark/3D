@@ -5,6 +5,7 @@ import { I18nLocales } from '@/dynamicImports'
 import { SupportedLocales } from '@/globals'
 import messages from '@/locales/en.yaml'
 import { projectMessages } from '@/locales/project'
+import { chineseMessages } from '@/locales/project-zh'
 
 Vue.use(VueI18n)
 
@@ -54,6 +55,9 @@ export const loadLocaleMessagesAsync = async (locale?: Locale | null) => {
       i18n.setLocaleMessage(resolvedLocale, await I18nLocales[resolvedLocale]())
       if (projectMessages[resolvedLocale]) {
         i18n.mergeLocaleMessage(resolvedLocale, projectMessages[resolvedLocale])
+      }
+      if (resolvedLocale === 'zh-CN') {
+        i18n.mergeLocaleMessage(resolvedLocale, chineseMessages)
       }
     } catch (error) {
       consola.error(`[i18n] failed to load locale "${resolvedLocale}"`, error)

@@ -22,7 +22,7 @@ export default defineConfig({
       manifest: {
         name: 'fluidd',
         short_name: 'fluidd',
-        description: 'The Klipper web interface for managing your 3d printer',
+        description: '用于管理三维打印机的 Klipper 网页控制界面',
         theme_color: '#2196F3',
         background_color: '#000000',
         icons: [
@@ -51,7 +51,7 @@ export default defineConfig({
         ],
         shortcuts: [
           {
-            name: 'Configuration',
+            name: '配置',
             url: '#/configure',
             icons: [
               {
@@ -62,7 +62,7 @@ export default defineConfig({
             ]
           },
           {
-            name: 'Settings',
+            name: '设置',
             url: '#/settings',
             icons: [
               {

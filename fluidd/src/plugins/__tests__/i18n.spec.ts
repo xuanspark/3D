@@ -1,4 +1,16 @@
+import englishMessages from '@/locales/en.yaml'
+import { chineseMessages } from '@/locales/project-zh'
 import i18n, { getStartingLocale, loadLocaleMessagesAsync } from '../i18n'
+
+const flattenMessages = (messages: object, prefix = ''): Record<string, string> => {
+  const result: Record<string, string> = {}
+  for (const [key, value] of Object.entries(messages)) {
+    const path = prefix ? `${prefix}.${key}` : key
+    if (typeof value === 'string') result[path] = value
+    else if (value && typeof value === 'object') Object.assign(result, flattenMessages(value, path))
+  }
+  return result
+}
 
 describe('getStartingLocale', () => {
   const originalLanguages = Object.getOwnPropertyDescriptor(
@@ -94,5 +106,27 @@ describe('project connection translations', () => {
     expect(i18n.t('app.klippy.state.ready')).toBe('Ready')
     await loadLocaleMessagesAsync('zh-CN')
     expect(i18n.t('app.klippy.state.ready')).toBe('已就绪')
+  })
+
+  it('covers every upstream English message without English fallback', async () => {
+    await loadLocaleMessagesAsync('zh-CN')
+    const missing = Object.keys(flattenMessages(englishMessages)).filter(
+      key => !i18n.te(key, 'zh-CN')
+    )
+    expect(missing).toEqual([])
+  })
+
+  it('preserves interpolation parameters and plural forms in supplementary translations', () => {
+    const original = flattenMessages(englishMessages)
+    const translations = flattenMessages(chineseMessages)
+    const mismatches = Object.entries(translations).filter(([key, value]) => {
+      if (!original[key]) return false
+      const parameters = (text: string) => (text.match(/%?\{\w+\}/g) ?? []).sort().join(',')
+      return (
+        parameters(original[key]) !== parameters(value) ||
+        original[key].split('|').length !== value.split('|').length
+      )
+    })
+    expect(mismatches).toEqual([])
   })
 })

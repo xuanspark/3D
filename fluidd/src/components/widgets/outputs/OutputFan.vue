@@ -12,7 +12,7 @@
       @submit="handleChange"
     >
       <template #label>
-        <span class="text-pre-wrap">{{ fan.prettyName }}</span>
+        <span class="text-pre-wrap">{{ localizedName }}</span>
         <small
           v-if="rpm"
           class="ml-1"
@@ -28,7 +28,7 @@
       :class="{ 'text--disabled': !klippyReady || fan.disconnected }"
     >
       <div class="text-body-1">
-        {{ fan.prettyName }}
+        {{ localizedName }}
       </div>
       <div class="ml-auto">
         <small
@@ -53,6 +53,10 @@ import { encodeGcodeParamValue } from '@/util/gcode-helpers'
 export default class OutputFan extends Mixins(StateMixin, BrowserMixin) {
   @Prop({ type: Object, required: true })
   readonly fan!: Fan
+
+  get localizedName() {
+    return this.fan.type === 'fan' ? this.$t('app.general.label.part_fan') : this.fan.prettyName
+  }
 
   get prettyValue() {
     return this.value === 0 ? this.$t('app.general.label.off') : `${this.value} %`

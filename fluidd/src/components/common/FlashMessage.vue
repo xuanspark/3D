@@ -8,7 +8,7 @@
     top
     centered
   >
-    <span class="text-pre-wrap">{{ text }}</span>
+    <span class="text-pre-wrap">{{ text || $t('app.general.msg.saved') }}</span>
 
     <template #action="{ attrs }">
       <app-btn
@@ -35,7 +35,7 @@ export default class FlashMessage extends Vue {
   @Prop({ type: String, default: 'dark' })
   readonly type!: FlashMessageTypes
 
-  @Prop({ type: String, default: 'Saved!' })
+  @Prop({ type: String, default: '' })
   readonly text!: string
 
   @Prop({ type: Number, default: 1500 })

@@ -117,7 +117,7 @@
       class="small-text-color"
       font-size="12px"
     >
-      FLOW
+      {{ $t('app.mmu.label.flow') }}
     </text>
     <text
       x="70"
@@ -126,7 +126,7 @@
       class="small-text-color"
       font-size="12px"
     >
-      GUARD
+      {{ $t('app.mmu.label.guard') }}
     </text>
     <text
       v-if="flowguardActive && !flowguardTrigger"
