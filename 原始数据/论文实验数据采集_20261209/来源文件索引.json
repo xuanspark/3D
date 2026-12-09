@@ -1,0 +1,41 @@
+{
+  "主摘录文件": "D:\\Desktop\\论文\\3D\\md\\基于STM32的3D打印机控制系统设计与实现-修改.docx",
+  "原文件": [
+    {
+      "path": "D:\\Desktop\\论文\\3D\\md\\3D打印FDM技术研究-论文-2版.docx",
+      "sha256": "5423c5e1df1dbb47c75a16a58f59ddf761e33fb3ca54342ccce03afdde7b971a",
+      "size": 1530264,
+      "mtime_ns": 1792822162229464800,
+      "paragraph_count": 292
+    },
+    {
+      "path": "D:\\Desktop\\论文\\3D\\md\\基于STM32的3D打印机控制系统设计与实现-1稿-修改.docx",
+      "sha256": "af6d0da0fa8cd4c54d8db234cc5d6f0c2eb2151d2641eb10e9e8bf312564cc87",
+      "size": 2558706,
+      "mtime_ns": 1796743848592092600,
+      "paragraph_count": 770
+    },
+    {
+      "path": "D:\\Desktop\\论文\\3D\\md\\基于STM32的3D打印机控制系统设计与实现-1稿.docx",
+      "sha256": "d2061e40df0f5595928693820d57dda3b54429efa18f97f8ddbc8ce71b5016bc",
+      "size": 2881064,
+      "mtime_ns": 1794893004645270400,
+      "paragraph_count": 746
+    },
+    {
+      "path": "D:\\Desktop\\论文\\3D\\md\\基于STM32的3D打印机控制系统设计与实现-修改.docx",
+      "sha256": "46f0739b791cb8cf64069359d272001d0a36634f8a366f9ee95def1c7ae79832",
+      "size": 2444840,
+      "mtime_ns": 1796800805067360100,
+      "paragraph_count": 688
+    },
+    {
+      "path": "D:\\Desktop\\论文\\3D\\md\\基于STM32的3D打印机控制系统设计与实现－张胜兰修改稿(1).docx",
+      "sha256": "15dc953f22ec05eb2e8d383cf41b964aa12cedc6d081764b23ea0f3a5e1cf08a",
+      "size": 30873,
+      "mtime_ns": 1790957945453139900,
+      "paragraph_count": 267
+    }
+  ],
+  "说明": "原稿只读，未按文件名推定最终论文版本；P编号包含表格段落"
+}
