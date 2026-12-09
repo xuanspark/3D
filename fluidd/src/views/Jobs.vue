@@ -1,0 +1,40 @@
+<template>
+  <v-row :dense="$vuetify.breakpoint.smAndDown">
+    <v-col
+      cols="12"
+      :lg="hasQueuedJobs ? 8 : undefined"
+    >
+      <jobs-card fullscreen />
+    </v-col>
+    <v-col
+      v-if="hasQueuedJobs"
+      cols="12"
+      lg="4"
+    >
+      <job-queue-card fullscreen />
+    </v-col>
+  </v-row>
+</template>
+
+<script lang="ts">
+import { Component, Mixins } from 'vue-property-decorator'
+import JobQueueCard from '@/components/widgets/job-queue/JobQueueCard.vue'
+import JobsCard from '@/components/widgets/jobs/JobsCard.vue'
+import StateMixin from '@/mixins/state'
+
+@Component({
+  components: {
+    JobsCard,
+    JobQueueCard
+  }
+})
+export default class Jobs extends Mixins(StateMixin) {
+  get supportsJobQueue(): boolean {
+    return this.$typedGetters['server/componentSupport']('job_queue')
+  }
+
+  get hasQueuedJobs() {
+    return this.supportsJobQueue && this.$typedState.jobQueue.queuedJobs.length > 0
+  }
+}
+</script>

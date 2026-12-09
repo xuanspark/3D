@@ -1,0 +1,53 @@
+<template>
+  <collapsable-card
+    :title="$t('app.system_info.label.system_utilization')"
+    icon="$chart"
+  >
+    <v-card-text>
+      <v-row>
+        <system-load-chart />
+        <klipper-load-chart />
+        <moonraker-load-chart />
+        <system-memory-chart />
+        <mcu-load-chart
+          v-for="mcu in mcus"
+          :key="mcu.key"
+          :mcu="mcu"
+        />
+      </v-row>
+    </v-card-text>
+  </collapsable-card>
+</template>
+
+<script lang="ts">
+import { Component, Vue } from 'vue-property-decorator'
+import type { MCU } from '@/store/printer/types'
+import KlipperLoadChart from './KlipperLoadChart.vue'
+import McuLoadChart from './McuLoadChart.vue'
+import MoonrakerLoadChart from './MoonrakerLoadChart.vue'
+import SystemLoadChart from './SystemLoadChart.vue'
+import SystemMemoryChart from './SystemMemoryChart.vue'
+
+@Component({
+  components: {
+    SystemLoadChart,
+    SystemMemoryChart,
+    KlipperLoadChart,
+    MoonrakerLoadChart,
+    McuLoadChart
+  }
+})
+export default class SystemUsageCard extends Vue {
+  get procStats(): Moonraker.ProcStats.MoonrakerStats[] {
+    return this.$typedState.server.moonraker_stats
+  }
+
+  get systemStats(): Klipper.SystemStatsState {
+    return this.$typedState.printer.printer.system_stats
+  }
+
+  get mcus(): MCU[] {
+    return this.$typedGetters['printer/getMcus']
+  }
+}
+</script>

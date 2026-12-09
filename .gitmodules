@@ -1,9 +1,0 @@
-[submodule "klipper"]
-	path = klipper
-	url = https://github.com/Klipper3d/klipper.git
-[submodule "moonraker"]
-	path = moonraker
-	url = https://github.com/Arksine/moonraker.git
-[submodule "fluidd"]
-	path = fluidd
-	url = https://github.com/fluidd-core/fluidd.git
