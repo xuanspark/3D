@@ -1,6 +1,7 @@
 import Vue from 'vue'
 import Vuetify from 'vuetify/lib'
 import { Ripple } from 'vuetify/lib/directives'
+import chinese from 'vuetify/lib/locale/zh-Hans'
 import colors from 'vuetify/lib/util/colors'
 import type { VuetifyLocale } from 'vuetify/types/services/lang'
 import { Icons } from '@/globals'
@@ -39,6 +40,10 @@ Vue.use(Vuetify, {
 })
 
 const vuetify = new Vuetify({
+  lang: {
+    locales: { 'zh-CN': chinese },
+    current: 'zh-CN'
+  },
   breakpoint: {
     mobileBreakpoint: 'xs'
   },

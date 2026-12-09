@@ -37,10 +37,8 @@ export const actions = {
     dispatch('onThemeChange', state.uiSettings.theme)
     dispatch('onThemeChange', state.uiSettings.theme)
 
-    // Set the correct language.
-    if (payload.general && payload.general.locale) {
-      dispatch('onLocaleChange', payload.general.locale)
-    }
+    // 新实例尚未保存语言时，也同步正文和组件库语言，避免表格回退到英文。
+    await dispatch('onLocaleChange', payload.general?.locale || state.uiSettings.general.locale)
   },
 
   async onThemeChange(_, payload: ThemeConfig) {

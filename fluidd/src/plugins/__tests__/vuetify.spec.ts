@@ -39,4 +39,11 @@ describe('loadVuetifyLocaleAsync', () => {
 
     expect(lang.locales.fr).toBe(messages)
   })
+
+  it('translates empty table and pagination messages', async () => {
+    await loadVuetifyLocaleAsync('zh-CN')
+
+    expect(lang.t('$vuetify.noDataText')).toBe('没有数据')
+    expect(lang.t('$vuetify.dataTable.itemsPerPageText')).toBe('每页数目：')
+  })
 })

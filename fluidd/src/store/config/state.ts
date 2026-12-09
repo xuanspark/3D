@@ -17,7 +17,7 @@ export const createState = (): ConfigState => {
     uiSettings: {
       general: {
         instanceName: Globals.APP_NAME,
-        locale: 'en',
+        locale: 'zh-CN',
         chartVisible: true,
         chartSmoothingWindow: 0,
         hideTempWaits: true,
