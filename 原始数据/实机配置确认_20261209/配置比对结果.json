@@ -1,0 +1,40 @@
+{
+  "source_attachment": "C:\\Users\\ikun\\.codex\\attachments\\69e45539-f7dc-4066-bcc6-5fb1cbb209e2\\已粘贴的文本.txt",
+  "archived_file": "用户提供的实机配置.cfg",
+  "source_sha256": "efc8c484b01d5374e2ba3d0a4159ad04d14dd6278f56711a10e6d705282193c0",
+  "source_size_bytes": 19995,
+  "snapshot_relative_path": "原始数据/当前设备核对_20261209/配置快照/printer.cfg",
+  "snapshot_sha256": "e24eef8cab8593c50c0c2d2f957aa88cd36013b88a98df42c133491b416215da",
+  "snapshot_size_bytes": 19491,
+  "comparison": {
+    "byte_identical": false,
+    "line_content_identical": true,
+    "line_count": 505,
+    "source_crlf_count": 504,
+    "snapshot_crlf_count": 0,
+    "only_difference_is_cr_before_lf": true
+  },
+  "parser_relative_path": "原始数据/工程资料_20261209/raw/runtime_source/klipper/klippy/configfile.py",
+  "parser_sha256": "c4049b906b5341ad492105901515c6d9a4504d980098f9ce346df48388c53cf4",
+  "effective_pid": {
+    "extruder": {
+      "pid_kp": 30.078,
+      "pid_ki": 1.18,
+      "pid_kd": 191.745
+    },
+    "heater_bed": {
+      "pid_kp": 74.294,
+      "pid_ki": 0.839,
+      "pid_kd": 1643.756
+    }
+  },
+  "effective_pid_matches_online_snapshot": true,
+  "effective_can_uuid": "e6c770aa342b",
+  "motor_steps_per_mm": {
+    "xy_motor_equivalent": 80.0,
+    "z_each_motor": 400.0,
+    "extruder": 370.39694978111856,
+    "extra_extruder": 400.0
+  },
+  "remote_queries_executed_this_turn": false
+}
