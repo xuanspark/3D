@@ -1,0 +1,111 @@
+{
+  "source_path": "F:\\Downlaods\\print-history-天工开物.csv",
+  "source_size_bytes": 180973,
+  "source_sha256": "737a1637dd971a9494abdb70e2633b17dca0cf5b79f980815bf9b6905ec17937",
+  "decoding": "gb18030",
+  "source_statement": "用户确认本CSV才是系统导出数据，前一份XLSX属于其他测试",
+  "source_statement_date": "2026-12-09",
+  "collection_time": "2026-12-09T22:00:37.360619+08:00",
+  "headers": [
+    "名称",
+    "状态",
+    "开始时间",
+    "结束时间",
+    "总耗时",
+    "修改时间",
+    "文件大小"
+  ],
+  "record_count": 1327,
+  "by_status": {
+    "cancelled": {
+      "count": 34,
+      "listed_duration_seconds": 102180.0,
+      "listed_duration_hours": 28.383333333333333
+    },
+    "complete": {
+      "count": 1200,
+      "listed_duration_seconds": 3535800.0,
+      "listed_duration_hours": 982.1666666666666
+    },
+    "error": {
+      "count": 22,
+      "listed_duration_seconds": 68160.0,
+      "listed_duration_hours": 18.933333333333334
+    },
+    "paused": {
+      "count": 24,
+      "listed_duration_seconds": 68520.0,
+      "listed_duration_hours": 19.033333333333335
+    },
+    "printing": {
+      "count": 42,
+      "listed_duration_seconds": 133020.0,
+      "listed_duration_hours": 36.95
+    },
+    "standby": {
+      "count": 5,
+      "listed_duration_seconds": 15060.0,
+      "listed_duration_hours": 4.183333333333334
+    }
+  },
+  "earliest_start": "2026-07-15 08:00:00",
+  "latest_end": "2026-11-15 23:53:00",
+  "timezone_in_source": null,
+  "machine_id_in_source": null,
+  "duration_unit_in_header": null,
+  "duration_unit_basis": "按秒解释并逐行与结束减开始核对",
+  "duration_vs_interval_max_absolute_difference_s": 0.0,
+  "negative_interval_count": 0,
+  "full_duplicate_count": 0,
+  "duplicate_start_count": 0,
+  "ordered_by_start": true,
+  "overlap": {
+    "pair_count": 0,
+    "example_source_lines": []
+  },
+  "completed_overlap": {
+    "pair_count": 0,
+    "example_source_lines": []
+  },
+  "total_listed_duration_h": 1089.65,
+  "completed_listed_duration_h": 982.1666666666666,
+  "longest_task": {
+    "source_line": 1264,
+    "name": "桌面理线器_1263_0.24mm_PLA_Generic Klipper Printer_2h03m.gcode",
+    "status": "printing",
+    "start": "2026-11-10 13:19:00",
+    "end": "2026-11-10 15:22:00",
+    "duration": 7380.0,
+    "modified": "2026-11-10 12:29:00",
+    "size": 19486038
+  },
+  "longest_completed_task": {
+    "source_line": 277,
+    "name": "摄像头支架_0276_0.24mm_PETG_Generic Klipper Printer_1h58m.gcode",
+    "status": "complete",
+    "start": "2026-08-09 16:03:00",
+    "end": "2026-08-09 18:01:00",
+    "duration": 7080.0,
+    "modified": "2026-08-09 14:22:00",
+    "size": 7360165
+  },
+  "minimum_duration_s": 2400.0,
+  "maximum_duration_s": 7380.0,
+  "gap_count": 1326,
+  "positive_gap_count": 1326,
+  "maximum_gap_s": 202140.0,
+  "zero_gap_count": 0,
+  "longest_covered_interval": {
+    "start": "2026-11-10 13:19:00",
+    "end": "2026-11-10 15:22:00",
+    "hours": 2.05
+  },
+  "nonterminal_status_count": 71,
+  "old_csv": {
+    "sha256": "a59061fda994204afa40fce3b75278d7a3f78ceaf3699e57acf8f1aa0129e5d1",
+    "row_count": 1200,
+    "exact_row_match_count": 0,
+    "same_bytes": false
+  },
+  "scope_note": "任务完成数量和累计记录耗时与单机连续运行、1200条G-code通信压力测试分别表述。"
+}

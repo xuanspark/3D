@@ -64,7 +64,13 @@
     "step_dir_en_waveform_test": false,
     "communication_rtt_special_test": false,
     "temperature_full_sequence_available": false,
-    "completion_evidence_type": "用户说明仅有完成截图；文件位置尚未提供",
+    "completion_evidence_type": "已有用户确认的系统打印历史CSV；此前提到的完成截图尚未提供",
+    "completion_history_report": "../系统打印历史_20261209/系统打印历史核对说明.md",
+    "completion_history_sha256": "737a1637dd971a9494abdb70e2633b17dca0cf5b79f980815bf9b6905ec17937",
+    "completion_history_task_count": 1327,
+    "completion_history_completed_task_count": 1200,
+    "completion_history_completed_duration_h": 982.1666666666666,
+    "completion_history_scope": "累计打印任务历史，不等同于连续36 h专项或1200条G-code指令收发记录",
     "completion_screenshot_files": []
   },
   "previous_submission_fields": {
