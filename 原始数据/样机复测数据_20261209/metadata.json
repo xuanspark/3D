@@ -46,10 +46,7 @@
   "reference_metrics": {
     "hotend_rise_time_s": 85,
     "bed_rise_time_s": 340,
-    "communication_rtt_ms": 12,
-    "protection_latency_ms": 45,
-    "command_count": 1200,
-    "runtime_hours": 36
+    "protection_latency_ms": 45
   },
   "measurement_methods": {
     "motion_homing_cube": "游标卡尺人工读数",
@@ -70,10 +67,15 @@
     "completion_history_task_count": 1327,
     "completion_history_completed_task_count": 1200,
     "completion_history_completed_duration_h": 982.1666666666666,
-    "completion_history_scope": "累计打印任务历史，不等同于连续36 h专项或1200条G-code指令收发记录",
+    "runtime_validation_title": "历史打印任务运行情况分析",
+    "current_statement_reference": "../论文关键口径统一_20261209.md",
+    "completion_history_scope": "采用1327条任务中1200条完成及累计耗时；不认定连续36 h、1200条G-code指令全部执行或全程无故障",
     "completion_screenshot_files": []
   },
   "previous_submission_fields": {
+    "communication_rtt_ms": 12,
+    "command_count": 1200,
+    "runtime_hours": 36,
     "mcu": "STM32F405 / STM32F446",
     "architecture": "STM32下位机 + 通信服务 + Vue前端",
     "firmware_version": "自研固件",
@@ -83,6 +85,7 @@
     "note": "保留原提交字段；测试配置以用户最新确认及当前实机归档为准，不据此改动测量读数"
   },
   "runtime_statement": {
+    "usage": "历史提交说明，论文当前采用历史打印任务运行情况分析，不作为连续运行结论",
     "reported_mode": "连续",
     "reported_duration": "大于36 h",
     "listed_tasks_total_hours": 36
