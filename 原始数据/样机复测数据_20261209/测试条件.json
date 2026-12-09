@@ -1,11 +1,20 @@
 {
   "motion": {
     "repeatability_definition": "各组测量值相对于本组均值的最大绝对偏差",
-    "homing_search_speed_mm_s": 30,
-    "homing_retract_mm": 2,
-    "homing_second_speed_mm_s": 5
+    "measurement_method": "游标卡尺人工读数",
+    "instrument_model": null,
+    "instrument_range_mm": null,
+    "instrument_resolution_mm": null,
+    "xy_homing_search_speed_mm_s": 40,
+    "xy_homing_retract_mm": 5,
+    "xy_homing_second_speed_mm_s": 5,
+    "z_homing_search_speed_mm_s": 5,
+    "z_homing_retract_mm": 5,
+    "z_homing_second_speed_mm_s": 2
   },
   "step_timing": {
+    "included_in_project_scope": false,
+    "status": "用户说明本项目不涉及；以下为早期提交字段，保留但不作为已完成波形测试",
     "step_angle_deg": 1.8,
     "microsteps": 16,
     "belt_pitch_mm": 2,
@@ -19,29 +28,50 @@
     "enable_setup_us": 100
   },
   "temperature": {
-    "hotend_pid": {"kp":22.20,"ki":1.08,"kd":114.00},
-    "bed_pid": {"kp":145.00,"ki":3.20,"kd":285.00},
+    "hotend_pid": {"kp":30.078,"ki":1.180,"kd":191.745},
+    "bed_pid": {"kp":74.294,"ki":0.839,"kd":1643.756},
+    "report_interval_s": 0.3,
+    "full_sequence_status": "原始完整文件丢失，以选取的时间点为准",
     "steady_time_zero": "两路进入稳态后开始计时",
     "fan_on_min": 10,
     "fan_off_min": 20,
     "fan_on_pct": 100
   },
   "protection": {
-    "overtemperature_threshold_c": 275,
+    "configured_hotend_max_temp_c": 400,
+    "code_test_injection_temperature_c": null,
+    "result_origin": "代码测试（用户说明）",
     "timing_start": "故障事件触发",
     "timing_end": "加热输出关断",
-    "detector_design": "独立故障检测任务",
+    "detector_design": "当前Klipper实现；未确认早期独立故障检测任务表述对应的具体代码路径",
     "detector_period_ms": null,
     "instrument_model": null,
-    "observation_point": null
+    "observation_point": "MOS输出（用户说明）",
+    "synchronized_physical_timing_record": null
   },
   "communication": {
-    "baudrate": 115200,
-    "state_update_hz": 5,
-    "queue_depth_frames": 16,
+    "transport": "CAN",
+    "can_bitrate_bps": 1000000,
+    "baudrate": null,
+    "state_update_hz": null,
+    "queue_depth_frames": null,
+    "rtt_special_test_in_scope": false,
     "stress_test_command_count": 1200,
     "timestamp_origin": null,
     "timing_layer": null
+  },
+  "previous_submission_fields": {
+    "homing_search_speed_mm_s": 30,
+    "homing_retract_mm": 2,
+    "homing_second_speed_mm_s": 5,
+    "hotend_pid": {"kp":22.20,"ki":1.08,"kd":114.00},
+    "bed_pid": {"kp":145.00,"ki":3.20,"kd":285.00},
+    "overtemperature_threshold_c": 275,
+    "detector_design": "独立故障检测任务",
+    "baudrate": 115200,
+    "state_update_hz": 5,
+    "queue_depth_frames": 16,
+    "note": "保留早期提交内容；不再作为本次实机测试条件，原始数值表不改动"
   },
   "cube": {
     "nominal_mm": [20,20,20],

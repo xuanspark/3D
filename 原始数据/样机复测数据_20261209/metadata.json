@@ -10,20 +10,24 @@
     "source": "用户明确回复复测对应192.168.2.3",
     "date": "2026-12-09",
     "current_device_metadata": "../当前设备核对_20261209/当前设备元信息.json",
-    "test_time_firmware_and_config_match": null
+    "test_time_firmware_and_config_match": true,
+    "match_source": "用户确认当时就是以现在的配置测试；依据当前归档关联版本，未重新读取测试当时的日志"
   },
   "input_method": "用户提交的样机复测结果及来源说明",
   "hardware": {
     "kinematics": "corexy",
     "board": "STM32 主控板",
-    "mcu": "STM32F405 / STM32F446",
-    "driver_model": "步进电机驱动器"
+    "mcu": "STM32F446VET6",
+    "driver_model": "X/Y配置TMC2209；Z/E型号未提供"
   },
   "software": {
-    "architecture": "STM32下位机 + 通信服务 + Vue前端",
-    "firmware_version": "自研固件",
-    "git_commit": "",
-    "config_hash": ""
+    "architecture": "Klipper + Moonraker + Fluidd",
+    "firmware_version": "v0.13.0-768-gad425fc2",
+    "git_commit": "ad425fc22e01ca05db4852a81dfa9dab17373ff8",
+    "config_hash": "e24eef8cab8593c50c0c2d2f957aa88cd36013b88a98df42c133491b416215da",
+    "config_hash_algorithm": "SHA256",
+    "config_path": "/home/klipper/printer_data/config/printer.cfg",
+    "version_association_source": "用户确认测试采用当前配置，版本取同日在线归档"
   },
   "reference_software": {
     "fluidd": "v1.37.7",
@@ -33,7 +37,9 @@
     "ambient_temperature_c": 21.5,
     "hotend_target_c": 200,
     "bed_target_c": 60,
-    "sample_interval_s": 0.2,
+    "sample_interval_s": null,
+    "temperature_report_interval_s": 0.3,
+    "temperature_recording": "仅保留提交的选点；完整采样文件已丢失，不能视为等间隔原始序列",
     "displacement_resolution_mm": 0.01,
     "steady_observation_min": 30
   },
@@ -44,6 +50,31 @@
     "protection_latency_ms": 45,
     "command_count": 1200,
     "runtime_hours": 36
+  },
+  "measurement_methods": {
+    "motion_homing_cube": "游标卡尺人工读数",
+    "caliper_model": null,
+    "caliper_range_mm": null,
+    "caliper_instrument_resolution_mm": null,
+    "protection_latency_origin": "code_test",
+    "protection_observation_point": "MOS输出（用户说明）",
+    "protection_physical_timing_independently_verified": false
+  },
+  "scope": {
+    "step_dir_en_waveform_test": false,
+    "communication_rtt_special_test": false,
+    "temperature_full_sequence_available": false,
+    "completion_evidence_type": "用户说明仅有完成截图；文件位置尚未提供",
+    "completion_screenshot_files": []
+  },
+  "previous_submission_fields": {
+    "mcu": "STM32F405 / STM32F446",
+    "architecture": "STM32下位机 + 通信服务 + Vue前端",
+    "firmware_version": "自研固件",
+    "git_commit": "",
+    "config_hash": "",
+    "sample_interval_s": 0.2,
+    "note": "保留原提交字段；测试配置以用户最新确认及当前实机归档为准，不据此改动测量读数"
   },
   "runtime_statement": {
     "reported_mode": "连续",
