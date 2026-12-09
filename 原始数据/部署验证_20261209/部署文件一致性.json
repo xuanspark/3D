@@ -1,0 +1,35 @@
+{
+  "static_files_checked": 256,
+  "backend_files_checked": 4,
+  "backend_details": [
+    {
+      "file": "klipper/klippy/klippy.py",
+      "archive_sha256_match": true,
+      "git_content_match_after_line_endings": true,
+      "export_line_ending": "CRLF",
+      "git_line_ending": "LF"
+    },
+    {
+      "file": "klipper/klippy/extras/heaters.py",
+      "archive_sha256_match": true,
+      "git_content_match_after_line_endings": true,
+      "export_line_ending": "CRLF",
+      "git_line_ending": "LF"
+    },
+    {
+      "file": "moonraker/moonraker/server.py",
+      "archive_sha256_match": true,
+      "git_content_match_after_line_endings": true,
+      "export_line_ending": "CRLF",
+      "git_line_ending": "LF"
+    },
+    {
+      "file": "moonraker/moonraker/components/machine.py",
+      "archive_sha256_match": true,
+      "git_content_match_after_line_endings": true,
+      "export_line_ending": "CRLF",
+      "git_line_ending": "LF"
+    }
+  ],
+  "mismatches": []
+}

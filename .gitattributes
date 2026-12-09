@@ -3,3 +3,5 @@
 *.zip binary
 *.docx binary
 *.png binary
+# 虚拟机部署脚本及配置统一使用Linux换行
+/deploy/** text eol=lf
