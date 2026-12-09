@@ -4,6 +4,7 @@ import VueI18n, { type Locale } from 'vue-i18n'
 import { I18nLocales } from '@/dynamicImports'
 import { SupportedLocales } from '@/globals'
 import messages from '@/locales/en.yaml'
+import { projectMessages } from '@/locales/project'
 
 Vue.use(VueI18n)
 
@@ -43,6 +44,7 @@ const i18n = new VueI18n({
 
 // Pre apply the en language for fallback.
 i18n.setLocaleMessage('en', messages)
+i18n.mergeLocaleMessage('en', projectMessages.en)
 
 export const loadLocaleMessagesAsync = async (locale?: Locale | null) => {
   const resolvedLocale = locale ?? getStartingLocale()
@@ -50,6 +52,9 @@ export const loadLocaleMessagesAsync = async (locale?: Locale | null) => {
   if (!i18n.availableLocales.includes(resolvedLocale)) {
     try {
       i18n.setLocaleMessage(resolvedLocale, await I18nLocales[resolvedLocale]())
+      if (projectMessages[resolvedLocale]) {
+        i18n.mergeLocaleMessage(resolvedLocale, projectMessages[resolvedLocale])
+      }
     } catch (error) {
       consola.error(`[i18n] failed to load locale "${resolvedLocale}"`, error)
 

@@ -1,0 +1,17 @@
+[Unit]
+Description=Moonraker API Server for 3D project
+After=network-online.target klipper.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=klipper
+SupplementaryGroups=moonraker-admin
+WorkingDirectory=/opt/3d/source/moonraker
+Environment=PYTHONPATH=/opt/3d/source/moonraker
+ExecStart=/opt/3d/venvs/moonraker/bin/python -m moonraker -d /home/klipper/printer_data
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

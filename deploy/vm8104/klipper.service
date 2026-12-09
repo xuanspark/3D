@@ -1,0 +1,15 @@
+[Unit]
+Description=Klipper host for 3D project
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=klipper
+WorkingDirectory=/opt/3d/source/klipper
+ExecStart=/opt/3d/venvs/klipper/bin/python /opt/3d/source/klipper/klippy/klippy.py /home/klipper/printer_data/config/printer.cfg -l /home/klipper/printer_data/logs/klippy.log -a /home/klipper/printer_data/comms/klippy.sock
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

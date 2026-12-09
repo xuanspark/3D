@@ -1,4 +1,4 @@
-import { getStartingLocale } from '../i18n'
+import i18n, { getStartingLocale, loadLocaleMessagesAsync } from '../i18n'
 
 describe('getStartingLocale', () => {
   const originalLanguages = Object.getOwnPropertyDescriptor(
@@ -68,4 +68,31 @@ describe('getStartingLocale', () => {
       expect(getStartingLocale()).toBe('en')
     }
   )
+})
+
+describe('project connection translations', () => {
+  afterEach(async () => {
+    await loadLocaleMessagesAsync('en')
+  })
+
+  it('loads Chinese connection messages and keeps upstream translations', async () => {
+    await loadLocaleMessagesAsync('zh-CN')
+
+    expect(i18n.t('app.socket.msg.retrying_in', { seconds: 5 })).toBe(
+      '暂时无法连接通信服务，将在 5 秒后重试。'
+    )
+    expect(i18n.t('app.general.btn.socket_retry_now')).toBe('立即重试')
+    expect(i18n.t('app.general.btn.socket_reconnect')).toBe('重新连接')
+    expect(i18n.t('app.klippy.msg.startup')).toBe(
+      '打印机未就绪，Klipper 正在尝试连接，请稍后重试。'
+    )
+  })
+
+  it('preserves translations across locale switches', async () => {
+    await loadLocaleMessagesAsync('zh-CN')
+    await loadLocaleMessagesAsync('en')
+    expect(i18n.t('app.klippy.state.ready')).toBe('Ready')
+    await loadLocaleMessagesAsync('zh-CN')
+    expect(i18n.t('app.klippy.state.ready')).toBe('已就绪')
+  })
 })

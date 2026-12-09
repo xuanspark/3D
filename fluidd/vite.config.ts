@@ -83,17 +83,22 @@ export default defineConfig({
     vue(),
     version(),
     yaml(),
-    checker({
-      enableBuild: false,
-      vueTsc: {
-        tsconfigPath: path.resolve(import.meta.dirname, './tsconfig.app.json')
-      },
-      oxlint: true,
-      eslint: {
-        lintCommand: 'eslint .',
-        useFlatConfig: true
-      }
-    }),
+    // 单测使用独立检查命令，避免启动开发服务器的后台检查进程。
+    ...(process.env.VITEST
+      ? []
+      : [
+          checker({
+            enableBuild: false,
+            vueTsc: {
+              tsconfigPath: path.resolve(import.meta.dirname, './tsconfig.app.json')
+            },
+            oxlint: true,
+            eslint: {
+              lintCommand: 'eslint .',
+              useFlatConfig: true
+            }
+          })
+        ]),
     Components({
       dts: true,
       dirs: ['src/components/common', 'src/components/layout', 'src/components/ui'],

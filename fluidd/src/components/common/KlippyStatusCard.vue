@@ -1,6 +1,6 @@
 <template>
   <collapsable-card
-    :title="`Klippy: ${klippyState}`"
+    :title="`Klippy: ${localizedState}`"
     icon="$error"
     icon-color="error"
   >
@@ -40,7 +40,7 @@
                 type="error"
                 class="ma-0"
               >
-                <span class="text-pre-wrap">{{ klippyStateMessage }}</span>
+                <span class="text-pre-wrap">{{ localizedMessage }}</span>
               </v-alert>
             </v-col>
             <v-col
@@ -59,7 +59,20 @@
 <script lang="ts">
 import { Component, Mixins } from 'vue-property-decorator'
 import StateMixin from '@/mixins/state'
+import { getKlippyMessageKey, getKlippyStateKey } from '@/util/klippy-status'
 
 @Component({})
-export default class KlippyStatusCard extends Mixins(StateMixin) {}
+export default class KlippyStatusCard extends Mixins(StateMixin) {
+  get localizedState(): string {
+    const key = getKlippyStateKey(this.klippyState)
+
+    return key ? this.$t(key).toString() : this.klippyState
+  }
+
+  get localizedMessage(): string {
+    const key = getKlippyMessageKey(this.klippyStateMessage)
+
+    return key ? this.$t(key).toString() : this.klippyStateMessage
+  }
+}
 </script>
