@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-09T17:43:40.158331+08:00",
+  "source_import_commit": "67a19f378407b75c0c93f92da6feaa6b9f37121d",
+  "projects": [
+    {
+      "directory": "klipper",
+      "upstream_commit": "f7e0207c4e82c1961476874aad070b1dfc76667e",
+      "tree": "2e1eabcbd50b27879be60a698ffd6c2431dbd4d9",
+      "files": 2332,
+      "executable_files": 77,
+      "symlinks": 0
+    },
+    {
+      "directory": "moonraker",
+      "upstream_commit": "73e8d797660c157ba5740820bef4238c5537e731",
+      "tree": "1917088ce5c9daa5df7735ea270e11b6afcaf52a",
+      "files": 181,
+      "executable_files": 16,
+      "symlinks": 0
+    },
+    {
+      "directory": "fluidd",
+      "upstream_commit": "1e80a700290cb2dabce1dcc49b3e434c0e38b319",
+      "tree": "b13d9cc4cc7ccb47f90742dcafe8c6b462424518",
+      "files": 899,
+      "executable_files": 2,
+      "symlinks": 2
+    }
+  ],
+  "worktree_bytes_unchanged": true,
+  "submodule_entries": 0,
+  "ordinary_local_clone_without_submodules": "passed",
+  "source_history_backups": ".git/source-repository-backups/20261209/",
+  "functional_build_tests": "not_run_source_content_unchanged"
+}
