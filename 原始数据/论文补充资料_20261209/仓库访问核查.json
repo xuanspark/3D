@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://github.com/xuanspark/3D",
+    "检查时间北京时间": "2026-12-09T17:35:20.610273+08:00",
+    "认证": "未提供认证头",
+    "HTTP状态": 200,
+    "最终地址": "https://github.com/xuanspark/3D",
+    "字节数": 219061,
+    "SHA256": "53a0f61a65061f6d23cd3450b0105734485f05df910e815afd7d8495c815902c",
+    "包含仓库标题": true
+  },
+  {
+    "url": "https://api.github.com/repos/xuanspark/3D",
+    "检查时间北京时间": "2026-12-09T17:35:22.212182+08:00",
+    "认证": "未提供认证头",
+    "HTTP状态": 403,
+    "错误响应": "{\"message\":\"API rate limit exceeded for 13.115.131.102. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n"
+  }
+]

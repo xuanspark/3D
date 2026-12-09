@@ -1,0 +1,26 @@
+真实通信日志摘录
+各片段来自不同历史时刻，不是本轮发送，也不组成完整测试；二进制解码文本不等于线上 ASCII。
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-23；行号：6710；层级：Moonraker 到 Klippy 本机 API
+Received 10502.041947: b'{"id":139664217609248,"method":"gcode/script","params":{"script":"G28 X"}}'
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-23；行号：6807；层级：主机到 MCU 二进制解码
+Sent 92 10502.044884 10502.044884 61: seq: 15, set_next_step_dir oid=5 dir=1, set_next_step_dir oid=8 dir=1, trsync_start oid=4 report_clock=1063927743 report_ticks=13500000 expire_reason=4, stepper_stop_on_trigger oid=5 trsync_oid=4, stepper_stop_on_trigger oid=8 trsync_oid=4, trsync_set_timeout oid=4 clock=1108927743, endstop_home oid=3 clock=1063927743 sample_ticks=2700 sample_count=4 rest_ticks=56250 pin_value=0 trsync_oid=4 trigger_reason=1, queue_step oid=5 interval=1065031580 count=1 add=0
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-23；行号：6808；层级：主机到 MCU 二进制解码
+Sent 93 10502.170747 10502.170747 47: seq: 16, get_canbus_status, queue_step oid=5 interval=314753 count=1 add=0, queue_step oid=8 interval=1065031580 count=1 add=0, queue_step oid=8 interval=314753 count=1 add=0, queue_step oid=5 interval=212359 count=2 add=-31862, queue_step oid=8 interval=212359 count=2 add=-31862
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-20；行号：1746；层级：主机到 MCU 二进制解码
+Sent 01 1066.793207 1066.793207 06: seq: 1a, get_clock
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-20；行号：1846；层级：MCU 到主机二进制解码
+Receive: 00 1070.738432 1070.736546 11: seq: 13, clock clock=2881556254
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-20；行号：4856；层级：MCU ADC 状态解码
+Receive: 01 2269.662802 2269.486676 15: seq: 11, analog_in_state oid=20 next_clock=216340864 value=31342
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-20；行号：8988；层级：MCU 停机状态解码
+Receive: 99 1593.648035 1593.647445 12: seq: 10, shutdown clock=1564163361 static_string_id=Command request
+
+来源：raw/server/home/klipper/printer_data/logs/klippy.log.2026-11-16；行号：706；层级：Klippy 异常事件
+Transition to shutdown state: Heater heater_bed not heating at expected rate

@@ -1,0 +1,24 @@
+{
+  "范围": [
+    "raw/server/home/klipper/printer_data/logs/klippy.log",
+    "raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-20",
+    "raw/server/home/klipper/printer_data/logs/klippy.log.2026-10-23",
+    "raw/server/home/klipper/printer_data/logs/klippy.log.2026-11-16",
+    "raw/server/home/klipper/printer_data/logs/klippy.log.2026-11-24",
+    "raw/server/home/klipper/printer_data/logs/klippy.log.2026-11-26",
+    "raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log",
+    "raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13",
+    "raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25",
+    "raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28",
+    "raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20",
+    "raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02"
+  ],
+  "结果": {
+    "STM32_3D_V1.0": [],
+    "rs:Error Checksum": [],
+    "rs:ErrorChecksum": [],
+    "Autotune: final": [],
+    "PID parameters:": []
+  },
+  "边界": "零匹配只代表所列保留日志未命中，不证明历史上从未整定或从未运行其他固件。"
+}
