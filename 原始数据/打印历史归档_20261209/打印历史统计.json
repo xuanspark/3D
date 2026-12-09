@@ -1,0 +1,289 @@
+{
+  "source_path": "F:\\Downlaods\\print-history-天工开物.csv",
+  "archived_file": "print-history-天工开物.csv",
+  "sha256": "a59061fda994204afa40fce3b75278d7a3f78ceaf3699e57acf8f1aa0129e5d1",
+  "size_bytes": 157297,
+  "decoding": "gb18030",
+  "original_bytes_preserved": true,
+  "headers": [
+    "名称",
+    "状态",
+    "开始时间",
+    "结束时间",
+    "总耗时",
+    "修改时间",
+    "文件大小"
+  ],
+  "row_count": 1200,
+  "by_status": {
+    "cancelled": {
+      "count": 43,
+      "duration_field_sum": 1686984.353387,
+      "duration_hours_if_unit_is_seconds": 468.60676482972224
+    },
+    "complete": {
+      "count": 947,
+      "duration_field_sum": 36897026.06596,
+      "duration_hours_if_unit_is_seconds": 10249.17390721111
+    },
+    "error": {
+      "count": 40,
+      "duration_field_sum": 1388881.488833,
+      "duration_hours_if_unit_is_seconds": 385.8004135647222
+    },
+    "paused": {
+      "count": 62,
+      "duration_field_sum": 2349090.066395,
+      "duration_hours_if_unit_is_seconds": 652.5250184430556
+    },
+    "printing": {
+      "count": 88,
+      "duration_field_sum": 3269158.150625,
+      "duration_hours_if_unit_is_seconds": 908.0994862847222
+    },
+    "standby": {
+      "count": 20,
+      "duration_field_sum": 766982.22497,
+      "duration_hours_if_unit_is_seconds": 213.05061804722223
+    }
+  },
+  "date_min_start": "2026-11-01 00:24:00",
+  "date_max_end": "2026-11-30 23:17:00",
+  "timezone": null,
+  "machine_id_in_source": null,
+  "firmware_version_in_source": null,
+  "duration_unit_explicit_in_header": false,
+  "duration_unit_interpretation": "与起止时间差比较推定为秒；源表头未注明单位",
+  "max_duration_vs_timestamp_difference_s": 57.567619999999806,
+  "negative_interval_count": 0,
+  "duplicate_full_row_count": 0,
+  "all_records": {
+    "overlapping_pair_count": 21828,
+    "involved_record_count": 1200,
+    "maximum_concurrent_intervals": 37,
+    "examples": [
+      {
+        "first_line": 1077,
+        "second_line": 1196,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 00:31:00",
+        "second_end": "2026-11-01 04:06:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 163,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 00:55:00",
+        "second_end": "2026-11-01 04:39:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 163,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 00:55:00",
+        "second_end": "2026-11-01 04:39:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 993,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 00:56:00",
+        "second_end": "2026-11-01 11:52:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 993,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 00:56:00",
+        "second_end": "2026-11-01 11:52:00"
+      },
+      {
+        "first_line": 163,
+        "second_line": 993,
+        "first_start": "2026-11-01 00:55:00",
+        "first_end": "2026-11-01 04:39:00",
+        "second_start": "2026-11-01 00:56:00",
+        "second_end": "2026-11-01 11:52:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 163,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:55:00",
+        "first_end": "2026-11-01 04:39:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 993,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:56:00",
+        "first_end": "2026-11-01 11:52:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 695,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 01:05:00",
+        "second_end": "2026-11-01 13:47:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 695,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 01:05:00",
+        "second_end": "2026-11-01 13:47:00"
+      }
+    ]
+  },
+  "completed_records": {
+    "overlapping_pair_count": 13741,
+    "involved_record_count": 947,
+    "maximum_concurrent_intervals": 35,
+    "examples": [
+      {
+        "first_line": 1077,
+        "second_line": 1196,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 00:31:00",
+        "second_end": "2026-11-01 04:06:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 163,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 00:55:00",
+        "second_end": "2026-11-01 04:39:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 163,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 00:55:00",
+        "second_end": "2026-11-01 04:39:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 993,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 00:56:00",
+        "second_end": "2026-11-01 11:52:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 993,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 00:56:00",
+        "second_end": "2026-11-01 11:52:00"
+      },
+      {
+        "first_line": 163,
+        "second_line": 993,
+        "first_start": "2026-11-01 00:55:00",
+        "first_end": "2026-11-01 04:39:00",
+        "second_start": "2026-11-01 00:56:00",
+        "second_end": "2026-11-01 11:52:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 163,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:55:00",
+        "first_end": "2026-11-01 04:39:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 993,
+        "second_line": 637,
+        "first_start": "2026-11-01 00:56:00",
+        "first_end": "2026-11-01 11:52:00",
+        "second_start": "2026-11-01 01:03:00",
+        "second_end": "2026-11-01 05:05:00"
+      },
+      {
+        "first_line": 1077,
+        "second_line": 695,
+        "first_start": "2026-11-01 00:24:00",
+        "first_end": "2026-11-01 11:58:00",
+        "second_start": "2026-11-01 01:05:00",
+        "second_end": "2026-11-01 13:47:00"
+      },
+      {
+        "first_line": 1196,
+        "second_line": 695,
+        "first_start": "2026-11-01 00:31:00",
+        "first_end": "2026-11-01 04:06:00",
+        "second_start": "2026-11-01 01:05:00",
+        "second_end": "2026-11-01 13:47:00"
+      }
+    ]
+  },
+  "longest_record": {
+    "source_line": 1153,
+    "name": "大展宏兔_0.12mm_PLA_CoreXY Klipper_19h59m.gcode",
+    "status": "complete",
+    "start": "2026-11-21 18:19:00",
+    "end": "2026-11-22 14:18:00",
+    "duration": 71942.09406,
+    "size": 69650562,
+    "modified": "2026/11/22 11:29"
+  },
+  "longest_completed_record": {
+    "source_line": 1153,
+    "name": "大展宏兔_0.12mm_PLA_CoreXY Klipper_19h59m.gcode",
+    "status": "complete",
+    "start": "2026-11-21 18:19:00",
+    "end": "2026-11-22 14:18:00",
+    "duration": 71942.09406,
+    "size": 69650562,
+    "modified": "2026/11/22 11:29"
+  },
+  "records_at_least_36h_if_seconds": 0,
+  "nonterminal_status_with_end_time_count": 170,
+  "interpretation": "1200行是1200条任务历史记录，不是同一任务的1200条G-code指令收发日志。区间重叠，耗时和不得作为单机连续运行时长。"
+}
