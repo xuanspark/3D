@@ -136,5 +136,7 @@
   "exact_chip_package_part_number": "STM32F446VET6",
   "exact_chip_package_part_number_source": "用户于2026年12月9日明确确认完整型号",
   "exact_chip_package_part_number_confirmed_date": "2026-12-09",
+  "historical_retest_machine_host": "192.168.2.3",
+  "historical_retest_machine_confirmation": "用户于2026年12月9日确认复测对应192.168.2.3",
   "historical_retest_firmware_match": null
 }

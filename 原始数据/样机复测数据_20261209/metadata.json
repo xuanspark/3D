@@ -5,6 +5,13 @@
   "purpose": "control system performance verification",
   "machine_id": "FDM-TEST-001",
   "actual_machine_id": "造物者X 迭代样机",
+  "test_host": "192.168.2.3",
+  "test_host_confirmation": {
+    "source": "用户明确回复复测对应192.168.2.3",
+    "date": "2026-12-09",
+    "current_device_metadata": "../当前设备核对_20261209/当前设备元信息.json",
+    "test_time_firmware_and_config_match": null
+  },
   "input_method": "用户提交的样机复测结果及来源说明",
   "hardware": {
     "kinematics": "corexy",
