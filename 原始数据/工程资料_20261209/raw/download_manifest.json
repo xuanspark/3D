@@ -1,0 +1,110 @@
+[
+  {
+    "remote_path": "/home/klipper/printer_data/config/printer.cfg",
+    "local_path": "server\\home\\klipper\\printer_data\\config\\printer.cfg",
+    "size": 19491,
+    "sha256": "e24eef8cab8593c50c0c2d2f957aa88cd36013b88a98df42c133491b416215da"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/config/moonraker.conf",
+    "local_path": "server\\home\\klipper\\printer_data\\config\\moonraker.conf",
+    "size": 791,
+    "sha256": "aa230293490246e89dca455389e49a0935e913ce681219e6c57f3aa9c28be8af"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/config/.moonraker.conf.bkp",
+    "local_path": "server\\home\\klipper\\printer_data\\config\\.moonraker.conf.bkp",
+    "size": 764,
+    "sha256": "991010dba6bd39f11bef8015abf9d3f69440214b4690e9b2723d0df4fb192af4"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/klippy.log.2026-11-16",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\klippy.log.2026-11-16",
+    "size": 299288,
+    "sha256": "61dc13e8e6825a324cff4acf28c3dcfe1fd18c032d4fc3b62158a1bf250a4ac9"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/moonraker.log.2026-11-26",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\moonraker.log.2026-11-26",
+    "size": 16690,
+    "sha256": "6e0aacff02d7595bc96e2cbb7085f31058f8dd0efd72f3243085815193c9d5a9"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/klippy.log",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\klippy.log",
+    "size": 14505,
+    "sha256": "e86d3083e178ab81f981ba814109a887a0371e0aa9eb432def85db518552cdc4"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/klippy.log.2026-11-26",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\klippy.log.2026-11-26",
+    "size": 14505,
+    "sha256": "018e2997c5003e960584cbec4864277f664b25f51e52e07f33c45993efad3162"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/klippy.log.2026-10-20",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\klippy.log.2026-10-20",
+    "size": 579870,
+    "sha256": "1580aec435e8633d7019ca71b09cb1194beea6d797c3065a65b06b075e72a99e"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/klippy.log.2026-10-23",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\klippy.log.2026-10-23",
+    "size": 811473,
+    "sha256": "31934b7cee5fb3a9a97b1c8f3d1f71846557bec659fe57576fcac2c621021ab3"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/moonraker.log",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\moonraker.log",
+    "size": 18821,
+    "sha256": "70e020be69a63ee239e05f00127f0cb7144e623d37c8cea8685fd9d2cf1d298c"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/klippy.log.2026-11-24",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\klippy.log.2026-11-24",
+    "size": 184214,
+    "sha256": "a9656983e341fa608285d37b3f493aabdaf01aaaf6875e0ae57f2901734a5d22"
+  },
+  {
+    "remote_path": "/home/klipper/printer_data/logs/moonraker.log.2026-11-24",
+    "local_path": "server\\home\\klipper\\printer_data\\logs\\moonraker.log.2026-11-24",
+    "size": 161215,
+    "sha256": "e19e46a0df7b141b145702f61c683556b606365c941b9c57b7c51edea0a4861a"
+  },
+  {
+    "remote_path": "/home/klipper/klipper/.config",
+    "local_path": "server\\home\\klipper\\klipper\\.config",
+    "size": 4227,
+    "sha256": "a49f00210282da2b954946ac16a43f137d601c10cd81da0ee893cc7121143535"
+  },
+  {
+    "remote_path": "/home/klipper/klipper/out/klipper.dict",
+    "local_path": "server\\home\\klipper\\klipper\\out\\klipper.dict",
+    "size": 12373,
+    "sha256": "7d418c128e9c2512f07d7c6c460e21121ca803e7f69203cbb5710c03c9552c72"
+  },
+  {
+    "remote_path": "/home/klipper/klipper/out/autoconf.h",
+    "local_path": "server\\home\\klipper\\klipper\\out\\autoconf.h",
+    "size": 13074,
+    "sha256": "d6815a5024b77cce114bdca85529da1cb8d73b26a972e96e198bc3c7f895cae1"
+  },
+  {
+    "remote_path": "/etc/nginx/sites-available/fluidd",
+    "local_path": "server\\etc\\nginx\\sites-available\\fluidd",
+    "size": 2704,
+    "sha256": "c5c21ed2cf5c219011fbb4f929105ee7dc8fb5efde0cd7bb7971ca9c8b2a3f9d"
+  },
+  {
+    "remote_path": "/etc/systemd/system/klipper.service",
+    "local_path": "server\\etc\\systemd\\system\\klipper.service",
+    "size": 423,
+    "sha256": "fffe490a6d8ecbeeb82de3c95294b440db8480732ff7eb9557ea4defe801f75b"
+  },
+  {
+    "remote_path": "/etc/systemd/system/moonraker.service",
+    "local_path": "server\\etc\\systemd\\system\\moonraker.service",
+    "size": 467,
+    "sha256": "72676db321d07b34ba3deef389217bfd2d5f54295c16208c572d7917cd57ac51"
+  }
+]

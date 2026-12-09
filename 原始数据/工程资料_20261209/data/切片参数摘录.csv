@@ -1,0 +1,133 @@
+﻿host,source,source_line,parameter,value
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652390,deretraction_speed,30
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652472,filament_diameter,1.75
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652526,filament_type,PLA
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652529,filament_vendor,Generic
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652582,hot_plate_temp,55
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652605,initial_layer_print_height,0.2
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652606,initial_layer_speed,50
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652614,inner_wall_line_width,110%
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652615,inner_wall_speed,200
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652654,layer_height,0.2
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652659,line_width,110%
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652713,nozzle_diameter,0.4
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652717,nozzle_temperature,220
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652733,outer_wall_line_width,100%
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652734,outer_wall_speed,120
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652815,retraction_length,0.8
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652817,retraction_speed,30
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652866,sparse_infill_density,15%
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652870,sparse_infill_pattern,crosshatch
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652962,travel_speed,350
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,652987,wall_loops,3
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,653035,first_layer_height,0.200
+192.168.2.3,raw/server/home/klipper/printer_data/gcodes/大展宏兔_0.2mm_PLA_Generic Klipper Printer_2h10m.gcode,653045,estimated printing time (normal mode),2h 10m 23s
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,144990,estimated printing time (normal mode),8h 59m 58s
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145005,bed_temperature,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145032,deretract_speed,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145067,filament_diameter,"1.75,1.75,1.75,1.75,1.75,1.75"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145105,filament_type,PLA;PLA;PLA;PLA;PLA;PLA
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145109,filament_vendor,(Unknown)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145112,fill_density,40%
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145113,fill_pattern,grid
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145118,first_layer_height,0.15
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145120,first_layer_speed,40
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145159,layer_height,0.1
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145195,nozzle_diameter,"0.35,0.35,0.35,0.35,0.35,0.35"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145218,perimeters,2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145239,retract_length,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145246,retract_speed,"40,40,40,40,40,40"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145310,temperature,"200,200,200,200,200,200"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫.gcode,145329,travel_speed,100
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90403,estimated printing time (normal mode),1h 6m 23s
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90460,deretraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90507,filament_diameter,"1.75,1.75,1.75,1.75,1.75,1.75"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90529,filament_type,PLA;PLA;PLA;PLA;PLA;PLA
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90532,filament_vendor,Generic;Generic;Generic;Generic;Generic;Generic
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90564,hot_plate_temp,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90581,initial_layer_print_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90582,initial_layer_speed,50
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90586,inner_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90587,inner_wall_speed,200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90615,layer_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90616,line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90660,nozzle_diameter,"0.4,0.4,0.4,0.4,0.4,0.4"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90663,nozzle_temperature,"200,200,200,200,200,200"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90676,outer_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90677,outer_wall_speed,120
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90738,retraction_length,"0.8,0.8,0.8,0.8,0.8,0.8"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90740,retraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90781,sparse_infill_density,15%
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90784,sparse_infill_pattern,crosshatch
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90852,travel_speed,350
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90875,wall_loops,3
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_1h6m.gcode,90906,first_layer_height,0.200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78818,estimated printing time (normal mode),20m 59s
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78875,deretraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78922,filament_diameter,"1.75,1.75,1.75,1.75,1.75,1.75"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78944,filament_type,PLA;PLA;PLA;PLA;PLA;PLA
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78947,filament_vendor,Generic;Generic;Generic;Generic;Generic;Generic
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78979,hot_plate_temp,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78996,initial_layer_print_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,78997,initial_layer_speed,50
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79001,inner_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79002,inner_wall_speed,200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79030,layer_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79031,line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79075,nozzle_diameter,"0.4,0.4,0.4,0.4,0.4,0.4"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79078,nozzle_temperature,"200,200,200,200,200,200"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79091,outer_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79092,outer_wall_speed,120
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79153,retraction_length,"0.8,0.8,0.8,0.8,0.8,0.8"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79155,retraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79196,sparse_infill_density,15%
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79199,sparse_infill_pattern,crosshatch
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79267,travel_speed,350
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79290,wall_loops,3
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_20m59s.gcode,79321,first_layer_height,0.200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82073,estimated printing time (normal mode),33m 55s
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82130,deretraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82177,filament_diameter,"1.75,1.75,1.75,1.75,1.75,1.75"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82199,filament_type,PLA;PLA;PLA;PLA;PLA;PLA
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82202,filament_vendor,Generic;Generic;Generic;Generic;Generic;Generic
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82234,hot_plate_temp,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82251,initial_layer_print_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82252,initial_layer_speed,50
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82256,inner_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82257,inner_wall_speed,200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82285,layer_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82286,line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82330,nozzle_diameter,"0.4,0.4,0.4,0.4,0.4,0.4"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82333,nozzle_temperature,"200,200,200,200,200,200"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82346,outer_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82347,outer_wall_speed,120
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82408,retraction_length,"0.8,0.8,0.8,0.8,0.8,0.8"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82410,retraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82451,sparse_infill_density,15%
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82454,sparse_infill_pattern,crosshatch
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82522,travel_speed,350
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82545,wall_loops,3
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_33m55s.gcode,82576,first_layer_height,0.200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87749,estimated printing time (normal mode),56m 12s
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87806,deretraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87853,filament_diameter,"1.75,1.75,1.75,1.75,1.75,1.75"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87875,filament_type,PLA;PLA;PLA;PLA;PLA;PLA
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87878,filament_vendor,Generic;Generic;Generic;Generic;Generic;Generic
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87910,hot_plate_temp,"0,0,0,0,0,0"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87927,initial_layer_print_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87928,initial_layer_speed,50
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87932,inner_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87933,inner_wall_speed,200
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87961,layer_height,0.2
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,87962,line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88006,nozzle_diameter,"0.4,0.4,0.4,0.4,0.4,0.4"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88009,nozzle_temperature,"200,200,200,200,200,200"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88022,outer_wall_line_width,0.4
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88023,outer_wall_speed,120
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88084,retraction_length,"0.8,0.8,0.8,0.8,0.8,0.8"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88086,retraction_speed,"30,30,30,30,30,30"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88127,sparse_infill_density,15%
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88130,sparse_infill_pattern,crosshatch
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88198,travel_speed,350
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88221,wall_loops,3
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/gcodes/双色毛毛虫_PLA_56m12s.gcode,88252,first_layer_height,0.200

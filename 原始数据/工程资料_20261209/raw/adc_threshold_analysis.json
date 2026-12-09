@@ -1,0 +1,25 @@
+{
+  "adc_max": 4095,
+  "samples": 8,
+  "coefficients": [
+    0.0007221363089680565,
+    0.000216766566488498,
+    8.929358045310955e-08
+  ],
+  "open_clamped_temperature": -99.58504744294123,
+  "short_clamped_temperature": 17332.829355584472,
+  "thresholds": {
+    "extruder": {
+      "normalized_min": 0.007025183144938505,
+      "normalized_max": 1.0,
+      "sum_min": 230,
+      "sum_max": 32760
+    },
+    "heater_bed": {
+      "normalized_min": 0.06317223914080154,
+      "normalized_max": 1.0,
+      "sum_min": 2069,
+      "sum_max": 32760
+    }
+  }
+}

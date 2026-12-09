@@ -1,0 +1,2402 @@
+[
+  {
+    "sheet": "1.esch",
+    "id": "e1086",
+    "designator": "U1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "STM32F405VGT6",
+    "device": "955461ea1b604cb9b18d72691cc974be",
+    "symbol": "e8144dbb21974af2b3a8453557be6cd2"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e2135",
+    "designator": "U1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "STM32F405VGT6",
+    "device": "955461ea1b604cb9b18d72691cc974be",
+    "symbol": "e8144dbb21974af2b3a8453557be6cd2"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e4783",
+    "designator": "C1",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e4896",
+    "designator": "C2",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e5009",
+    "designator": "C3",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e5122",
+    "designator": "C4",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e5235",
+    "designator": "C5",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e5348",
+    "designator": "C6",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e6713",
+    "designator": "R1",
+    "name": "={Value}",
+    "value": "10Ω",
+    "part": "0603WAF100JT5E",
+    "device": "b9fe34c761a4439486b33168c4234bd6",
+    "symbol": "64cf0ebd798c44549c09fbf2078c62ca"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e7692",
+    "designator": "C8",
+    "name": "={Value}",
+    "value": "1uF",
+    "part": "CL10A105KB8NNNC",
+    "device": "ae2ec6572c2b49c1afe5287712af92f4",
+    "symbol": "69566345124d42dda2747c8813d9a471"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e7817",
+    "designator": "C9",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e8087",
+    "designator": "R2",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e8224",
+    "designator": "C10",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e8389",
+    "designator": "C11",
+    "name": "={Value}",
+    "value": "2.2uF",
+    "part": "CL10A225KO8NNNC",
+    "device": "b346e2fc10ac45cea4f501539790009e",
+    "symbol": "751df9b5d8bb4be8b25cb55e342bb61c"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e8517",
+    "designator": "C12",
+    "name": "={Value}",
+    "value": "2.2uF",
+    "part": "CL10A225KO8NNNC",
+    "device": "b346e2fc10ac45cea4f501539790009e",
+    "symbol": "751df9b5d8bb4be8b25cb55e342bb61c"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e10538",
+    "designator": "X1",
+    "name": "={Value}",
+    "value": "12MHz",
+    "part": "X322512MSB4SI",
+    "device": "4277ae39ec94419894bca4300ad4385b",
+    "symbol": "46621c6a46924c99a69e79199ad10cc4"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e10857",
+    "designator": "C13",
+    "name": "={Value}",
+    "value": "20pF",
+    "part": "CC0603JRNPO9BN200",
+    "device": "8c5e7eca0da747dba10765b495501edc",
+    "symbol": "24257294181a4219acd69cd36ac11dd0"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e10988",
+    "designator": "C14",
+    "name": "={Value}",
+    "value": "20pF",
+    "part": "CC0603JRNPO9BN200",
+    "device": "8c5e7eca0da747dba10765b495501edc",
+    "symbol": "24257294181a4219acd69cd36ac11dd0"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e12402",
+    "designator": "R3",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e13873",
+    "designator": "J8",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-05P",
+    "device": "f0b62b4ce59f4f0ead2d59374e385472",
+    "symbol": "da8fd0d3a938445d8df9a12e90e42fd7"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e15293",
+    "designator": "R5",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e21042",
+    "designator": "C16",
+    "name": "={Value}",
+    "value": "4.7uF",
+    "part": "CL10A225KO8NNNC",
+    "device": "b346e2fc10ac45cea4f501539790009e",
+    "symbol": "751df9b5d8bb4be8b25cb55e342bb61c"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e22252",
+    "designator": "R6",
+    "name": "={Value}",
+    "value": "0Ω",
+    "part": "0603WAF100JT5E",
+    "device": "b9fe34c761a4439486b33168c4234bd6",
+    "symbol": "64cf0ebd798c44549c09fbf2078c62ca"
+  },
+  {
+    "sheet": "1.esch",
+    "id": "e22335",
+    "designator": "R7",
+    "name": "={Value}",
+    "value": "NC",
+    "part": "0603WAF100JT5E",
+    "device": "b9fe34c761a4439486b33168c4234bd6",
+    "symbol": "64cf0ebd798c44549c09fbf2078c62ca"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e36",
+    "designator": "X-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e591",
+    "designator": "C15",
+    "name": "={Value}",
+    "value": "47uF",
+    "part": "RVT1J470M0810",
+    "device": "9a4e2472b1d840d3ac1a8f1fca82b2b9",
+    "symbol": "4783afe0162f4cf9adf7e15849d38b13"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e754",
+    "designator": "H3",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e884",
+    "designator": "H4",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e1652",
+    "designator": "U2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e1823",
+    "designator": "R4",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e2577",
+    "designator": "Y-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e2754",
+    "designator": "C17",
+    "name": "={Value}",
+    "value": "47uF",
+    "part": "RVT1J470M0810",
+    "device": "9a4e2472b1d840d3ac1a8f1fca82b2b9",
+    "symbol": "4783afe0162f4cf9adf7e15849d38b13"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e2841",
+    "designator": "H1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e2918",
+    "designator": "H2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e3148",
+    "designator": "U3",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e3197",
+    "designator": "R8",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e6383",
+    "designator": "E1-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e6566",
+    "designator": "C20",
+    "name": "={Value}",
+    "value": "100uF",
+    "part": "UWT1V101MCL1GS",
+    "device": "0e18fb39dcdf4817a1723399de65edf2",
+    "symbol": "768804bff4d04dc081812adf99d391a7"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e6656",
+    "designator": "H9",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e6733",
+    "designator": "H10",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e6962",
+    "designator": "U6",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e7014",
+    "designator": "R11",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e11947",
+    "designator": "Z-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e12130",
+    "designator": "C18",
+    "name": "={Value}",
+    "value": "100uF",
+    "part": "UWT1V101MCL1GS",
+    "device": "0e18fb39dcdf4817a1723399de65edf2",
+    "symbol": "768804bff4d04dc081812adf99d391a7"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e12220",
+    "designator": "H5",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e12297",
+    "designator": "H6",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e12526",
+    "designator": "U4",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e12578",
+    "designator": "R9",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e12935",
+    "designator": "E0-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e13118",
+    "designator": "C19",
+    "name": "={Value}",
+    "value": "100uF",
+    "part": "UWT1V101MCL1GS",
+    "device": "0e18fb39dcdf4817a1723399de65edf2",
+    "symbol": "768804bff4d04dc081812adf99d391a7"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e13208",
+    "designator": "H7",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e13285",
+    "designator": "H8",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e13514",
+    "designator": "U5",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e13566",
+    "designator": "R10",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e13928",
+    "designator": "E2-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e14111",
+    "designator": "C21",
+    "name": "={Value}",
+    "value": "100uF",
+    "part": "UWT1V101MCL1GS",
+    "device": "0e18fb39dcdf4817a1723399de65edf2",
+    "symbol": "768804bff4d04dc081812adf99d391a7"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e14201",
+    "designator": "H11",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e14278",
+    "designator": "H12",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e14507",
+    "designator": "U7",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e14559",
+    "designator": "R12",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e14929",
+    "designator": "E3-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e15112",
+    "designator": "C22",
+    "name": "={Value}",
+    "value": "100uF",
+    "part": "UWT1V101MCL1GS",
+    "device": "0e18fb39dcdf4817a1723399de65edf2",
+    "symbol": "768804bff4d04dc081812adf99d391a7"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e15202",
+    "designator": "H13",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e15279",
+    "designator": "H14",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e15508",
+    "designator": "U8",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e15560",
+    "designator": "R13",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e15935",
+    "designator": "E4-MOTOR",
+    "name": "TMC2209",
+    "value": null,
+    "part": "",
+    "device": "86616c3f5c9543f48ce6466221a376fd",
+    "symbol": "72086e751ed74a86a727c3473a4ace69"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e16118",
+    "designator": "C23",
+    "name": "={Value}",
+    "value": "100uF",
+    "part": "UWT1V101MCL1GS",
+    "device": "0e18fb39dcdf4817a1723399de65edf2",
+    "symbol": "768804bff4d04dc081812adf99d391a7"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e16208",
+    "designator": "H15",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-12-8P",
+    "device": "acd8793aff4a4f78947f2a9d238fd0b6",
+    "symbol": "fba7f97b9b8b4307a06cdbd3cc5d5086"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e16285",
+    "designator": "H16",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e16514",
+    "designator": "U9",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B4B-XH-A(LF)(SN)",
+    "device": "e3651c6356cb450aa1972be55a65258a",
+    "symbol": "02a3b5eb86364ce991a85e00049b5751"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e16566",
+    "designator": "R14",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "2.esch",
+    "id": "e28728",
+    "designator": "P1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "WJ500V-5.08-3P",
+    "device": "c41bbf7813604d20bbe5775527f40c90",
+    "symbol": "1b29422d57984380b468478b5c3f37ea"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e36",
+    "designator": "U10",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "WJ500V-5.08-2P",
+    "device": "fad94aa83b564640be81d7e9e38b8ce9",
+    "symbol": "d1d8c25d4b2546429a70bfb1599b36ea"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e236",
+    "designator": "U11",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TPS54202DDCR",
+    "device": "8c993c1bb949450eaa166179830f17f0",
+    "symbol": "44736817709a44e689c180a77fb6b284"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e370",
+    "designator": "C24",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "GRM21BR61H106KE43L",
+    "device": "2b22cd7de474407a8cc9f69958a98ec7",
+    "symbol": "a42792d5d0ee4ac0ad732fa5f433f9e8"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e389",
+    "designator": "C25",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CL10B104KB8VPJC",
+    "device": "a1f5baf6ca2b41f29668fa4b495724f0",
+    "symbol": "b90660c735ca413f96355a0cc4b3d98a"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e408",
+    "designator": "C26",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CL10B104KB8VPJC",
+    "device": "a1f5baf6ca2b41f29668fa4b495724f0",
+    "symbol": "b90660c735ca413f96355a0cc4b3d98a"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e534",
+    "designator": "L1",
+    "name": "={Value}",
+    "value": "15uH",
+    "part": "YSPI0630A-150M",
+    "device": "f4e79b8200ae4f72958f88e21015d73c",
+    "symbol": "6e82441ecffa4bfb881e339cbb6bc5a7"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e553",
+    "designator": "C27",
+    "name": "={Value}",
+    "value": "22uF",
+    "part": "CL21A226MAQNNNE",
+    "device": "7189eb6366b045619e88b04e5659da96",
+    "symbol": "93124b6abbbc4d64b98afedf1850e62e"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e572",
+    "designator": "C28",
+    "name": "={Value}",
+    "value": "22uF",
+    "part": "CL21A226MAQNNNE",
+    "device": "7189eb6366b045619e88b04e5659da96",
+    "symbol": "93124b6abbbc4d64b98afedf1850e62e"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e591",
+    "designator": "R15",
+    "name": "={Value}",
+    "value": "49.9Ω",
+    "part": "TC0325D499JT5F",
+    "device": "796ac51ad6364ae2b39ba0a12e57ab86",
+    "symbol": "c04055658d78448e9561aa43bf210768"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e607",
+    "designator": "R16",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e623",
+    "designator": "R17",
+    "name": "={Value}",
+    "value": "13.3kΩ",
+    "part": "0603WAF1332T5E",
+    "device": "78cc502f04b54f778f6730a6f6d90845",
+    "symbol": "44b4e1b300274b72b111edadaf9757e0"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e639",
+    "designator": "C29",
+    "name": "={Value}",
+    "value": "75pF",
+    "part": "0603CG750J500NT",
+    "device": "580defd5277d4dc48ef8808bfb8949a7",
+    "symbol": "25db4e1ec50e4a4c9b728cb6893febd7"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e798",
+    "designator": "C30",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CL10B104KB8VPJC",
+    "device": "a1f5baf6ca2b41f29668fa4b495724f0",
+    "symbol": "b90660c735ca413f96355a0cc4b3d98a"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e817",
+    "designator": "C31",
+    "name": "={Value}",
+    "value": "1uF",
+    "part": "TCC0603X7R105M250CT",
+    "device": "bf9e0bd4092848309106afca582a6b5c",
+    "symbol": "3e1a84b3cb8346e6b1ebe7dcf6f7dc9c"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e896",
+    "designator": "R19",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "0603WAF4701T5E",
+    "device": "b4bc0c44d320460d91c526448a99fe8b",
+    "symbol": "f396a7d8d6884f7eb1a8fb9dcbf1dfeb"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e912",
+    "designator": "R20",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "0603WAF4701T5E",
+    "device": "b4bc0c44d320460d91c526448a99fe8b",
+    "symbol": "f396a7d8d6884f7eb1a8fb9dcbf1dfeb"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e928",
+    "designator": "LED2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TLMS1000-GS08",
+    "device": "07eacf80247a4eebb9ad6d80323735e1",
+    "symbol": "9e490f9db02140309adf6649c3014685"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e950",
+    "designator": "LED3",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TLMS1000-GS08",
+    "device": "07eacf80247a4eebb9ad6d80323735e1",
+    "symbol": "9e490f9db02140309adf6649c3014685"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e2180",
+    "designator": "C32",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CL10B104KB8VPJC",
+    "device": "a1f5baf6ca2b41f29668fa4b495724f0",
+    "symbol": "b90660c735ca413f96355a0cc4b3d98a"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e2208",
+    "designator": "C33",
+    "name": "={Value}",
+    "value": "1uF",
+    "part": "TCC0603X7R105M250CT",
+    "device": "bf9e0bd4092848309106afca582a6b5c",
+    "symbol": "3e1a84b3cb8346e6b1ebe7dcf6f7dc9c"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e2416",
+    "designator": "R21",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "0603WAF4701T5E",
+    "device": "b4bc0c44d320460d91c526448a99fe8b",
+    "symbol": "f396a7d8d6884f7eb1a8fb9dcbf1dfeb"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e2441",
+    "designator": "LED4",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TLMS1000-GS08",
+    "device": "07eacf80247a4eebb9ad6d80323735e1",
+    "symbol": "9e490f9db02140309adf6649c3014685"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e2747",
+    "designator": "R18",
+    "name": "={Value}",
+    "value": "22kΩ",
+    "part": "0603WAF4701T5E",
+    "device": "b4bc0c44d320460d91c526448a99fe8b",
+    "symbol": "f396a7d8d6884f7eb1a8fb9dcbf1dfeb"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e2772",
+    "designator": "LED1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TLMS1000-GS08",
+    "device": "07eacf80247a4eebb9ad6d80323735e1",
+    "symbol": "9e490f9db02140309adf6649c3014685"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e6339",
+    "designator": "U36",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TPRT9013-33GB",
+    "device": "ca034b38f62c46b59df97034e434721c",
+    "symbol": "a21fe41f078b414da2c79896e9f8450d"
+  },
+  {
+    "sheet": "3.esch",
+    "id": "e7069",
+    "designator": "U12",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TPRT9013-33GB",
+    "device": "ca034b38f62c46b59df97034e434721c",
+    "symbol": "a21fe41f078b414da2c79896e9f8450d"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e36",
+    "designator": "CN1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e180",
+    "designator": "R22",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "RT0603BRD074K7L",
+    "device": "2167ea17e92d4320a0d508ad7253557e",
+    "symbol": "c7ecd849b30141f2ae95ad7e47b2b16e"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e291",
+    "designator": "C34",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "CL10A106KP8NNNC",
+    "device": "beed98e78e63459b88851f8a807ede10",
+    "symbol": "34fa8214b80d4c0f9929e78d0dbe1310"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e480",
+    "designator": "CN2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e620",
+    "designator": "R23",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "RT0603BRD074K7L",
+    "device": "2167ea17e92d4320a0d508ad7253557e",
+    "symbol": "c7ecd849b30141f2ae95ad7e47b2b16e"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e702",
+    "designator": "C35",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "CL10A106KP8NNNC",
+    "device": "beed98e78e63459b88851f8a807ede10",
+    "symbol": "34fa8214b80d4c0f9929e78d0dbe1310"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e851",
+    "designator": "CN3",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e991",
+    "designator": "R24",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "RT0603BRD074K7L",
+    "device": "2167ea17e92d4320a0d508ad7253557e",
+    "symbol": "c7ecd849b30141f2ae95ad7e47b2b16e"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1073",
+    "designator": "C36",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "CL10A106KP8NNNC",
+    "device": "beed98e78e63459b88851f8a807ede10",
+    "symbol": "34fa8214b80d4c0f9929e78d0dbe1310"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1224",
+    "designator": "CN4",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1364",
+    "designator": "R25",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "RT0603BRD074K7L",
+    "device": "2167ea17e92d4320a0d508ad7253557e",
+    "symbol": "c7ecd849b30141f2ae95ad7e47b2b16e"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1446",
+    "designator": "C37",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "CL10A106KP8NNNC",
+    "device": "beed98e78e63459b88851f8a807ede10",
+    "symbol": "34fa8214b80d4c0f9929e78d0dbe1310"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1599",
+    "designator": "CN5",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1739",
+    "designator": "R26",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "RT0603BRD074K7L",
+    "device": "2167ea17e92d4320a0d508ad7253557e",
+    "symbol": "c7ecd849b30141f2ae95ad7e47b2b16e"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e1821",
+    "designator": "C38",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "CL10A106KP8NNNC",
+    "device": "beed98e78e63459b88851f8a807ede10",
+    "symbol": "34fa8214b80d4c0f9929e78d0dbe1310"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e2006",
+    "designator": "CN6",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e2146",
+    "designator": "R27",
+    "name": "={Value}",
+    "value": "4.7kΩ",
+    "part": "RT0603BRD074K7L",
+    "device": "2167ea17e92d4320a0d508ad7253557e",
+    "symbol": "c7ecd849b30141f2ae95ad7e47b2b16e"
+  },
+  {
+    "sheet": "4.esch",
+    "id": "e2253",
+    "designator": "C39",
+    "name": "={Value}",
+    "value": "10uF",
+    "part": "CL10A106KP8NNNC",
+    "device": "beed98e78e63459b88851f8a807ede10",
+    "symbol": "34fa8214b80d4c0f9929e78d0dbe1310"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e36",
+    "designator": "U14",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "AO3400",
+    "device": "a6714d90e23746ea98d44c0ac7361ee9",
+    "symbol": "ef936276a507481d8ba7d638a060669f"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e164",
+    "designator": "R28",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e274",
+    "designator": "R29",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e504",
+    "designator": "CN7",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e634",
+    "designator": "U15",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "AO3400",
+    "device": "a6714d90e23746ea98d44c0ac7361ee9",
+    "symbol": "ef936276a507481d8ba7d638a060669f"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e760",
+    "designator": "R30",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e866",
+    "designator": "R31",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1034",
+    "designator": "CN8",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1159",
+    "designator": "U16",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "AO3400",
+    "device": "a6714d90e23746ea98d44c0ac7361ee9",
+    "symbol": "ef936276a507481d8ba7d638a060669f"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1285",
+    "designator": "R32",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1391",
+    "designator": "R33",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1584",
+    "designator": "CN9",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1711",
+    "designator": "U17",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "74HC1G125GV,125",
+    "device": "650c7802e3f44be68579134b7be05755",
+    "symbol": "ef9b7134297b4fd3b3cad8203c9a6f86"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e1981",
+    "designator": "H17",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e2258",
+    "designator": "H18",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e2592",
+    "designator": "H19",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e2796",
+    "designator": "H20",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3105",
+    "designator": "R34",
+    "name": "={Value}",
+    "value": "1kΩ",
+    "part": "0603WAF1001T5E",
+    "device": "6428412de52d4b65b65986e950b8efc6",
+    "symbol": "0b7b9e8625ce4849ae825a33bc88f4cc"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3298",
+    "designator": "LED5",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3444",
+    "designator": "R35",
+    "name": "={Value}",
+    "value": "1kΩ",
+    "part": "0603WAF1001T5E",
+    "device": "6428412de52d4b65b65986e950b8efc6",
+    "symbol": "0b7b9e8625ce4849ae825a33bc88f4cc"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3525",
+    "designator": "LED6",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3621",
+    "designator": "R36",
+    "name": "={Value}",
+    "value": "1kΩ",
+    "part": "0603WAF1001T5E",
+    "device": "6428412de52d4b65b65986e950b8efc6",
+    "symbol": "0b7b9e8625ce4849ae825a33bc88f4cc"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3702",
+    "designator": "LED7",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3851",
+    "designator": "U18",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "AO3400",
+    "device": "a6714d90e23746ea98d44c0ac7361ee9",
+    "symbol": "ef936276a507481d8ba7d638a060669f"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e3977",
+    "designator": "R37",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e4083",
+    "designator": "R38",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e4275",
+    "designator": "CN10",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e4386",
+    "designator": "H21",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e4901",
+    "designator": "U19",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "AO3400",
+    "device": "a6714d90e23746ea98d44c0ac7361ee9",
+    "symbol": "ef936276a507481d8ba7d638a060669f"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5027",
+    "designator": "R39",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5133",
+    "designator": "R40",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5321",
+    "designator": "CN11",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5431",
+    "designator": "H22",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5631",
+    "designator": "U20",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "AO3400",
+    "device": "a6714d90e23746ea98d44c0ac7361ee9",
+    "symbol": "ef936276a507481d8ba7d638a060669f"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5757",
+    "designator": "R41",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e5863",
+    "designator": "R42",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e6051",
+    "designator": "CN12",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e6161",
+    "designator": "H23",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e6488",
+    "designator": "H24",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "PZ254V-11-04P",
+    "device": "6358693455b743ea8517b574b7f16dc1",
+    "symbol": "dcd3044e7ffc46378dc8da196200269d"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e26083",
+    "designator": "U41",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "1N4007WS",
+    "device": "cbdd9bd89a234db884e251c580534103",
+    "symbol": "a252c00a49a74c82875c4568bd88d2bb"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e26118",
+    "designator": "U40",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "1N4007WS",
+    "device": "cbdd9bd89a234db884e251c580534103",
+    "symbol": "a252c00a49a74c82875c4568bd88d2bb"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e26153",
+    "designator": "U37",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "1N4007WS",
+    "device": "cbdd9bd89a234db884e251c580534103",
+    "symbol": "a252c00a49a74c82875c4568bd88d2bb"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e26188",
+    "designator": "U38",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "1N4007WS",
+    "device": "cbdd9bd89a234db884e251c580534103",
+    "symbol": "a252c00a49a74c82875c4568bd88d2bb"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e26223",
+    "designator": "U42",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "1N4007WS",
+    "device": "cbdd9bd89a234db884e251c580534103",
+    "symbol": "a252c00a49a74c82875c4568bd88d2bb"
+  },
+  {
+    "sheet": "5.esch",
+    "id": "e26258",
+    "designator": "U39",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "1N4007WS",
+    "device": "cbdd9bd89a234db884e251c580534103",
+    "symbol": "a252c00a49a74c82875c4568bd88d2bb"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e61",
+    "designator": "R43",
+    "name": "={Value}",
+    "value": "220Ω",
+    "part": "0603WAF2200T5E",
+    "device": "daa7027d1cdd418f9a98cc739ec25c8f",
+    "symbol": "853670662cb648dfa9e6a9142fb57e32"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e151",
+    "designator": "U21",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "EL357N(A)(TA)-G",
+    "device": "09b968e7a7144f8fa976fd35ec5c824f",
+    "symbol": "8064ea4a1650483d97cd3880e28a2719"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e381",
+    "designator": "R44",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e491",
+    "designator": "R45",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e618",
+    "designator": "Q1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCE30H12K",
+    "device": "691ba186d9a947b7bd2699a2834b6e8a",
+    "symbol": "37f0e7b679e74995bd7f6be8ef6d4403"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e886",
+    "designator": "U22",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "WJ500V-5.08-2P",
+    "device": "fad94aa83b564640be81d7e9e38b8ce9",
+    "symbol": "d1d8c25d4b2546429a70bfb1599b36ea"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1108",
+    "designator": "R46",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1222",
+    "designator": "LED8",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1369",
+    "designator": "R47",
+    "name": "={Value}",
+    "value": "220Ω",
+    "part": "0603WAF2200T5E",
+    "device": "daa7027d1cdd418f9a98cc739ec25c8f",
+    "symbol": "f396a7d8d6884f7eb1a8fb9dcbf1dfeb"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1461",
+    "designator": "U23",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "EL357N(A)(TA)-G",
+    "device": "09b968e7a7144f8fa976fd35ec5c824f",
+    "symbol": "8064ea4a1650483d97cd3880e28a2719"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1676",
+    "designator": "R48",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1782",
+    "designator": "R49",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e1893",
+    "designator": "Q2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCE30H12K",
+    "device": "691ba186d9a947b7bd2699a2834b6e8a",
+    "symbol": "37f0e7b679e74995bd7f6be8ef6d4403"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2030",
+    "designator": "U24",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "WJ500V-5.08-2P",
+    "device": "fad94aa83b564640be81d7e9e38b8ce9",
+    "symbol": "d1d8c25d4b2546429a70bfb1599b36ea"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2215",
+    "designator": "R50",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2321",
+    "designator": "LED9",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2470",
+    "designator": "R51",
+    "name": "={Value}",
+    "value": "220Ω",
+    "part": "0603WAF2200T5E",
+    "device": "daa7027d1cdd418f9a98cc739ec25c8f",
+    "symbol": "853670662cb648dfa9e6a9142fb57e32"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2562",
+    "designator": "U25",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "EL357N(A)(TA)-G",
+    "device": "09b968e7a7144f8fa976fd35ec5c824f",
+    "symbol": "8064ea4a1650483d97cd3880e28a2719"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2777",
+    "designator": "R52",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2883",
+    "designator": "R53",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e2994",
+    "designator": "Q3",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCE30H12K",
+    "device": "691ba186d9a947b7bd2699a2834b6e8a",
+    "symbol": "37f0e7b679e74995bd7f6be8ef6d4403"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3131",
+    "designator": "U26",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "WJ500V-5.08-2P",
+    "device": "fad94aa83b564640be81d7e9e38b8ce9",
+    "symbol": "d1d8c25d4b2546429a70bfb1599b36ea"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3316",
+    "designator": "R54",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3422",
+    "designator": "LED10",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3575",
+    "designator": "R55",
+    "name": "={Value}",
+    "value": "220Ω",
+    "part": "0603WAF2200T5E",
+    "device": "daa7027d1cdd418f9a98cc739ec25c8f",
+    "symbol": "f396a7d8d6884f7eb1a8fb9dcbf1dfeb"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3667",
+    "designator": "U27",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "EL357N(A)(TA)-G",
+    "device": "09b968e7a7144f8fa976fd35ec5c824f",
+    "symbol": "8064ea4a1650483d97cd3880e28a2719"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3882",
+    "designator": "R56",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e3988",
+    "designator": "R57",
+    "name": "={Value}",
+    "value": "100kΩ",
+    "part": "0603WAF1003T5E",
+    "device": "0e7a6b91a2c241a199057d18efb6f023",
+    "symbol": "812760e2dc934678939b08f6e6de8a9e"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e4099",
+    "designator": "Q4",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCE30H15K",
+    "device": "50aab503b312482fa1ef8f475eb2b422",
+    "symbol": "f387171e9a364bf5ace0f64e414d0636"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e4236",
+    "designator": "U28",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "WJ500V-5.08-2P",
+    "device": "fad94aa83b564640be81d7e9e38b8ce9",
+    "symbol": "d1d8c25d4b2546429a70bfb1599b36ea"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e4421",
+    "designator": "R58",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "6.esch",
+    "id": "e4527",
+    "designator": "LED11",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "NCD0603R1",
+    "device": "32a4b329701a4a91a71dad34260001f1",
+    "symbol": "65824c5a5bf34f9e962fceb5528daee8"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1149",
+    "designator": "R59",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1307",
+    "designator": "R60",
+    "name": "={Value}",
+    "value": "100Ω",
+    "part": "0603WAF1000T5E",
+    "device": "81efefd797ba448c97390ce834391cd4",
+    "symbol": "8f891f90779846beb43447f6d6360be0"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1464",
+    "designator": "U29",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B3B-XH-A(LF)(SN)",
+    "device": "5e94a1d2922b411989876109aa9316f2",
+    "symbol": "771af6eac9ec4850bb8e1f2e1a4ae37d"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1633",
+    "designator": "C40",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1792",
+    "designator": "R61",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1808",
+    "designator": "R62",
+    "name": "={Value}",
+    "value": "100Ω",
+    "part": "0603WAF1000T5E",
+    "device": "81efefd797ba448c97390ce834391cd4",
+    "symbol": "8f891f90779846beb43447f6d6360be0"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e1945",
+    "designator": "U30",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B3B-XH-A(LF)(SN)",
+    "device": "5e94a1d2922b411989876109aa9316f2",
+    "symbol": "771af6eac9ec4850bb8e1f2e1a4ae37d"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2071",
+    "designator": "C41",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2219",
+    "designator": "R63",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2235",
+    "designator": "R64",
+    "name": "={Value}",
+    "value": "100Ω",
+    "part": "0603WAF1000T5E",
+    "device": "81efefd797ba448c97390ce834391cd4",
+    "symbol": "8f891f90779846beb43447f6d6360be0"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2372",
+    "designator": "U31",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B3B-XH-A(LF)(SN)",
+    "device": "5e94a1d2922b411989876109aa9316f2",
+    "symbol": "771af6eac9ec4850bb8e1f2e1a4ae37d"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2498",
+    "designator": "C42",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2649",
+    "designator": "R65",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2665",
+    "designator": "R66",
+    "name": "={Value}",
+    "value": "100Ω",
+    "part": "0603WAF1000T5E",
+    "device": "81efefd797ba448c97390ce834391cd4",
+    "symbol": "8f891f90779846beb43447f6d6360be0"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2802",
+    "designator": "U32",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B3B-XH-A(LF)(SN)",
+    "device": "5e94a1d2922b411989876109aa9316f2",
+    "symbol": "771af6eac9ec4850bb8e1f2e1a4ae37d"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e2928",
+    "designator": "C43",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3082",
+    "designator": "R67",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3098",
+    "designator": "R68",
+    "name": "={Value}",
+    "value": "100Ω",
+    "part": "0603WAF1000T5E",
+    "device": "81efefd797ba448c97390ce834391cd4",
+    "symbol": "8f891f90779846beb43447f6d6360be0"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3235",
+    "designator": "U33",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B3B-XH-A(LF)(SN)",
+    "device": "5e94a1d2922b411989876109aa9316f2",
+    "symbol": "771af6eac9ec4850bb8e1f2e1a4ae37d"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3361",
+    "designator": "C44",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3518",
+    "designator": "R69",
+    "name": "={Value}",
+    "value": "10kΩ",
+    "part": "0603WAF1002T5E",
+    "device": "7f71c2772c454873b94eb93d0d16b166",
+    "symbol": "7f166bb79e13470fa1068adca0a92761"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3534",
+    "designator": "R70",
+    "name": "={Value}",
+    "value": "100Ω",
+    "part": "0603WAF1000T5E",
+    "device": "81efefd797ba448c97390ce834391cd4",
+    "symbol": "8f891f90779846beb43447f6d6360be0"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3671",
+    "designator": "U34",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B3B-XH-A(LF)(SN)",
+    "device": "5e94a1d2922b411989876109aa9316f2",
+    "symbol": "771af6eac9ec4850bb8e1f2e1a4ae37d"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e3797",
+    "designator": "C45",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e4070",
+    "designator": "D1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "BAT85,113",
+    "device": "692380cd52ba4b27a92f4c7cd58be9d7",
+    "symbol": "2009692adc9647e09a81ebd9b670a22f"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e6863",
+    "designator": "H27",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e8654",
+    "designator": "H29",
+    "name": "",
+    "value": null,
+    "part": null,
+    "device": "ff2e371fd0554c63a714d93d96f5623a",
+    "symbol": "7655b163083241f889963471f2a6bfa5"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e8675",
+    "designator": "H30",
+    "name": "",
+    "value": null,
+    "part": null,
+    "device": "ff2e371fd0554c63a714d93d96f5623a",
+    "symbol": "7655b163083241f889963471f2a6bfa5"
+  },
+  {
+    "sheet": "7.esch",
+    "id": "e8696",
+    "designator": "H31",
+    "name": "",
+    "value": null,
+    "part": null,
+    "device": "ff2e371fd0554c63a714d93d96f5623a",
+    "symbol": "7655b163083241f889963471f2a6bfa5"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e52",
+    "designator": "USB1",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TYPE-C16PIN2MD(073)",
+    "device": "27e6ed0a21364a77bccf9e5d5b79e1e7",
+    "symbol": "be90aa1f36574a75b17f226c3ce4d23f"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e459",
+    "designator": "R71",
+    "name": "={Value}",
+    "value": "5.1kΩ",
+    "part": "0603WAF5101T5E",
+    "device": "6e1d0cba2366418c94f57fc5da27a739",
+    "symbol": "9b9edfd76e034c2994856ef7048a331f"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e570",
+    "designator": "R72",
+    "name": "={Value}",
+    "value": "5.1kΩ",
+    "part": "0603WAF5101T5E",
+    "device": "6e1d0cba2366418c94f57fc5da27a739",
+    "symbol": "9b9edfd76e034c2994856ef7048a331f"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e922",
+    "designator": "R73",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e1036",
+    "designator": "R74",
+    "name": "={Value}",
+    "value": "22Ω",
+    "part": "0603WAF220JT5E",
+    "device": "ec1b06f458ce4511839569b065a3c049",
+    "symbol": "53f32c1f48504f8bb9321018065d5c47"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e1151",
+    "designator": "R75",
+    "name": "={Value}",
+    "value": "1.5kΩ",
+    "part": "0603WAF1501T5E",
+    "device": "0fa2699eee674fbfa5b570413aa05786",
+    "symbol": "bed9cf8ae78a4580adfed3babd7e0f2c"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e1304",
+    "designator": "D2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "USBLC6-2SC6",
+    "device": "99909eff42e645fe911455d822438b28",
+    "symbol": "b006d8c6d927438082b3a119813a7487"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e1753",
+    "designator": "H26",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e2186",
+    "designator": "P2",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-2*5P简牛",
+    "device": "bd62ce872f544e5a9280fb6c792a207f",
+    "symbol": "45595f33791b464492115a92e76bbfab"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e2389",
+    "designator": "P3",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-2*5P简牛",
+    "device": "bd62ce872f544e5a9280fb6c792a207f",
+    "symbol": "45595f33791b464492115a92e76bbfab"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e4036",
+    "designator": "H28",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*3P针",
+    "device": "672cb9d1615f48078770f6f95cd3b81a",
+    "symbol": "15b7fb8d8f654699937228e7aa14178b"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e6054",
+    "designator": "U43",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "TJA1051TK/3/1J",
+    "device": "b09aad0628a147c489a9ccd776b82f8c",
+    "symbol": "45a9853ddbd9455889746fe5e8a6d658"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e6305",
+    "designator": "R76",
+    "name": "={Value}",
+    "value": "120Ω",
+    "part": "0603WAF1200T5E",
+    "device": "431fab2aaaa54496a2e633dfed56646f",
+    "symbol": "9477d3a3da214c83bd117bce3a899f56"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e6381",
+    "designator": "H32",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "2.54-1*2",
+    "device": "f6ba020b877945f5aaeaa8bd81b8927a",
+    "symbol": "e0c79e1348fe44f7ae951e15990cce38"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e7144",
+    "designator": "U35",
+    "name": "={Manufacturer Part}",
+    "value": null,
+    "part": "B2B-XH-A(LF)(SN)",
+    "device": "0178a93adf7f4e4f933ee67f717ad584",
+    "symbol": "eef2840e06a24628a71b27f88f6551b4"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e7765",
+    "designator": "C46",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  },
+  {
+    "sheet": "8.esch",
+    "id": "e7799",
+    "designator": "C47",
+    "name": "={Value}",
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "device": "4e73a6484c7b46dea498f90397f8e728",
+    "symbol": "a02c81581e6647168f933b21500e85fe"
+  }
+]

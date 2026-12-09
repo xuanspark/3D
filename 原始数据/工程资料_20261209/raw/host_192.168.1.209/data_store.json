@@ -1,0 +1,8 @@
+{
+  "host": "192.168.1.209",
+  "captured_at": "2026-12-09T08:45:25.092999+00:00",
+  "command": "curl -fsS --max-time 10 http://127.0.0.1:7125/server/temperature_store\ncurl -fsS --max-time 10 http://127.0.0.1:7125/server/gcode_store",
+  "stdout": "{\"result\": {}}{\"result\": {\"gcode_store\": []}}",
+  "stderr": "",
+  "exit_code": 0
+}

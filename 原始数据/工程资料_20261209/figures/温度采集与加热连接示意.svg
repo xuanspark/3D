@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+  <style>
+    text { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; fill: #183045; font-size: 19px; }
+    .title { font-size: 30px; font-weight: bold; }
+    .sub { font-size: 22px; font-weight: bold; }
+    .note { font-size: 17px; fill: #526675; }
+    .box { fill: #f2f7fb; stroke: #33789b; stroke-width: 2; rx: 10; }
+    .wire { fill: none; stroke: #236987; stroke-width: 3; }
+    .power { fill: none; stroke: #b35c38; stroke-width: 3; }
+  </style>
+  <rect width="1400" height="920" fill="white"/>
+  <text x="45" y="50" class="title">温度采集与加热连接示意</text>
+  <text x="45" y="83" class="note">依据用户 EDA 工程与 PCB 网表整理；设计示意，非实物测量。输入电压、负载功率和实际装配仍待核对。</text>
+  <text x="45" y="133" class="sub">一、两路 NTC 分压采集</text>
+  <text x="110" y="185">3V3A</text>
+  <path d="M150 198 V225" class="wire"/>
+  <rect x="70" y="225" width="160" height="62" class="box"/>
+  <text x="89" y="263">R26 4.7 kΩ</text>
+  <path d="M150 287 V335 H445 M150 335 V380 M325 335 V380" class="wire"/>
+  <circle cx="150" cy="335" r="5" fill="#236987"/>
+  <rect x="65" y="380" width="170" height="70" class="box"/>
+  <text x="82" y="410">CN5 外接 NTC</text>
+  <text x="89" y="437" class="note">pin1 → pin2</text>
+  <rect x="260" y="380" width="135" height="70" class="box"/>
+  <text x="275" y="422">C38 10 µF</text>
+  <path d="M150 450 V480 H325 V450" class="wire"/>
+  <text x="195" y="508">GND</text>
+  <rect x="445" y="300" width="190" height="70" class="box"/>
+  <text x="463" y="330">TE4 → PB1 ADC</text>
+  <text x="472" y="356" class="note">喷头反馈</text>
+  <text x="790" y="185">3V3A</text>
+  <path d="M830 198 V225" class="wire"/>
+  <rect x="750" y="225" width="160" height="62" class="box"/>
+  <text x="769" y="263">R27 4.7 kΩ</text>
+  <path d="M830 287 V335 H1125 M830 335 V380 M1005 335 V380" class="wire"/>
+  <circle cx="830" cy="335" r="5" fill="#236987"/>
+  <rect x="745" y="380" width="170" height="70" class="box"/>
+  <text x="762" y="410">CN6 外接 NTC</text>
+  <text x="769" y="437" class="note">pin1 → pin2</text>
+  <rect x="940" y="380" width="135" height="70" class="box"/>
+  <text x="955" y="422">C39 10 µF</text>
+  <path d="M830 450 V480 H1005 V450" class="wire"/>
+  <text x="875" y="508">GND</text>
+  <rect x="1125" y="300" width="215" height="70" class="box"/>
+  <text x="1143" y="330">TB → PB0 ADC</text>
+  <text x="1162" y="356" class="note">热床反馈</text>
+  <text x="45" y="550" class="note">U1：VREF+（21）与 VDDA（22）接 3V3A，VSSA（20）接 GND。配置热敏模型为 EPCOS 100K B57560G104F。</text>
+  <text x="45" y="605" class="sub">二、加热控制与低侧功率开关（功能连接，省略栅极周边元件）</text>
+  <rect x="45" y="650" width="220" height="65" class="box"/>
+  <text x="64" y="690">PB3 / E2-HEATER</text>
+  <path d="M265 682 H330 M520 682 H590" class="wire"/>
+  <rect x="330" y="650" width="190" height="65" class="box"/>
+  <text x="355" y="690">U25 EL357N</text>
+  <rect x="590" y="650" width="245" height="65" class="box"/>
+  <text x="609" y="690">Q3 NCE30H12K</text>
+  <path d="M835 682 H900" class="power"/>
+  <rect x="900" y="640" width="440" height="85" class="box"/>
+  <text x="922" y="673">U26 pin2 → MOS 漏极，源极 → GND</text>
+  <text x="922" y="704">U26 pin1 → VCC；负载跨接 pin1/pin2</text>
+  <rect x="45" y="760" width="220" height="65" class="box"/>
+  <text x="57" y="800">PB4 / HEATED-BED</text>
+  <path d="M265 792 H330 M520 792 H590" class="wire"/>
+  <rect x="330" y="760" width="190" height="65" class="box"/>
+  <text x="355" y="800">U27 EL357N</text>
+  <rect x="590" y="760" width="245" height="65" class="box"/>
+  <text x="609" y="800">Q4 NCE30H15K</text>
+  <path d="M835 792 H900" class="power"/>
+  <rect x="900" y="750" width="440" height="85" class="box"/>
+  <text x="922" y="783">U28 pin2 → MOS 漏极，源极 → GND</text>
+  <text x="922" y="814">U28 pin1 → VCC；负载跨接 pin1/pin2</text>
+  <text x="45" y="876" class="note">光耦两侧共地，不能据此宣称完全电气隔离；本图不含未经证实的急停继电器或实体切断回路。</text>
+</svg>

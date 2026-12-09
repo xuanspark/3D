@@ -1,0 +1,488 @@
+=============== Log rollover at Thu Nov 26 06:56:44 2026 ===============
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Thu Nov 26 06:56:44 2026 (1795676204.8 14.5)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140126150117264: New connection
+webhooks client 140126150117264: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026

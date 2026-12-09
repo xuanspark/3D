@@ -1,0 +1,5282 @@
+[
+  {
+    "designator": "U36",
+    "pad": "1",
+    "pin_name": "",
+    "net": "+5V"
+  },
+  {
+    "designator": "U36",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U36",
+    "pad": "3",
+    "pin_name": "",
+    "net": "+5V"
+  },
+  {
+    "designator": "U36",
+    "pad": "4",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "U36",
+    "pad": "5",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "P1",
+    "pad": "3",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "P1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "HVCC"
+  },
+  {
+    "designator": "P1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H29",
+    "pad": "2",
+    "pin_name": "",
+    "net": "X-MIN"
+  },
+  {
+    "designator": "H29",
+    "pad": "1",
+    "pin_name": "",
+    "net": "X-DIAG"
+  },
+  {
+    "designator": "C2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C5",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C5",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U12",
+    "pad": "1",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U12",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U12",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U12",
+    "pad": "4",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "U12",
+    "pad": "5",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "C6",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C6",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H18",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H18",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N12064"
+  },
+  {
+    "designator": "H18",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "C8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H19",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H19",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N2743"
+  },
+  {
+    "designator": "H19",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C9",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "C9",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "RESET"
+  },
+  {
+    "designator": "H20",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H20",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N2947"
+  },
+  {
+    "designator": "H20",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C10",
+    "pad": "2",
+    "pin_name": "",
+    "net": "RESET"
+  },
+  {
+    "designator": "C10",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H28",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H28",
+    "pad": "2",
+    "pin_name": "",
+    "net": "UART-TX"
+  },
+  {
+    "designator": "H28",
+    "pad": "1",
+    "pin_name": "",
+    "net": "UART-RX"
+  },
+  {
+    "designator": "C11",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$1N8781"
+  },
+  {
+    "designator": "C11",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U11",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U11",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$3N1107"
+  },
+  {
+    "designator": "U11",
+    "pad": "3",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "U11",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$3N1094"
+  },
+  {
+    "designator": "U11",
+    "pad": "5",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "U11",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$3N1088"
+  },
+  {
+    "designator": "C12",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$1N8811"
+  },
+  {
+    "designator": "C12",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H21",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H21",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N4702"
+  },
+  {
+    "designator": "H21",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C13",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C13",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$1N10365"
+  },
+  {
+    "designator": "C14",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C14",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$1N16420"
+  },
+  {
+    "designator": "X1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$1N16420"
+  },
+  {
+    "designator": "X1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "X1",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$1N10365"
+  },
+  {
+    "designator": "X1",
+    "pad": "4",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C24",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C24",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "H22",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H22",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N5591"
+  },
+  {
+    "designator": "H22",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "BOOT0"
+  },
+  {
+    "designator": "R3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C25",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C25",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "J8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "J8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "BOOT0"
+  },
+  {
+    "designator": "J8",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "J8",
+    "pad": "4",
+    "pin_name": "",
+    "net": "FAN0/SWDIO"
+  },
+  {
+    "designator": "J8",
+    "pad": "5",
+    "pin_name": "",
+    "net": "FAN1/SWCLK"
+  },
+  {
+    "designator": "R5",
+    "pad": "2",
+    "pin_name": "",
+    "net": "FAN2"
+  },
+  {
+    "designator": "R5",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C26",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$3N1088"
+  },
+  {
+    "designator": "C26",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1107"
+  },
+  {
+    "designator": "C16",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$1N21126"
+  },
+  {
+    "designator": "C16",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H23",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H23",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N6321"
+  },
+  {
+    "designator": "H23",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R6",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R6",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$1N22476"
+  },
+  {
+    "designator": "L1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "L1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1107"
+  },
+  {
+    "designator": "R7",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$1N22476"
+  },
+  {
+    "designator": "R7",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "X-STEP"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N1791"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N1799"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N1807"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N1815"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "HVCC"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "X-EN"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N3884"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N3886"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N3888"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N3890"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N2565"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "X-DIR"
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "X-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": "X-DIAG"
+  },
+  {
+    "designator": "C27",
+    "pad": "2",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "C27",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C15",
+    "pad": "1",
+    "pin_name": "",
+    "net": "HVCC"
+  },
+  {
+    "designator": "C15",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N3890"
+  },
+  {
+    "designator": "H3",
+    "pad": "3",
+    "pin_name": "",
+    "net": "X-CS/PDN"
+  },
+  {
+    "designator": "H3",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N3888"
+  },
+  {
+    "designator": "H3",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H3",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N3886"
+  },
+  {
+    "designator": "H3",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H3",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N3884"
+  },
+  {
+    "designator": "C28",
+    "pad": "2",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "C28",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N2565"
+  },
+  {
+    "designator": "H4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H4",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H4",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H30",
+    "pad": "2",
+    "pin_name": "",
+    "net": "Y-MIN"
+  },
+  {
+    "designator": "H30",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Y-DIAG"
+  },
+  {
+    "designator": "U2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N1791"
+  },
+  {
+    "designator": "U2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N1799"
+  },
+  {
+    "designator": "U2",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N1807"
+  },
+  {
+    "designator": "U2",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N1815"
+  },
+  {
+    "designator": "R15",
+    "pad": "2",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "R15",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1093"
+  },
+  {
+    "designator": "R4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "X-EN"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "Y-STEP"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N3268"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N3269"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N3270"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N3271"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "HVCC"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Y-EN"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N4404"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N4406"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N4408"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N4410"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N3277"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "Y-DIR"
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "Y-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": "Y-DIAG"
+  },
+  {
+    "designator": "R16",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$3N1093"
+  },
+  {
+    "designator": "R16",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1094"
+  },
+  {
+    "designator": "C17",
+    "pad": "1",
+    "pin_name": "",
+    "net": "HVCC"
+  },
+  {
+    "designator": "C17",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N4410"
+  },
+  {
+    "designator": "H1",
+    "pad": "3",
+    "pin_name": "",
+    "net": "Y-CS/PDN"
+  },
+  {
+    "designator": "H1",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N4408"
+  },
+  {
+    "designator": "H1",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H1",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N4406"
+  },
+  {
+    "designator": "H1",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H1",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N4404"
+  },
+  {
+    "designator": "R17",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R17",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1094"
+  },
+  {
+    "designator": "H2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N3277"
+  },
+  {
+    "designator": "H2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H2",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H2",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N3268"
+  },
+  {
+    "designator": "U3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N3269"
+  },
+  {
+    "designator": "U3",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N3270"
+  },
+  {
+    "designator": "U3",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N3271"
+  },
+  {
+    "designator": "C29",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$3N1093"
+  },
+  {
+    "designator": "C29",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1094"
+  },
+  {
+    "designator": "R8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Y-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "100",
+    "pin_name": "VDD",
+    "net": "3V3"
+  },
+  {
+    "designator": "U1",
+    "pad": "99",
+    "pin_name": "VSS",
+    "net": "GND"
+  },
+  {
+    "designator": "U1",
+    "pad": "98",
+    "pin_name": "PE1",
+    "net": "E4-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "97",
+    "pin_name": "PE0",
+    "net": "E4-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "96",
+    "pin_name": "PB9",
+    "net": "CAN-TX1"
+  },
+  {
+    "designator": "U1",
+    "pad": "95",
+    "pin_name": "PB8",
+    "net": "CAN-RX1"
+  },
+  {
+    "designator": "U1",
+    "pad": "94",
+    "pin_name": "BOOT0",
+    "net": "BOOT0"
+  },
+  {
+    "designator": "U1",
+    "pad": "93",
+    "pin_name": "PB7",
+    "net": "LED-B"
+  },
+  {
+    "designator": "U1",
+    "pad": "92",
+    "pin_name": "PB6",
+    "net": "LED-R"
+  },
+  {
+    "designator": "U1",
+    "pad": "91",
+    "pin_name": "PB5",
+    "net": "LED-G"
+  },
+  {
+    "designator": "U1",
+    "pad": "90",
+    "pin_name": "PB4(NJTRST)",
+    "net": "HEATED-BED"
+  },
+  {
+    "designator": "U1",
+    "pad": "89",
+    "pin_name": "PB3(JTDOTRACESWO)",
+    "net": "E2-HEATER"
+  },
+  {
+    "designator": "U1",
+    "pad": "88",
+    "pin_name": "PD7",
+    "net": "E0-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "87",
+    "pin_name": "PD6",
+    "net": "E0-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "86",
+    "pin_name": "PD5",
+    "net": "E0-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "85",
+    "pin_name": "PD4",
+    "net": "E0-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "84",
+    "pin_name": "PD3",
+    "net": "NEO-PIXEL"
+  },
+  {
+    "designator": "U1",
+    "pad": "83",
+    "pin_name": "PD2",
+    "net": "LCD_RS"
+  },
+  {
+    "designator": "U1",
+    "pad": "82",
+    "pin_name": "PD1",
+    "net": "LCD_D6"
+  },
+  {
+    "designator": "U1",
+    "pad": "81",
+    "pin_name": "PD0",
+    "net": "LCD_D7"
+  },
+  {
+    "designator": "U1",
+    "pad": "80",
+    "pin_name": "PC12",
+    "net": "LCD_D5"
+  },
+  {
+    "designator": "U1",
+    "pad": "79",
+    "pin_name": "PC11",
+    "net": "LCD_EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "78",
+    "pin_name": "PC10",
+    "net": "LCD_D4"
+  },
+  {
+    "designator": "U1",
+    "pad": "77",
+    "pin_name": "PA15(JTDI)",
+    "net": "E3-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "76",
+    "pin_name": "PA14(JTCK-SWCLK)",
+    "net": "FAN1/SWCLK"
+  },
+  {
+    "designator": "U1",
+    "pad": "75",
+    "pin_name": "VDD",
+    "net": "3V3"
+  },
+  {
+    "designator": "U1",
+    "pad": "74",
+    "pin_name": "VSS",
+    "net": "GND"
+  },
+  {
+    "designator": "U1",
+    "pad": "73",
+    "pin_name": "VCAP_2",
+    "net": "$1N8811"
+  },
+  {
+    "designator": "U1",
+    "pad": "72",
+    "pin_name": "PA13(JTMS-SWDIO)",
+    "net": "FAN0/SWDIO"
+  },
+  {
+    "designator": "U1",
+    "pad": "71",
+    "pin_name": "PA12",
+    "net": "USB-DP"
+  },
+  {
+    "designator": "U1",
+    "pad": "70",
+    "pin_name": "PA11",
+    "net": "USB-DM"
+  },
+  {
+    "designator": "U1",
+    "pad": "69",
+    "pin_name": "PA10",
+    "net": "UART-RX"
+  },
+  {
+    "designator": "U1",
+    "pad": "68",
+    "pin_name": "PA9",
+    "net": "UART-TX"
+  },
+  {
+    "designator": "U1",
+    "pad": "67",
+    "pin_name": "PA8",
+    "net": "ENC_C"
+  },
+  {
+    "designator": "U1",
+    "pad": "66",
+    "pin_name": "PC9",
+    "net": "BEEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "65",
+    "pin_name": "PC8",
+    "net": "E1-HEATER"
+  },
+  {
+    "designator": "U1",
+    "pad": "64",
+    "pin_name": "PC7",
+    "net": "ENC_B"
+  },
+  {
+    "designator": "U1",
+    "pad": "63",
+    "pin_name": "PC6",
+    "net": "ENC_A"
+  },
+  {
+    "designator": "U1",
+    "pad": "62",
+    "pin_name": "PD15",
+    "net": "Z-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "61",
+    "pin_name": "PD14",
+    "net": "Z-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "60",
+    "pin_name": "PD13",
+    "net": "Z-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "59",
+    "pin_name": "PD12",
+    "net": "E3-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "58",
+    "pin_name": "PD11",
+    "net": "E4-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "57",
+    "pin_name": "PD10",
+    "net": "Z-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "56",
+    "pin_name": "PD9",
+    "net": "Y-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "55",
+    "pin_name": "PD8",
+    "net": "Y-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "54",
+    "pin_name": "PB15",
+    "net": "E0-HEATER"
+  },
+  {
+    "designator": "U1",
+    "pad": "53",
+    "pin_name": "PB14",
+    "net": "X-MIN"
+  },
+  {
+    "designator": "U1",
+    "pad": "52",
+    "pin_name": "PB13",
+    "net": "Y-MIN"
+  },
+  {
+    "designator": "U1",
+    "pad": "51",
+    "pin_name": "PB12",
+    "net": "Y-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "50",
+    "pin_name": "VDD",
+    "net": "3V3"
+  },
+  {
+    "designator": "U1",
+    "pad": "49",
+    "pin_name": "VCAP_1",
+    "net": "$1N8781"
+  },
+  {
+    "designator": "U1",
+    "pad": "48",
+    "pin_name": "PB11",
+    "net": "$1N21126"
+  },
+  {
+    "designator": "U1",
+    "pad": "47",
+    "pin_name": "PB10",
+    "net": "SD-DET"
+  },
+  {
+    "designator": "U1",
+    "pad": "46",
+    "pin_name": "PE15",
+    "net": "Y-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "45",
+    "pin_name": "PE14",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "U1",
+    "pad": "44",
+    "pin_name": "PE13",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "U1",
+    "pad": "43",
+    "pin_name": "PE12",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "U1",
+    "pad": "42",
+    "pin_name": "PE11",
+    "net": "X-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "41",
+    "pin_name": "PE10",
+    "net": "X-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "40",
+    "pin_name": "PE9",
+    "net": "X-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "39",
+    "pin_name": "PE8",
+    "net": "E3-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "38",
+    "pin_name": "PE7",
+    "net": "X-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "37",
+    "pin_name": "PB2-BOOT1(PB2)",
+    "net": "FAN2"
+  },
+  {
+    "designator": "U1",
+    "pad": "36",
+    "pin_name": "PB1",
+    "net": "TE4"
+  },
+  {
+    "designator": "U1",
+    "pad": "35",
+    "pin_name": "PB0",
+    "net": "TB"
+  },
+  {
+    "designator": "U1",
+    "pad": "34",
+    "pin_name": "PC5",
+    "net": "E4-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "33",
+    "pin_name": "PC4",
+    "net": "E3-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "32",
+    "pin_name": "PA7",
+    "net": "SD-MOSI"
+  },
+  {
+    "designator": "U1",
+    "pad": "31",
+    "pin_name": "PA6",
+    "net": "SD-MISO"
+  },
+  {
+    "designator": "U1",
+    "pad": "30",
+    "pin_name": "PA5",
+    "net": "SD-SCK"
+  },
+  {
+    "designator": "U1",
+    "pad": "29",
+    "pin_name": "PA4",
+    "net": "SD-CS"
+  },
+  {
+    "designator": "U1",
+    "pad": "28",
+    "pin_name": "VDD",
+    "net": "3V3"
+  },
+  {
+    "designator": "U1",
+    "pad": "27",
+    "pin_name": "VSS",
+    "net": "GND"
+  },
+  {
+    "designator": "U1",
+    "pad": "26",
+    "pin_name": "PA3",
+    "net": "X-MAX"
+  },
+  {
+    "designator": "U1",
+    "pad": "25",
+    "pin_name": "PA2",
+    "net": "Y-MAX"
+  },
+  {
+    "designator": "U1",
+    "pad": "24",
+    "pin_name": "PA1",
+    "net": "Z-MAX"
+  },
+  {
+    "designator": "U1",
+    "pad": "23",
+    "pin_name": "PA0-WKUP(PA0)",
+    "net": "Z-MIN"
+  },
+  {
+    "designator": "U1",
+    "pad": "22",
+    "pin_name": "VDDA",
+    "net": "3V3A"
+  },
+  {
+    "designator": "U1",
+    "pad": "21",
+    "pin_name": "VREF+",
+    "net": "3V3A"
+  },
+  {
+    "designator": "U1",
+    "pad": "20",
+    "pin_name": "VSSA",
+    "net": "GND"
+  },
+  {
+    "designator": "U1",
+    "pad": "19",
+    "pin_name": "VDD",
+    "net": "$1N22476"
+  },
+  {
+    "designator": "U1",
+    "pad": "18",
+    "pin_name": "PC3",
+    "net": "TE3"
+  },
+  {
+    "designator": "U1",
+    "pad": "17",
+    "pin_name": "PC2",
+    "net": "TE2"
+  },
+  {
+    "designator": "U1",
+    "pad": "16",
+    "pin_name": "PC1",
+    "net": "TE1"
+  },
+  {
+    "designator": "U1",
+    "pad": "15",
+    "pin_name": "PC0",
+    "net": "TE0"
+  },
+  {
+    "designator": "U1",
+    "pad": "14",
+    "pin_name": "NRST",
+    "net": "RESET"
+  },
+  {
+    "designator": "U1",
+    "pad": "13",
+    "pin_name": "PH1-OSC_OUT(PH1)",
+    "net": "$1N16420"
+  },
+  {
+    "designator": "U1",
+    "pad": "12",
+    "pin_name": "PH0-OSC_IN(PH0)",
+    "net": "$1N10365"
+  },
+  {
+    "designator": "U1",
+    "pad": "11",
+    "pin_name": "VDD",
+    "net": "3V3"
+  },
+  {
+    "designator": "U1",
+    "pad": "10",
+    "pin_name": "VSS",
+    "net": "GND"
+  },
+  {
+    "designator": "U1",
+    "pad": "9",
+    "pin_name": "PC15-OSC32_OUT(PC15)",
+    "net": "E2-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "8",
+    "pin_name": "PC14-OSC32_IN(PC14)",
+    "net": "E1-CS/PDN"
+  },
+  {
+    "designator": "U1",
+    "pad": "7",
+    "pin_name": "PC13",
+    "net": "E1-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "6",
+    "pin_name": "VBAT",
+    "net": "3V3"
+  },
+  {
+    "designator": "U1",
+    "pad": "5",
+    "pin_name": "PE6",
+    "net": "E1-STEP"
+  },
+  {
+    "designator": "U1",
+    "pad": "4",
+    "pin_name": "PE5",
+    "net": "E1-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "3",
+    "pin_name": "PE4",
+    "net": "E2-DIR"
+  },
+  {
+    "designator": "U1",
+    "pad": "2",
+    "pin_name": "PE3",
+    "net": "E2-EN"
+  },
+  {
+    "designator": "U1",
+    "pad": "1",
+    "pin_name": "PE2",
+    "net": "E2-STEP"
+  },
+  {
+    "designator": "C30",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C30",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C31",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C31",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R19",
+    "pad": "2",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "R19",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1100"
+  },
+  {
+    "designator": "R20",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R20",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1101"
+  },
+  {
+    "designator": "LED2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1100"
+  },
+  {
+    "designator": "LED2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "LED3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N1101"
+  },
+  {
+    "designator": "LED3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C32",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "C32",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C33",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C33",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R21",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R21",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N2524"
+  },
+  {
+    "designator": "LED4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N2524"
+  },
+  {
+    "designator": "LED4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R18",
+    "pad": "2",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R18",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N2855"
+  },
+  {
+    "designator": "LED1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$3N2855"
+  },
+  {
+    "designator": "LED1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE0"
+  },
+  {
+    "designator": "CN1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R22",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R22",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE0"
+  },
+  {
+    "designator": "C34",
+    "pad": "2",
+    "pin_name": "",
+    "net": "TE0"
+  },
+  {
+    "designator": "C34",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE1"
+  },
+  {
+    "designator": "CN2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R23",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R23",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE1"
+  },
+  {
+    "designator": "C35",
+    "pad": "2",
+    "pin_name": "",
+    "net": "TE1"
+  },
+  {
+    "designator": "C35",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE2"
+  },
+  {
+    "designator": "CN3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R24",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R24",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE2"
+  },
+  {
+    "designator": "C36",
+    "pad": "2",
+    "pin_name": "",
+    "net": "TE2"
+  },
+  {
+    "designator": "C36",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE3"
+  },
+  {
+    "designator": "CN4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R25",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R25",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE3"
+  },
+  {
+    "designator": "C37",
+    "pad": "2",
+    "pin_name": "",
+    "net": "TE3"
+  },
+  {
+    "designator": "C37",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN5",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE4"
+  },
+  {
+    "designator": "CN5",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R26",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R26",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TE4"
+  },
+  {
+    "designator": "C38",
+    "pad": "2",
+    "pin_name": "",
+    "net": "TE4"
+  },
+  {
+    "designator": "C38",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN6",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TB"
+  },
+  {
+    "designator": "CN6",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H31",
+    "pad": "2",
+    "pin_name": "",
+    "net": "Z-MIN"
+  },
+  {
+    "designator": "H31",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Z-DIAG"
+  },
+  {
+    "designator": "R27",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3A"
+  },
+  {
+    "designator": "R27",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TB"
+  },
+  {
+    "designator": "C39",
+    "pad": "2",
+    "pin_name": "",
+    "net": "TB"
+  },
+  {
+    "designator": "C39",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U14",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N271"
+  },
+  {
+    "designator": "U14",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U14",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N621"
+  },
+  {
+    "designator": "R28",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N271"
+  },
+  {
+    "designator": "R28",
+    "pad": "1",
+    "pin_name": "",
+    "net": "FAN0/SWDIO"
+  },
+  {
+    "designator": "R29",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N271"
+  },
+  {
+    "designator": "R29",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN7",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N12064"
+  },
+  {
+    "designator": "CN7",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N621"
+  },
+  {
+    "designator": "U15",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N1146"
+  },
+  {
+    "designator": "U15",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U15",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N1150"
+  },
+  {
+    "designator": "R30",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1146"
+  },
+  {
+    "designator": "R30",
+    "pad": "1",
+    "pin_name": "",
+    "net": "FAN1/SWCLK"
+  },
+  {
+    "designator": "R31",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1146"
+  },
+  {
+    "designator": "R31",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N2743"
+  },
+  {
+    "designator": "CN8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1150"
+  },
+  {
+    "designator": "U16",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N1696"
+  },
+  {
+    "designator": "U16",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U16",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N1700"
+  },
+  {
+    "designator": "R32",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1696"
+  },
+  {
+    "designator": "R32",
+    "pad": "1",
+    "pin_name": "",
+    "net": "FAN2"
+  },
+  {
+    "designator": "U37",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N4702"
+  },
+  {
+    "designator": "U37",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N4699"
+  },
+  {
+    "designator": "R33",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1696"
+  },
+  {
+    "designator": "R33",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN9",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N2947"
+  },
+  {
+    "designator": "CN9",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1700"
+  },
+  {
+    "designator": "H17",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H17",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N2183"
+  },
+  {
+    "designator": "H17",
+    "pad": "1",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "R34",
+    "pad": "2",
+    "pin_name": "",
+    "net": "FAN0/SWDIO"
+  },
+  {
+    "designator": "R34",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N3392"
+  },
+  {
+    "designator": "LED5",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "LED5",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N3392"
+  },
+  {
+    "designator": "R35",
+    "pad": "2",
+    "pin_name": "",
+    "net": "FAN1/SWCLK"
+  },
+  {
+    "designator": "R35",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N3601"
+  },
+  {
+    "designator": "U38",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N12064"
+  },
+  {
+    "designator": "U38",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N621"
+  },
+  {
+    "designator": "LED6",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "LED6",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N3601"
+  },
+  {
+    "designator": "R36",
+    "pad": "2",
+    "pin_name": "",
+    "net": "FAN2"
+  },
+  {
+    "designator": "R36",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N3778"
+  },
+  {
+    "designator": "U39",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N2947"
+  },
+  {
+    "designator": "U39",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1700"
+  },
+  {
+    "designator": "LED7",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "LED7",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N3778"
+  },
+  {
+    "designator": "U40",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N5591"
+  },
+  {
+    "designator": "U40",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N5593"
+  },
+  {
+    "designator": "U18",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N4697"
+  },
+  {
+    "designator": "U18",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U18",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N4699"
+  },
+  {
+    "designator": "U41",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N6321"
+  },
+  {
+    "designator": "U41",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N6323"
+  },
+  {
+    "designator": "R37",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N4697"
+  },
+  {
+    "designator": "R37",
+    "pad": "1",
+    "pin_name": "",
+    "net": "LED-B"
+  },
+  {
+    "designator": "R38",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N4697"
+  },
+  {
+    "designator": "R38",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN10",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N4702"
+  },
+  {
+    "designator": "CN10",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N4699"
+  },
+  {
+    "designator": "U19",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N5595"
+  },
+  {
+    "designator": "U19",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U19",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N5593"
+  },
+  {
+    "designator": "R39",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N5595"
+  },
+  {
+    "designator": "R39",
+    "pad": "1",
+    "pin_name": "",
+    "net": "LED-R"
+  },
+  {
+    "designator": "R40",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N5595"
+  },
+  {
+    "designator": "R40",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN11",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N5591"
+  },
+  {
+    "designator": "CN11",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N5593"
+  },
+  {
+    "designator": "U20",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N6325"
+  },
+  {
+    "designator": "U20",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U20",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N6323"
+  },
+  {
+    "designator": "R41",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N6325"
+  },
+  {
+    "designator": "R41",
+    "pad": "1",
+    "pin_name": "",
+    "net": "LED-G"
+  },
+  {
+    "designator": "R42",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N6325"
+  },
+  {
+    "designator": "R42",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "CN12",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N6321"
+  },
+  {
+    "designator": "CN12",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N6323"
+  },
+  {
+    "designator": "H24",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N4702"
+  },
+  {
+    "designator": "H24",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N4699"
+  },
+  {
+    "designator": "H24",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$5N5593"
+  },
+  {
+    "designator": "H24",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$5N6323"
+  },
+  {
+    "designator": "R43",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N306"
+  },
+  {
+    "designator": "R43",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E0-HEATER"
+  },
+  {
+    "designator": "U21",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N306"
+  },
+  {
+    "designator": "U21",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U21",
+    "pad": "4",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U21",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$6N488"
+  },
+  {
+    "designator": "R44",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N755"
+  },
+  {
+    "designator": "R44",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N488"
+  },
+  {
+    "designator": "R45",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N488"
+  },
+  {
+    "designator": "R45",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q1",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N1061"
+  },
+  {
+    "designator": "Q1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N755"
+  },
+  {
+    "designator": "R46",
+    "pad": "2",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R46",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N1316"
+  },
+  {
+    "designator": "LED8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N1061"
+  },
+  {
+    "designator": "LED8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N1316"
+  },
+  {
+    "designator": "U42",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$5N2743"
+  },
+  {
+    "designator": "U42",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$5N1150"
+  },
+  {
+    "designator": "R47",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N2424"
+  },
+  {
+    "designator": "R47",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E1-HEATER"
+  },
+  {
+    "designator": "U23",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N2424"
+  },
+  {
+    "designator": "U23",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U23",
+    "pad": "4",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U23",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$6N2426"
+  },
+  {
+    "designator": "R48",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N2428"
+  },
+  {
+    "designator": "R48",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N2426"
+  },
+  {
+    "designator": "R49",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N2426"
+  },
+  {
+    "designator": "R49",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q2",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N2432"
+  },
+  {
+    "designator": "Q2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N2428"
+  },
+  {
+    "designator": "R50",
+    "pad": "2",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R50",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N2430"
+  },
+  {
+    "designator": "LED9",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N2432"
+  },
+  {
+    "designator": "LED9",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N2430"
+  },
+  {
+    "designator": "R51",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N3525"
+  },
+  {
+    "designator": "R51",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E2-HEATER"
+  },
+  {
+    "designator": "U25",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N3525"
+  },
+  {
+    "designator": "U25",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U25",
+    "pad": "4",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U25",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$6N3527"
+  },
+  {
+    "designator": "R52",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N8183"
+  },
+  {
+    "designator": "R52",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N3527"
+  },
+  {
+    "designator": "R53",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N3527"
+  },
+  {
+    "designator": "R53",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q3",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N3533"
+  },
+  {
+    "designator": "Q3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N8183"
+  },
+  {
+    "designator": "R54",
+    "pad": "2",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R54",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N3531"
+  },
+  {
+    "designator": "LED10",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N3533"
+  },
+  {
+    "designator": "LED10",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N3531"
+  },
+  {
+    "designator": "R55",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N4630"
+  },
+  {
+    "designator": "R55",
+    "pad": "1",
+    "pin_name": "",
+    "net": "HEATED-BED"
+  },
+  {
+    "designator": "U27",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N4630"
+  },
+  {
+    "designator": "U27",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U27",
+    "pad": "4",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U27",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$6N4632"
+  },
+  {
+    "designator": "R56",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N4634"
+  },
+  {
+    "designator": "R56",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N4632"
+  },
+  {
+    "designator": "R57",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N4632"
+  },
+  {
+    "designator": "R57",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Q4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N4638"
+  },
+  {
+    "designator": "Q4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N4634"
+  },
+  {
+    "designator": "Q4",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R58",
+    "pad": "2",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "R58",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N4636"
+  },
+  {
+    "designator": "LED11",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$6N4638"
+  },
+  {
+    "designator": "LED11",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N4636"
+  },
+  {
+    "designator": "R59",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R59",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N1418"
+  },
+  {
+    "designator": "R60",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N1418"
+  },
+  {
+    "designator": "R60",
+    "pad": "1",
+    "pin_name": "",
+    "net": "X-MIN"
+  },
+  {
+    "designator": "U29",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "U29",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U29",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$7N1418"
+  },
+  {
+    "designator": "C40",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N1418"
+  },
+  {
+    "designator": "C40",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R61",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R61",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N2154"
+  },
+  {
+    "designator": "R62",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N2154"
+  },
+  {
+    "designator": "R62",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Z-MAX"
+  },
+  {
+    "designator": "U30",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "U30",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U30",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$7N2154"
+  },
+  {
+    "designator": "C41",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N2154"
+  },
+  {
+    "designator": "C41",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R63",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R63",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N2581"
+  },
+  {
+    "designator": "R64",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N2581"
+  },
+  {
+    "designator": "R64",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Y-MIN"
+  },
+  {
+    "designator": "U31",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "U31",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U31",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$7N2581"
+  },
+  {
+    "designator": "C42",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N2581"
+  },
+  {
+    "designator": "C42",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R65",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R65",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N3011"
+  },
+  {
+    "designator": "R66",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3011"
+  },
+  {
+    "designator": "R66",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Y-MAX"
+  },
+  {
+    "designator": "U32",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "U32",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U32",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$7N3011"
+  },
+  {
+    "designator": "C43",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3011"
+  },
+  {
+    "designator": "C43",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R67",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R67",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N3444"
+  },
+  {
+    "designator": "R68",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3444"
+  },
+  {
+    "designator": "R68",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Z-MIN"
+  },
+  {
+    "designator": "U33",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "U33",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U33",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$7N3444"
+  },
+  {
+    "designator": "C44",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3444"
+  },
+  {
+    "designator": "C44",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R69",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "R69",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N3880"
+  },
+  {
+    "designator": "R70",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3880"
+  },
+  {
+    "designator": "R70",
+    "pad": "1",
+    "pin_name": "",
+    "net": "X-MAX"
+  },
+  {
+    "designator": "U34",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N6826"
+  },
+  {
+    "designator": "U34",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U34",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$7N4861"
+  },
+  {
+    "designator": "C45",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3880"
+  },
+  {
+    "designator": "C45",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "D1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$7N4861"
+  },
+  {
+    "designator": "D1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N3880"
+  },
+  {
+    "designator": "USB1",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "USB1",
+    "pad": "2",
+    "pin_name": "",
+    "net": "USB-5V"
+  },
+  {
+    "designator": "USB1",
+    "pad": "3",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "USB1",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$8N677"
+  },
+  {
+    "designator": "USB1",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$8N789"
+  },
+  {
+    "designator": "USB1",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$8N767"
+  },
+  {
+    "designator": "USB1",
+    "pad": "7",
+    "pin_name": "",
+    "net": "$8N789"
+  },
+  {
+    "designator": "USB1",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$8N767"
+  },
+  {
+    "designator": "USB1",
+    "pad": "9",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "USB1",
+    "pad": "10",
+    "pin_name": "",
+    "net": "$8N566"
+  },
+  {
+    "designator": "USB1",
+    "pad": "11",
+    "pin_name": "",
+    "net": "USB-5V"
+  },
+  {
+    "designator": "USB1",
+    "pad": "12",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "USB1",
+    "pad": "13",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "USB1",
+    "pad": "14",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "USB1",
+    "pad": "13",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "USB1",
+    "pad": "14",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R71",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R71",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$8N566"
+  },
+  {
+    "designator": "R72",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "R72",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$8N677"
+  },
+  {
+    "designator": "R73",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$8N1518"
+  },
+  {
+    "designator": "R73",
+    "pad": "1",
+    "pin_name": "",
+    "net": "USB-DP"
+  },
+  {
+    "designator": "R74",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$8N1491"
+  },
+  {
+    "designator": "R74",
+    "pad": "1",
+    "pin_name": "",
+    "net": "USB-DM"
+  },
+  {
+    "designator": "R75",
+    "pad": "2",
+    "pin_name": "",
+    "net": "+5V"
+  },
+  {
+    "designator": "R75",
+    "pad": "1",
+    "pin_name": "",
+    "net": "USB-DP"
+  },
+  {
+    "designator": "D2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$8N789"
+  },
+  {
+    "designator": "D2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "D2",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$8N767"
+  },
+  {
+    "designator": "D2",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$8N1518"
+  },
+  {
+    "designator": "D2",
+    "pad": "5",
+    "pin_name": "",
+    "net": "+5V"
+  },
+  {
+    "designator": "D2",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$8N1491"
+  },
+  {
+    "designator": "H26",
+    "pad": "3",
+    "pin_name": "",
+    "net": "USB-5V"
+  },
+  {
+    "designator": "H26",
+    "pad": "2",
+    "pin_name": "",
+    "net": "+5V"
+  },
+  {
+    "designator": "H26",
+    "pad": "1",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "P2",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "P2",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "P2",
+    "pad": "3",
+    "pin_name": "",
+    "net": "RESET"
+  },
+  {
+    "designator": "P2",
+    "pad": "4",
+    "pin_name": "",
+    "net": "SD-DET"
+  },
+  {
+    "designator": "P2",
+    "pad": "5",
+    "pin_name": "",
+    "net": "SD-MOSI"
+  },
+  {
+    "designator": "P2",
+    "pad": "6",
+    "pin_name": "",
+    "net": "ENC_B"
+  },
+  {
+    "designator": "P2",
+    "pad": "7",
+    "pin_name": "",
+    "net": "SD-CS"
+  },
+  {
+    "designator": "P2",
+    "pad": "8",
+    "pin_name": "",
+    "net": "ENC_A"
+  },
+  {
+    "designator": "P2",
+    "pad": "9",
+    "pin_name": "",
+    "net": "SD-SCK"
+  },
+  {
+    "designator": "P2",
+    "pad": "10",
+    "pin_name": "",
+    "net": "SD-MISO"
+  },
+  {
+    "designator": "P3",
+    "pad": "1",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "P3",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "P3",
+    "pad": "3",
+    "pin_name": "",
+    "net": "LCD_D7"
+  },
+  {
+    "designator": "P3",
+    "pad": "4",
+    "pin_name": "",
+    "net": "LCD_D6"
+  },
+  {
+    "designator": "P3",
+    "pad": "5",
+    "pin_name": "",
+    "net": "LCD_D5"
+  },
+  {
+    "designator": "P3",
+    "pad": "6",
+    "pin_name": "",
+    "net": "LCD_D4"
+  },
+  {
+    "designator": "P3",
+    "pad": "7",
+    "pin_name": "",
+    "net": "LCD_RS"
+  },
+  {
+    "designator": "P3",
+    "pad": "8",
+    "pin_name": "",
+    "net": "LCD_EN"
+  },
+  {
+    "designator": "P3",
+    "pad": "9",
+    "pin_name": "",
+    "net": "ENC_C"
+  },
+  {
+    "designator": "P3",
+    "pad": "10",
+    "pin_name": "",
+    "net": "BEEP"
+  },
+  {
+    "designator": "U10",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U10",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "U22",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N1061"
+  },
+  {
+    "designator": "U22",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "U24",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N2432"
+  },
+  {
+    "designator": "U24",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "U26",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N3533"
+  },
+  {
+    "designator": "U26",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "U28",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$6N4638"
+  },
+  {
+    "designator": "U28",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "H27",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "H27",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$7N6826"
+  },
+  {
+    "designator": "H27",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "E1-STEP"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N7088"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N7089"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N7090"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N7091"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E1-EN"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N7102"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N7103"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N7104"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N7105"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N7097"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "E1-DIR"
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "E1-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "C20",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C20",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H9",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H9",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N7105"
+  },
+  {
+    "designator": "H9",
+    "pad": "3",
+    "pin_name": "",
+    "net": "E1-CS/PDN"
+  },
+  {
+    "designator": "H9",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N7104"
+  },
+  {
+    "designator": "H9",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H9",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N7103"
+  },
+  {
+    "designator": "H9",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H9",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N7102"
+  },
+  {
+    "designator": "H10",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N7097"
+  },
+  {
+    "designator": "H10",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H10",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H10",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U6",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N7088"
+  },
+  {
+    "designator": "U6",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N7089"
+  },
+  {
+    "designator": "U6",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N7090"
+  },
+  {
+    "designator": "U6",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N7091"
+  },
+  {
+    "designator": "R11",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R11",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E1-EN"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "Z-STEP"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N12646"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N12647"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N12648"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N12649"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Z-EN"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N12658"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N12659"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N12660"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N12661"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N12663"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "Z-DIR"
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "Z-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": "Z-DIAG"
+  },
+  {
+    "designator": "C18",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C18",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H5",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H5",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N12661"
+  },
+  {
+    "designator": "H5",
+    "pad": "3",
+    "pin_name": "",
+    "net": "Z-CS/PDN"
+  },
+  {
+    "designator": "H5",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N12660"
+  },
+  {
+    "designator": "H5",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H5",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N12659"
+  },
+  {
+    "designator": "H5",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H5",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N12658"
+  },
+  {
+    "designator": "H6",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N12663"
+  },
+  {
+    "designator": "H6",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H6",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H6",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U4",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N12646"
+  },
+  {
+    "designator": "U4",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N12647"
+  },
+  {
+    "designator": "U4",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N12648"
+  },
+  {
+    "designator": "U4",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N12649"
+  },
+  {
+    "designator": "R9",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R9",
+    "pad": "1",
+    "pin_name": "",
+    "net": "Z-EN"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "E0-STEP"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N13634"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N13635"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N13636"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N13637"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E0-EN"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N13646"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N13647"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N13648"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N13649"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N13651"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "E0-DIR"
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "E0-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "C19",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C19",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H7",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H7",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N13649"
+  },
+  {
+    "designator": "H7",
+    "pad": "3",
+    "pin_name": "",
+    "net": "E0-CS/PDN"
+  },
+  {
+    "designator": "H7",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N13648"
+  },
+  {
+    "designator": "H7",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H7",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N13647"
+  },
+  {
+    "designator": "H7",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H7",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N13646"
+  },
+  {
+    "designator": "H8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N13651"
+  },
+  {
+    "designator": "H8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H8",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H8",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U5",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N13634"
+  },
+  {
+    "designator": "U5",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N13635"
+  },
+  {
+    "designator": "U5",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N13636"
+  },
+  {
+    "designator": "U5",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N13637"
+  },
+  {
+    "designator": "R10",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R10",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E0-EN"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "E2-STEP"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N14628"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N14629"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N14630"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N14631"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E2-EN"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N14636"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N14637"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N14638"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N14639"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N14644"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "E2-DIR"
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "E2-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "C21",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C21",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H11",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H11",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N14639"
+  },
+  {
+    "designator": "H11",
+    "pad": "3",
+    "pin_name": "",
+    "net": "E2-CS/PDN"
+  },
+  {
+    "designator": "H11",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N14638"
+  },
+  {
+    "designator": "H11",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H11",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N14637"
+  },
+  {
+    "designator": "H11",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H11",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N14636"
+  },
+  {
+    "designator": "H12",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N14644"
+  },
+  {
+    "designator": "H12",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H12",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H12",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U7",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N14628"
+  },
+  {
+    "designator": "U7",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N14629"
+  },
+  {
+    "designator": "U7",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N14630"
+  },
+  {
+    "designator": "U7",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N14631"
+  },
+  {
+    "designator": "R12",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R12",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E2-EN"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "E3-STEP"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N15629"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N15630"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N15631"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N15632"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E3-EN"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N15637"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N15638"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N15639"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N15640"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N15645"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "E3-DIR"
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "E3-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "C22",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C22",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H13",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H13",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N15640"
+  },
+  {
+    "designator": "H13",
+    "pad": "3",
+    "pin_name": "",
+    "net": "E3-CS/PDN"
+  },
+  {
+    "designator": "H13",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N15639"
+  },
+  {
+    "designator": "H13",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H13",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N15638"
+  },
+  {
+    "designator": "H13",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H13",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N15637"
+  },
+  {
+    "designator": "H14",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N15645"
+  },
+  {
+    "designator": "H14",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H14",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H14",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U8",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N15629"
+  },
+  {
+    "designator": "U8",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N15630"
+  },
+  {
+    "designator": "U8",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N15631"
+  },
+  {
+    "designator": "U8",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N15632"
+  },
+  {
+    "designator": "R13",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R13",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E3-EN"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "7",
+    "pin_name": "",
+    "net": "E4-STEP"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "14",
+    "pin_name": "",
+    "net": "$2N16635"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "13",
+    "pin_name": "",
+    "net": "$2N16636"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "12",
+    "pin_name": "",
+    "net": "$2N16637"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "11",
+    "pin_name": "",
+    "net": "$2N16638"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "10",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "16",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "15",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E4-EN"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N16643"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N16644"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N16645"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "5",
+    "pin_name": "",
+    "net": "$2N16646"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N16651"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "8",
+    "pin_name": "",
+    "net": "E4-DIR"
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "17",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "E4-MOTOR",
+    "pad": "18",
+    "pin_name": "",
+    "net": ""
+  },
+  {
+    "designator": "C23",
+    "pad": "1",
+    "pin_name": "",
+    "net": "VCC"
+  },
+  {
+    "designator": "C23",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H15",
+    "pad": "1",
+    "pin_name": "",
+    "net": "TMC-MOSI"
+  },
+  {
+    "designator": "H15",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N16646"
+  },
+  {
+    "designator": "H15",
+    "pad": "3",
+    "pin_name": "",
+    "net": "E4-CS/PDN"
+  },
+  {
+    "designator": "H15",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N16645"
+  },
+  {
+    "designator": "H15",
+    "pad": "5",
+    "pin_name": "",
+    "net": "TMC-SCK"
+  },
+  {
+    "designator": "H15",
+    "pad": "6",
+    "pin_name": "",
+    "net": "$2N16644"
+  },
+  {
+    "designator": "H15",
+    "pad": "7",
+    "pin_name": "",
+    "net": "TMC-MISO"
+  },
+  {
+    "designator": "H15",
+    "pad": "8",
+    "pin_name": "",
+    "net": "$2N16643"
+  },
+  {
+    "designator": "H16",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N16651"
+  },
+  {
+    "designator": "H16",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H16",
+    "pad": "3",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "H16",
+    "pad": "4",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "U9",
+    "pad": "1",
+    "pin_name": "",
+    "net": "$2N16635"
+  },
+  {
+    "designator": "U9",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$2N16636"
+  },
+  {
+    "designator": "U9",
+    "pad": "3",
+    "pin_name": "",
+    "net": "$2N16637"
+  },
+  {
+    "designator": "U9",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$2N16638"
+  },
+  {
+    "designator": "R14",
+    "pad": "2",
+    "pin_name": "",
+    "net": "3V3P"
+  },
+  {
+    "designator": "R14",
+    "pad": "1",
+    "pin_name": "",
+    "net": "E4-EN"
+  },
+  {
+    "designator": "U17",
+    "pad": "1",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U17",
+    "pad": "2",
+    "pin_name": "",
+    "net": "NEO-PIXEL"
+  },
+  {
+    "designator": "U17",
+    "pad": "3",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U17",
+    "pad": "4",
+    "pin_name": "",
+    "net": "$5N2183"
+  },
+  {
+    "designator": "U17",
+    "pad": "5",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "C46",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C46",
+    "pad": "1",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "C47",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "C47",
+    "pad": "1",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "R76",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$8N6458"
+  },
+  {
+    "designator": "R76",
+    "pad": "1",
+    "pin_name": "",
+    "net": "CANL"
+  },
+  {
+    "designator": "U43",
+    "pad": "1",
+    "pin_name": "",
+    "net": "CAN-TX1"
+  },
+  {
+    "designator": "U43",
+    "pad": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U43",
+    "pad": "3",
+    "pin_name": "",
+    "net": "DC_5V"
+  },
+  {
+    "designator": "U43",
+    "pad": "4",
+    "pin_name": "",
+    "net": "CAN-RX1"
+  },
+  {
+    "designator": "U43",
+    "pad": "5",
+    "pin_name": "",
+    "net": "3V3"
+  },
+  {
+    "designator": "U43",
+    "pad": "6",
+    "pin_name": "",
+    "net": "CANL"
+  },
+  {
+    "designator": "U43",
+    "pad": "7",
+    "pin_name": "",
+    "net": "CANH"
+  },
+  {
+    "designator": "U43",
+    "pad": "8",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "U43",
+    "pad": "9",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "designator": "H32",
+    "pad": "1",
+    "pin_name": "",
+    "net": "CANH"
+  },
+  {
+    "designator": "H32",
+    "pad": "2",
+    "pin_name": "",
+    "net": "$8N6458"
+  },
+  {
+    "designator": "U35",
+    "pad": "1",
+    "pin_name": "",
+    "net": "CANH"
+  },
+  {
+    "designator": "U35",
+    "pad": "2",
+    "pin_name": "",
+    "net": "CANL"
+  }
+]

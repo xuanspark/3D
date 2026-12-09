@@ -1,0 +1,426 @@
+-------------------- Log Start | Thu Nov 26 06:56:44 2026 --------------------
+platform: Linux-5.15.0-204-generic-x86_64-with-glibc2.35
+data_path: /home/klipper/printer_data
+is_default_data_path: False
+config_file: /home/klipper/printer_data/config/moonraker.conf
+backup_config: /home/klipper/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: False
+instance_uuid: aecbadbf91d6468dba5e03722e01ff1c
+unix_socket_path: /home/klipper/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: ?
+git_branch: ?
+git_remote: ?
+git_repo_url: ?
+modified_files: []
+unofficial_components: []
+log_file: /home/klipper/printer_data/logs/moonraker.log
+python_version: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+launch_args: /root/moonraker-env/bin/python /root/moonraker/moonraker/moonraker.py -d /home/klipper/printer_data
+msgspec_enabled: True
+uvloop_enabled: True
+
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+klippy_uds_address = /home/klipper/printer_data/comms/klippy.sock
+
+[authorization]
+trusted_clients = 
+	192.168.0.0/16
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FC00::/7
+	FE80::/10
+	::1/128
+cors_domains = 
+	*.lan
+	*.local
+	*://localhost
+	*://localhost:*
+	*://my.mainsail.xyz
+	*://app.fluidd.xyz
+
+[octoprint_compat]
+
+[history]
+
+[update_manager]
+channel = dev
+refresh_interval = 168
+
+[update_manager fluidd]
+path = /root/fluidd
+repo = fluidd-core/fluidd
+channel = stable
+type = web
+persistent_files = 
+	config.json
+
+[update_manager fluidd-config]
+managed_services = klipper
+origin = https://github.com/fluidd-core/fluidd-config.git
+path = /root/fluidd-config
+primary_branch = master
+type = git_repo
+
+#################################################################
+All Configuration Files:
+/home/klipper/printer_data/config/moonraker.conf
+#################################################################
+2026-11-26 06:56:44,599 [confighelper.py:read_file()] - Configuration File '/home/klipper/printer_data/config/moonraker.conf' parsed, total size: 791 B
+2026-11-26 06:56:44,599 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+klippy_uds_address = /home/klipper/printer_data/comms/klippy.sock
+
+[authorization]
+trusted_clients = 
+	192.168.0.0/16
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FC00::/7
+	FE80::/10
+	::1/128
+cors_domains = 
+	*.lan
+	*.local
+	*://localhost
+	*://localhost:*
+	*://my.mainsail.xyz
+	*://app.fluidd.xyz
+
+[octoprint_compat]
+
+[history]
+
+[update_manager]
+channel = dev
+refresh_interval = 168
+
+[update_manager fluidd]
+path = /root/fluidd
+repo = fluidd-core/fluidd
+channel = stable
+type = web
+persistent_files = 
+	config.json
+
+[update_manager fluidd-config]
+managed_services = klipper
+origin = https://github.com/fluidd-core/fluidd-config.git
+path = /root/fluidd-config
+primary_branch = master
+type = git_repo
+
+#################################################################
+All Configuration Files:
+/home/klipper/printer_data/config/moonraker.conf
+#################################################################
+2026-11-26 06:56:44,670 [server.py:load_component()] - Component (secrets) loaded
+2026-11-26 06:56:44,673 [server.py:load_component()] - Component (template) loaded
+2026-11-26 06:56:44,676 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-11-26 06:56:45,100 [application.py:__init__()] - Detected Tornado Version 6.5.8
+2026-11-26 06:56:45,101 [server.py:load_component()] - Component (application) loaded
+2026-11-26 06:56:45,114 [server.py:load_component()] - Component (websockets) loaded
+2026-11-26 06:56:45,140 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.37.2
+2026-11-26 06:56:45,143 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 12
+2026-11-26 06:56:45,144 [server.py:load_component()] - Component (database) loaded
+2026-11-26 06:56:45,249 [server.py:load_component()] - Component (dbus_manager) loaded
+2026-11-26 06:56:45,270 [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-11-26 06:56:45,297 [server.py:load_component()] - Component (file_manager) loaded
+2026-11-26 06:56:45,323 [database.py:register_table()] - Found registered table authorized_users
+2026-11-26 06:56:45,324 [authorization.py:__init__()] - Authorization Configuration Loaded
+Trusted Clients:
+192.168.0.0/16
+10.0.0.0/8
+127.0.0.0/8
+169.254.0.0/16
+172.16.0.0/12
+192.168.0.0/16
+fc00::/7
+fe80::/10
+::1/128
+CORS Domains:
+.*\.lan
+.*\.local
+.*://localhost
+.*://localhost:.*
+.*://my\.mainsail\.xyz
+.*://app\.fluidd\.xyz
+2026-11-26 06:56:45,326 [server.py:load_component()] - Component (authorization) loaded
+2026-11-26 06:56:45,328 [server.py:load_component()] - Component (klippy_apis) loaded
+2026-11-26 06:56:45,489 [server.py:add_log_rollover_item()] - 
+System Info:
+
+***python***
+  version: (3, 10, 12, 'final', 0)
+  version_string: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 64bit
+  processor: x86_64
+  cpu_desc: AMD Ryzen 7 6800H with Radeon Graphics
+  serial_number: 
+  hardware_desc: 
+  model: 
+  total_memory: 3968816
+  memory_units: kB
+
+***sd_info***
+
+***distribution***
+  name: Ubuntu 22.04.5 LTS
+  id: ubuntu
+  version: 22.04
+  version_parts: {'major': '22', 'minor': '04', 'build_number': ''}
+  like: debian
+  codename: jammy
+  release_info: {}
+  kernel_version: 5.15.0-204-generic
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+2026-11-26 06:56:45,492 [server.py:load_component()] - Component (shell_command) loaded
+2026-11-26 06:56:45,492 [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-11-26 06:56:45,494 [server.py:add_log_rollover_item()] - Module libcamera unavailable, import failed
+2026-11-26 06:56:45,494 [server.py:load_component()] - Component (machine) loaded
+2026-11-26 06:56:45,496 [server.py:load_component()] - Component (data_store) loaded
+2026-11-26 06:56:45,497 [proc_stats.py:__init__()] - Unable to find 'vcgencmd', throttle checking disabled
+2026-11-26 06:56:45,498 [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature using default thermal zone
+2026-11-26 06:56:45,498 [server.py:load_component()] - Component (proc_stats) loaded
+2026-11-26 06:56:45,500 [server.py:load_component()] - Component (job_state) loaded
+2026-11-26 06:56:45,502 [server.py:load_component()] - Component (job_queue) loaded
+2026-11-26 06:56:45,504 [database.py:register_table()] - Found registered table job_history
+2026-11-26 06:56:45,504 [database.py:register_table()] - Found registered table job_totals
+2026-11-26 06:56:45,505 [server.py:load_component()] - Component (history) loaded
+2026-11-26 06:56:45,511 [server.py:load_component()] - Component (http_client) loaded
+2026-11-26 06:56:45,513 [server.py:load_component()] - Component (announcements) loaded
+2026-11-26 06:56:45,516 [server.py:load_component()] - Component (webcam) loaded
+2026-11-26 06:56:45,518 [server.py:load_component()] - Component (extensions) loaded
+2026-11-26 06:56:45,567 [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /root/moonraker-env
+2026-11-26 06:56:45,569 [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/klipper/klippy-env
+2026-11-26 06:56:45,570 [base_deploy.py:log_info()] - Web Client fluidd: Configured persistent files: ['config.json']
+2026-11-26 06:56:45,573 [server.py:load_component()] - Component (update_manager) loaded
+2026-11-26 06:56:45,575 [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-11-26 06:56:45,575 [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-11-26 06:56:45,581 [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-11-26 06:56:45,585 [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-11-26 06:56:45,586 [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-11-26 06:56:45,588 [machine.py:validation_init()] - Installation version in database up to date
+2026-11-26 06:56:45,677 [machine.py:check_virt_status()] - Virtualized Environment Detected, Type: vm id: vmware
+2026-11-26 06:56:45,685 [machine.py:_find_public_ip()] - Detected Local IP: 192.168.2.3
+2026-11-26 06:56:45,686 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://192.168.2.3
+2026-11-26 06:56:45,706 [server.py:add_log_rollover_item()] - 
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['network-online.target', 'sysinit.target', '-.mount', 'system.slice']
+**After=['systemd-journald.socket', 'basic.target', '-.mount', 'sysinit.target', 'system.slice', 'network-online.target']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/klipper/printer_data/systemd/moonraker.env
+**ExecStart=/root/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=/root/moonraker
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=klipper
+2026-11-26 06:56:45,706 [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-11-26 06:56:45,706 [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-11-26 06:56:45,711 [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-11-26 06:56:45,722 [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-11-26 06:56:45,722 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://192.168.2.3
+2026-11-26 06:56:45,725 [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-11-26 06:56:45,725 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['system.slice', 'sysinit.target', '-.mount']
+**After=['systemd-journald.socket', 'network-online.target', 'sysinit.target', '-.mount', 'basic.target', 'system.slice']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/klipper/printer_data/systemd/klipper.env
+**ExecStart=/home/klipper/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/klipper/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=klipper
+2026-11-26 06:56:45,725 [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-11-26 06:56:45,837 [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-11-26 06:56:45,838 [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+Owner: Arksine
+Repository Name: moonraker
+Path: /root/moonraker
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Arksine/moonraker
+Recovery URL: https://github.com/Arksine/moonraker
+Current Commit SHA: ?
+Upstream Commit SHA: ?
+Current Version: ?
+Upstream Version: ?
+Rollback Commit: 1cfb0c41e468645951a371621f06d32777b6107c
+Rollback Branch: master
+Rollback Version: v0.11.0-1-g1cfb0c41
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  No git repo detected at configured path
+2026-11-26 06:56:45,840 [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+Owner: Klipper3d
+Repository Name: klipper
+Path: /home/klipper/klipper
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Klipper3d/klipper
+Recovery URL: https://github.com/Klipper3d/klipper
+Current Commit SHA: ad425fc22e01ca05db4852a81dfa9dab17373ff8
+Upstream Commit SHA: c9559fa04ec6b11fb1a9a1610903546319fcf310
+Current Version: v0.13.0-768-gad425fc2
+Upstream Version: v0.14.0-0-gc9559fa0
+Rollback Commit: ad425fc22e01ca05db4852a81dfa9dab17373ff8
+Rollback Branch: master
+Rollback Version: v0.13.0-768-gad425fc2
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 62
+Diverged: False
+Pinned Commit: None
+2026-11-26 06:56:45,843 [base_deploy.py:log_info()] - Web Client fluidd: Detected
+Repo: fluidd-core/fluidd
+Channel: stable
+Path: /root/fluidd
+Local Version: v1.37.7
+Remote Version: ?
+Valid: True
+Fallback Detected: False
+Pre-release: False
+Download Url: ?
+Download Size: 0
+Content Type: ?
+Rollback Version: v1.37.5
+Rollback Repo: fluidd-core/fluidd
+2026-11-26 06:56:45,844 [git_deploy.py:log_repo_info()] - Git Repo fluidd-config Detected:
+Owner: fluidd-core
+Repository Name: fluidd-config
+Path: /root/fluidd-config
+Remote: origin
+Branch: master
+Remote URL: https://github.com/fluidd-core/fluidd-config.git
+Recovery URL: https://github.com/fluidd-core/fluidd-config.git
+Current Commit SHA: ?
+Upstream Commit SHA: ?
+Current Version: ?
+Upstream Version: ?
+Rollback Commit: 807175d72e3a00cdc6b5e249444a4630e1e03a55
+Rollback Branch: master
+Rollback Version: v1.2.1-0-g807175d7
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  No git repo detected at configured path
+2026-11-26 06:56:45,844 [base_deploy.py:log_info()] - PackageKit: Next refresh in: 5 Days, 1 Hour, 15 Minutes, 44 Seconds
+2026-11-26 06:56:45,844 [base_deploy.py:log_info()] - Git Repo moonraker: Next refresh in: 5 Days, 1 Hour, 15 Minutes, 45 Seconds
+2026-11-26 06:56:45,844 [base_deploy.py:log_info()] - Git Repo klipper: Next refresh in: 5 Days, 1 Hour, 15 Minutes, 50 Seconds
+2026-11-26 06:56:45,844 [base_deploy.py:log_info()] - Web Client fluidd: Next refresh in: 5 Days, 1 Hour, 15 Minutes, 57 Seconds
+2026-11-26 06:56:45,844 [base_deploy.py:log_info()] - Git Repo fluidd-config: Next refresh in: 5 Days, 1 Hour, 20 Minutes, 14 Seconds
+2026-11-26 06:56:45,849 [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/klipper/printer_data/comms/moonraker.sock'
+2026-11-26 06:56:45,849 [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: 8101
+2026-11-26 06:56:45,850 [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-11-26 06:56:46,100 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-11-26 06:56:46,112 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['system.slice', '-.mount', 'sysinit.target']
+**After=['network-online.target', 'sysinit.target', 'systemd-journald.socket', 'system.slice', 'basic.target', '-.mount']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/klipper/printer_data/systemd/klipper.env
+**ExecStart=/home/klipper/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/klipper/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=klipper
+2026-11-26 06:56:46,363 [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-768-gad425fc2
+2026-11-26 06:58:14,454 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-11-26 06:58:14,454 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-11-26 06:58:14,455 [klippy_connection.py:_check_ready()] - 
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+-------------------- Log Start | Wed Dec  9 08:26:02 2026 --------------------
+platform: Linux-5.15.0-204-generic-x86_64-with-glibc2.35
+data_path: /home/klipper/printer_data
+is_default_data_path: False
+config_file: /home/klipper/printer_data/config/moonraker.conf
+backup_config: /home/klipper/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: False
+instance_uuid: aecbadbf91d6468dba5e03722e01ff1c
+unix_socket_path: /home/klipper/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: ?
+git_branch: ?
+git_remote: ?
+git_repo_url: ?
+modified_files: []
+unofficial_components: []
+log_file: /home/klipper/printer_data/logs/moonraker.log
+python_version: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+launch_args: /root/moonraker-env/bin/python /root/moonraker/moonraker/moonraker.py -d /home/klipper/printer_data
+msgspec_enabled: True
+uvloop_enabled: True

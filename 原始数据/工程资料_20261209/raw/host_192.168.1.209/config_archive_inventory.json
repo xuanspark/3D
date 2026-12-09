@@ -1,0 +1,50 @@
+[
+  {
+    "path": "config/F407.cfg",
+    "size": 17452
+  },
+  {
+    "path": "config/F446-1.cfg",
+    "size": 19419
+  },
+  {
+    "path": "config/F446-2.cfg",
+    "size": 19437
+  },
+  {
+    "path": "config/F407-test.cfg",
+    "size": 15659
+  },
+  {
+    "path": "config/bckup-f446-2.cfg",
+    "size": 19437
+  },
+  {
+    "path": "config/bckup-f407.cfg",
+    "size": 19563
+  },
+  {
+    "path": "config/backup-f446-1.cfg",
+    "size": 19797
+  },
+  {
+    "path": "config/printer0.cfg",
+    "size": 19551
+  },
+  {
+    "path": "config/printer1.cfg",
+    "size": 19501
+  },
+  {
+    "path": "config/printer6.cfg",
+    "size": 19835
+  },
+  {
+    "path": "config/sensor.cfg",
+    "size": 713
+  },
+  {
+    "path": "config/printer.cfg",
+    "size": 15236
+  }
+]

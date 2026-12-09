@@ -1,0 +1,5 @@
+# 原始证据保持字节内容，避免换行转换破坏 SHA256 校验
+/原始数据/** -text
+*.zip binary
+*.docx binary
+*.png binary

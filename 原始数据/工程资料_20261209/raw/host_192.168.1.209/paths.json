@@ -1,0 +1,9 @@
+{
+  "captured_at": "2026-12-09T08:41:33.422579+00:00",
+  "host": "192.168.1.209",
+  "host_key_fingerprint": "SHA256:tAUYnjzY7hwQWQNQc241OI0vlHc6kNxVkiY2KC5TnR4",
+  "command": "find /root /home /opt -maxdepth 5 -type f \\( -name printer.cfg -o -name moonraker.conf -o -name klippy.log -o -name moonraker.log -o -name .config -o -name '*heattest*' -o -name '*.csv' -o -name '*.jsonl' \\) 2>/dev/null",
+  "stdout": "/home/ikun/kiauh/resources/moonraker.conf\n/home/ikun/printer_data/config/printer.cfg\n/home/ikun/printer_data/config/moonraker.conf\n/home/ikun/printer_data/logs/klippy.log\n/home/ikun/printer_data/logs/moonraker.log\n/home/ikun/klipper/.config\n/home/ikun/moonraker/docs/moonraker.conf\n",
+  "stderr": "",
+  "exit_code": 0
+}

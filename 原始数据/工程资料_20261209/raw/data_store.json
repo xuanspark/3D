@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-12-09T08:34:16.894988+00:00",
+  "command": "curl -fsS --max-time 5 http://127.0.0.1:7125/server/temperature_store; echo; curl -fsS --max-time 5 http://127.0.0.1:7125/server/gcode_store; echo",
+  "stdout": "{\"result\":{}}\n{\"result\":{\"gcode_store\":[]}}\n",
+  "stderr": "",
+  "exit_code": 0
+}

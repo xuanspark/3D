@@ -1,0 +1,36 @@
+{
+  "192.168.2.3": {
+    "jobs": 1,
+    "completed": 0,
+    "total_duration_s": 51.716799064999805,
+    "print_duration_s": 0.0,
+    "history_totals": {
+      "job_totals": {
+        "total_jobs": 1.0,
+        "total_time": 51.716799064999805,
+        "total_print_time": 0.0,
+        "total_filament_used": 0.0,
+        "longest_job": 51.716799064999805,
+        "longest_print": 0.0
+      },
+      "auxiliary_totals": []
+    }
+  },
+  "192.168.1.209": {
+    "jobs": 30,
+    "completed": 0,
+    "total_duration_s": 1791.015568425195,
+    "print_duration_s": 231.9423705090303,
+    "history_totals": {
+      "job_totals": {
+        "total_jobs": 30.0,
+        "total_time": 1791.015568425195,
+        "total_print_time": 231.9423705090303,
+        "total_filament_used": 262.446819999999,
+        "longest_job": 265.1673333000217,
+        "longest_print": 157.18474678500206
+      },
+      "auxiliary_totals": []
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-12-09T08:33:49.737197+00:00",
+  "command": "git -C /home/klipper/klipper rev-parse HEAD; git -C /home/klipper/klipper describe --always --tags --dirty; git -C /home/klipper/klipper status --short; git -C /root/moonraker rev-parse HEAD; git -C /home/klipper/moonraker rev-parse HEAD; /home/klipper/klippy-env/bin/python --version; /root/moonraker-env/bin/python --version; nginx -v; ls -l /dev/serial/by-id /dev/serial/by-path 2>/dev/null",
+  "stdout": "9e676eba6b02661a4dfa3ec6e7ac3f3504498e6d\nPython 3.10.12\nPython 3.10.12\n",
+  "stderr": "fatal: detected dubious ownership in repository at '/home/klipper/klipper'\nTo add an exception for this directory, call:\n\n\tgit config --global --add safe.directory /home/klipper/klipper\nfatal: detected dubious ownership in repository at '/home/klipper/klipper'\nTo add an exception for this directory, call:\n\n\tgit config --global --add safe.directory /home/klipper/klipper\nfatal: detected dubious ownership in repository at '/home/klipper/klipper'\nTo add an exception for this directory, call:\n\n\tgit config --global --add safe.directory /home/klipper/klipper\nfatal: detected dubious ownership in repository at '/home/klipper/moonraker'\nTo add an exception for this directory, call:\n\n\tgit config --global --add safe.directory /home/klipper/moonraker\nnginx version: nginx/1.18.0 (Ubuntu)\n",
+  "exit_code": 2
+}

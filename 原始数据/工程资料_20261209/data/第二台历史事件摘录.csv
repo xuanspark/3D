@@ -1,0 +1,43 @@
+﻿host,source,source_line,event
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,2,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,12,Start printer at Sun Nov  8 17:55:52 2026 (1794131752.6 135.5)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,406,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,409,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,424,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,425,mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,567,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,577,Start printer at Sun Nov  8 18:37:33 2026 (1794134253.8 135.5)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,971,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,974,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,989,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log,990,mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13,2,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13,12,Start printer at Wed May 13 21:07:41 2026 (1778677661.2 136.9)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13,406,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13,409,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13,424,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-13,425,mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25,2,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25,12,Start printer at Mon May 25 08:27:51 2026 (1779668871.4 136.1)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25,406,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25,409,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25,424,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-05-25,425,mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28,2,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28,12,Start printer at Sun Jun 28 15:44:44 2026 (1782632684.6 137.0)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28,406,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28,409,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28,424,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-06-28,425,mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20,2,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20,12,Start printer at Tue Oct 20 23:05:29 2026 (1792508729.0 135.8)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20,406,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20,409,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20,424,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-10-20,425,mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02,2,Starting Klippy...
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02,12,Start printer at Mon Nov  2 01:06:22 2026 (1793552782.7 135.4)
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02,406,"    self._error(""Unable to connect"")"
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02,409,serialhdl.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02,424,mcu.error: mcu 'mcu': Unable to connect
+192.168.1.209,raw/host_192.168.1.209/server/home/ikun/printer_data/logs/klippy.log.2026-11-02,425,mcu 'mcu': Unable to connect

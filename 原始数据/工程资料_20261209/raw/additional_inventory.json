@@ -1,0 +1,6 @@
+{
+  "captured_at": "2026-12-09T08:38:32.656010+00:00",
+  "command": "readlink -f /root/fluidd /home/klipper/fluidd; cat /root/fluidd/release_info.json; /root/moonraker-env/bin/python -c 'import tornado; print(tornado.version)'; find /home/klipper/printer_data /root/printer_2_data /home/ikun/printer_data -maxdepth 3 -type f \\( -iname '*.csv' -o -iname '*.jsonl' -o -iname '*.jpg' -o -iname '*.pdf' -o -iname '*.stl' -o -iname '*.3mf' \\) 2>/dev/null",
+  "stdout": "/root/fluidd\n/home/klipper/fluidd\n{\"project_name\":\"fluidd\",\"project_owner\":\"fluidd-core\",\"version\":\"v1.37.7\"}6.5.8\n",
+  "stderr": ""
+}

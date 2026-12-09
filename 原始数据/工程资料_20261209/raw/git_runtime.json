@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-12-09T08:34:16.452786+00:00",
+  "command": "runuser -u klipper -- git -C /home/klipper/klipper rev-parse HEAD; runuser -u klipper -- git -C /home/klipper/klipper status --short; git -C /root/moonraker rev-parse HEAD; git -C /root/moonraker status --short; git -C /root/moonraker describe --always --tags --dirty; ip -details link show; find /home/klipper/fluidd /home/klipper/printer_data -maxdepth 2 -name '*release*' -o -name 'index.html' -o -name '*.stl' 2>/dev/null",
+  "stdout": "ad425fc22e01ca05db4852a81dfa9dab17373ff8\n9e676eba6b02661a4dfa3ec6e7ac3f3504498e6d\nv0.11.0-3-g9e676eb\n1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\n    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00 promiscuity 0 minmtu 0 maxmtu 0 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 \n2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000\n    link/ether 00:50:56:37:ee:e9 brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 46 maxmtu 16110 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 parentbus pci parentdev 0000:02:01.0 \n    altname enp2s1\n/home/klipper/fluidd/index.html\n/home/klipper/fluidd/release_info.json\n",
+  "stderr": "",
+  "exit_code": 0
+}

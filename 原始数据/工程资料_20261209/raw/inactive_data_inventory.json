@@ -1,0 +1,5 @@
+{
+  "command": "find /home/ikun/printer_data /root/printer_2_data -maxdepth 3 -type f -printf '%s %p\\n' 2>/dev/null; ls -l /tmp/heattest.txt 2>/dev/null",
+  "stdout": "114688 /home/ikun/printer_data/database/moonraker-sql.db\n214 /home/ikun/printer_data/config/printer.cfg\n727 /home/ikun/printer_data/config/moonraker.conf\n704 /home/ikun/printer_data/config/.moonraker.conf.bkp\n730543 /home/ikun/printer_data/misc/usb.ids\n32 /home/ikun/printer_data/.moonraker.uuid\n132 /home/ikun/printer_data/moonraker.asvc\n228 /home/ikun/printer_data/systemd/klipper.env\n87 /home/ikun/printer_data/systemd/moonraker.env\n0 /home/ikun/printer_data/logs/klippy.log.2026-09-10\n1039 /home/ikun/printer_data/logs/moonraker.log.2026-09-10\n50242 /home/ikun/printer_data/logs/klippy.log\n55832 /home/ikun/printer_data/logs/moonraker.log\n13324 /home/ikun/printer_data/logs/klippy.log.2026-08-15\n6118 /home/ikun/printer_data/logs/klippy.log.2026-03-10\n0 /home/ikun/printer_data/logs/moonraker.log.2026-08-30\n12288 /home/ikun/printer_data/logs/klippy.log.2026-08-30\n211 /root/printer_2_data/config/printer.cfg\n",
+  "stderr": ""
+}

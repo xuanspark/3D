@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-12-09T08:33:15.528097+00:00",
+  "host": "192.168.2.3",
+  "command": "find /root /home /opt -maxdepth 5 -type f \\( -name printer.cfg -o -name moonraker.conf -o -name klippy.log -o -name moonraker.log -o -name .config \\) 2>/dev/null",
+  "stdout": "/root/kiauh_backups/printer_data/config_20261020-142853/printer.cfg\n/root/kiauh_backups/printer_data/config_20261020-142853/moonraker.conf\n/root/kiauh_backups/printer_data/config_20261020-142700/printer.cfg\n/root/kiauh_backups/printer_data/config_20261020-142700/moonraker.conf\n/root/kiauh_backups/printer_2_data/config_20261020-142853/printer.cfg\n/root/kiauh_backups/printer_2_data/config_20261020-142700/printer.cfg\n/root/printer_2_data/config/printer.cfg\n/root/moonraker/docs/moonraker.conf\n/home/klipper/klipper/.config\n/home/klipper/kiauh_backups/printer_data/config_20260918-145858/printer.cfg\n/home/klipper/kiauh_backups/printer_data/config_20260918-145858/moonraker.conf\n/home/klipper/printer_data/config/printer.cfg\n/home/klipper/printer_data/config/moonraker.conf\n/home/klipper/printer_data/logs/klippy.log\n/home/klipper/printer_data/logs/moonraker.log\n/home/klipper/moonraker/docs/moonraker.conf\n/home/ikun/printer_data/config/printer.cfg\n/home/ikun/printer_data/config/moonraker.conf\n/home/ikun/printer_data/logs/klippy.log\n/home/ikun/printer_data/logs/moonraker.log\n/home/ikun/moonraker/docs/moonraker.conf\n",
+  "stderr": "",
+  "exit_code": 0
+}

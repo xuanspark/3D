@@ -1,0 +1,12 @@
+{
+  "checked_at_beijing": "2026-12-09T17:01:54.036866+08:00",
+  "csv_rows": {
+    "历史温度与通信采样.csv": 1434,
+    "历史事件摘录.csv": 209,
+    "两台历史任务记录.csv": 31
+  },
+  "missing_links": [],
+  "docx_tables": 21,
+  "docx_paragraphs": 111,
+  "scope": "offline artifact consistency only; no device performance tests"
+}

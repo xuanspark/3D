@@ -1,0 +1,4770 @@
+=============== Log rollover at Tue Nov 24 08:12:26 2026 ===============
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-198-generic (buildd@lcy02-amd64-040) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #208-Ubuntu SMP Fri Sep 4 10:22:38 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 08:12:27 2026 (1795507947.2 17.7)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140543043995536: New connection
+webhooks client 140543043995536: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-198-generic (buildd@lcy02-amd64-040) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #208-Ubuntu SMP Fri Sep 4 10:22:38 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 08:16:56 2026 (1795508216.8 22.8)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140403459671472: New connection
+webhooks client 140403459671472: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-198-generic (buildd@lcy02-amd64-040) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #208-Ubuntu SMP Fri Sep 4 10:22:38 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 08:41:35 2026 (1795509695.1 1500.8)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140392012662192: New connection
+webhooks client 140392012662192: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 08:57:28 2026 (1795510648.5 14.3)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 139773337290640: New connection
+webhooks client 139773337290640: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+webhooks client 139773337290640: Disconnected
+Restarting printer
+Start printer at Tue Nov 24 09:36:04 2026 (1795512964.5 2330.4)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+webhooks client 139773376800912: New connection
+webhooks client 139773376800912: Client info {'program': 'Moonraker', 'version': '?'}
+Loaded MCU 'mcu' 156 commands (v0.13.0-768-gad425fc2 / gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38)
+MCU 'mcu' config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+MCU 'mcu' kconfig: 'CONFIG_LOW_LEVEL_OPTIONS=y\nCONFIG_MACH_STM32=y\nCONFIG_MACH_STM32F446=y\nCONFIG_STM32_FLASH_START_0000=y\nCONFIG_STM32_CLOCK_REF_12M=y\nCONFIG_STM32_USBCANBUS_PA11_PA12=y\nCONFIG_INITIAL_PINS="!PA13"\n'
+mcu_temperature 'mcu' nominal base=-272.470120 slope=1305.179283
+Sending MCU 'mcu' printer configuration...
+b'Got error -1 in can write: (105)No buffer space available'
+b'Got error -1 in can write: (105)No buffer space available'
+b'Got error -1 in can write: (105)No buffer space available'
+Configured MCU 'mcu' (1024 moves)
+TMC stepper_x failed to init: Unable to read tmc uart 'stepper_x' register IFCNT
+TMC stepper_y failed to init: Unable to read tmc uart 'stepper_y' register IFCNT
+Starting heater checks for heater_bed
+Starting heater checks for extruder
+Unable to obtain tmc stepper_x phase
+Unable to obtain tmc stepper_y phase
+Stats 2331.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=53330 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1754 bytes_read=6423 bytes_retransmit=344 bytes_invalid=0 send_seq=171 receive_seq=171 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179752497 heater_bed: target=0 temp=0.0 pwm=0.000 apk温度: temp=0.0 print_time=421.803 buffer_time=0.235 print_stall=0 extruder: target=0 temp=0.0 pwm=0.000 sysload=0.03 cputime=2.784 memavail=3225856
+webhooks: registering remote method 'shutdown_machine' for connection id: 139773376800912
+webhooks: registering remote method 'reboot_machine' for connection id: 139773376800912
+webhooks: registering remote method 'pause_job_queue' for connection id: 139773376800912
+webhooks: registering remote method 'start_job_queue' for connection id: 139773376800912
+Extruder extruder already active
+Stats 2332.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=141349 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1766 bytes_read=6538 bytes_retransmit=344 bytes_invalid=0 send_seq=173 receive_seq=173 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179908950 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.3 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.3 pwm=0.000 sysload=0.03 cputime=2.793 memavail=3225864
+Stats 2333.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=229016 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1778 bytes_read=6733 bytes_retransmit=344 bytes_invalid=0 send_seq=175 receive_seq=175 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179961766 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.4 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.2 pwm=0.000 sysload=0.03 cputime=2.799 memavail=3225868
+Stats 2334.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=316870 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1790 bytes_read=6912 bytes_retransmit=344 bytes_invalid=0 send_seq=177 receive_seq=177 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179968805 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.3 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.1 pwm=0.000 sysload=0.03 cputime=2.804 memavail=3225868
+Stats 2335.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=404669 tx_retries=0 mcu: mcu_awake=0.016 mcu_task_avg=0.000006 mcu_task_stddev=0.000005 bytes_write=1802 bytes_read=7139 bytes_retransmit=344 bytes_invalid=0 send_seq=179 receive_seq=179 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179988216 heater_bed: target=0 temp=30.0 pwm=0.000 apk温度: temp=26.6 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.1 pwm=0.000 sysload=0.03 cputime=2.810 memavail=3225868
+Stats 2336.2: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=492494 tx_retries=0 mcu: mcu_awake=0.016 mcu_task_avg=0.000006 mcu_task_stddev=0.000005 bytes_write=1814 bytes_read=7334 bytes_retransmit=344 bytes_invalid=0 send_seq=181 receive_seq=181 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001234 heater_bed: target=0 temp=29.9 pwm=0.000 apk温度: temp=26.5 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.0 pwm=0.000 sysload=0.03 cputime=2.815 memavail=3225868
+Stats 2337.2: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=580179 tx_retries=0 mcu: mcu_awake=0.016 mcu_task_avg=0.000006 mcu_task_stddev=0.000005 bytes_write=1826 bytes_read=7513 bytes_retransmit=344 bytes_invalid=0 send_seq=183 receive_seq=183 retransmit_seq=144 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179990944 heater_bed: target=0 temp=29.9 pwm=0.000 apk温度: temp=26.5 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.0 pwm=0.000 sysload=0.03 cputime=2.820 memavail=3225876
+Stats 2338.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=667898 tx_retries=0 mcu: mcu_awake=0.016 mcu_task_avg=0.000006 mcu_task_stddev=0.000005 bytes_write=1838 bytes_read=7724 bytes_retransmit=344 bytes_invalid=0 send_seq=185 receive_seq=185 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179996162 heater_bed: target=0 temp=30.0 pwm=0.000 apk温度: temp=26.4 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.0 pwm=0.000 sysload=0.03 cputime=2.826 memavail=3225876
+Stats 2339.2: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=755687 tx_retries=0 mcu: mcu_awake=0.016 mcu_task_avg=0.000006 mcu_task_stddev=0.000005 bytes_write=1850 bytes_read=7911 bytes_retransmit=344 bytes_invalid=0 send_seq=187 receive_seq=187 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179994571 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.5 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.1 pwm=0.000 sysload=0.03 cputime=2.832 memavail=3225876
+Stats 2340.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=843445 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1862 bytes_read=8097 bytes_retransmit=344 bytes_invalid=0 send_seq=189 receive_seq=189 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997874 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.4 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.1 pwm=0.000 sysload=0.03 cputime=2.838 memavail=3225876
+Stats 2341.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=931185 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1874 bytes_read=8308 bytes_retransmit=344 bytes_invalid=0 send_seq=191 receive_seq=191 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998757 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=26.5 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.2 pwm=0.000 sysload=0.03 cputime=2.843 memavail=3226636
+Stats 2342.2: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1018988 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1886 bytes_read=8503 bytes_retransmit=344 bytes_invalid=0 send_seq=193 receive_seq=193 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997928 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.3 pwm=0.000 sysload=0.02 cputime=2.849 memavail=3226384
+Stats 2343.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=1106724 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1898 bytes_read=8682 bytes_retransmit=344 bytes_invalid=0 send_seq=195 receive_seq=195 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179996923 heater_bed: target=0 temp=30.2 pwm=0.000 apk温度: temp=26.6 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.4 pwm=0.000 sysload=0.02 cputime=2.853 memavail=3227400
+Stats 2344.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1194422 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1910 bytes_read=8893 bytes_retransmit=344 bytes_invalid=0 send_seq=197 receive_seq=197 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997677 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.6 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.4 pwm=0.000 sysload=0.02 cputime=2.859 memavail=3227400
+Stats 2345.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1282207 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1922 bytes_read=9103 bytes_retransmit=344 bytes_invalid=0 send_seq=199 receive_seq=199 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997808 heater_bed: target=0 temp=30.1 pwm=0.000 apk温度: temp=26.6 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.4 pwm=0.000 sysload=0.02 cputime=2.864 memavail=3227148
+Stats 2346.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1370033 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1934 bytes_read=9282 bytes_retransmit=344 bytes_invalid=0 send_seq=201 receive_seq=201 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998833 heater_bed: target=0 temp=29.9 pwm=0.000 apk温度: temp=26.5 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.5 pwm=0.000 sysload=0.02 cputime=2.869 memavail=3228420
+Stats 2347.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=1457765 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1946 bytes_read=9493 bytes_retransmit=344 bytes_invalid=0 send_seq=203 receive_seq=203 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999415 heater_bed: target=0 temp=29.9 pwm=0.000 apk温度: temp=26.6 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.4 pwm=0.000 sysload=0.02 cputime=2.875 memavail=3227664
+Stats 2348.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1545514 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1958 bytes_read=9688 bytes_retransmit=344 bytes_invalid=0 send_seq=205 receive_seq=205 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998881 heater_bed: target=0 temp=29.9 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.4 pwm=0.000 sysload=0.02 cputime=2.880 memavail=3227440
+Stats 2349.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1633356 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1970 bytes_read=9868 bytes_retransmit=344 bytes_invalid=0 send_seq=207 receive_seq=207 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998405 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.5 pwm=0.000 sysload=0.02 cputime=2.885 memavail=3227188
+Stats 2350.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1721177 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1982 bytes_read=10095 bytes_retransmit=344 bytes_invalid=0 send_seq=209 receive_seq=209 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998214 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.4 pwm=0.000 sysload=0.02 cputime=2.890 memavail=3227196
+Stats 2351.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=1808962 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=1994 bytes_read=10291 bytes_retransmit=344 bytes_invalid=0 send_seq=211 receive_seq=211 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998128 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.5 pwm=0.000 sysload=0.02 cputime=2.895 memavail=3227196
+Stats 2352.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1896670 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2006 bytes_read=10471 bytes_retransmit=344 bytes_invalid=0 send_seq=213 receive_seq=213 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998973 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.6 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.7 pwm=0.000 sysload=0.02 cputime=2.900 memavail=3226692
+Stats 2353.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=1984426 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2018 bytes_read=10683 bytes_retransmit=344 bytes_invalid=0 send_seq=215 receive_seq=215 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998913 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.7 pwm=0.000 sysload=0.02 cputime=2.905 memavail=3226588
+Stats 2354.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2072202 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2030 bytes_read=10879 bytes_retransmit=344 bytes_invalid=0 send_seq=217 receive_seq=217 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998713 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=24.9 pwm=0.000 sysload=0.02 cputime=2.910 memavail=3226448
+Stats 2355.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2159869 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2042 bytes_read=11074 bytes_retransmit=344 bytes_invalid=0 send_seq=219 receive_seq=219 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998169 heater_bed: target=0 temp=29.7 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.0 pwm=0.000 sysload=0.02 cputime=2.916 memavail=3226584
+Stats 2356.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2247577 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2054 bytes_read=11286 bytes_retransmit=344 bytes_invalid=0 send_seq=221 receive_seq=221 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998761 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.0 pwm=0.000 sysload=0.02 cputime=2.921 memavail=3228224
+Stats 2357.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2335461 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2066 bytes_read=11482 bytes_retransmit=344 bytes_invalid=0 send_seq=223 receive_seq=223 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997999 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.1 pwm=0.000 sysload=0.02 cputime=2.926 memavail=3227468
+Stats 2358.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2423285 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2078 bytes_read=11662 bytes_retransmit=344 bytes_invalid=0 send_seq=225 receive_seq=225 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998122 heater_bed: target=0 temp=29.7 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.1 pwm=0.000 sysload=0.02 cputime=2.931 memavail=3227748
+Stats 2359.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2510985 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2090 bytes_read=11874 bytes_retransmit=344 bytes_invalid=0 send_seq=227 receive_seq=227 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998634 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.0 pwm=0.000 sysload=0.02 cputime=2.937 memavail=3227156
+Stats 2360.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2598738 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2102 bytes_read=12085 bytes_retransmit=344 bytes_invalid=0 send_seq=229 receive_seq=229 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998079 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.2 pwm=0.000 sysload=0.02 cputime=2.942 memavail=3227748
+Stats 2361.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2686524 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2114 bytes_read=12265 bytes_retransmit=344 bytes_invalid=0 send_seq=231 receive_seq=231 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998241 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.2 pwm=0.000 sysload=0.02 cputime=2.947 memavail=3227988
+Stats 2362.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2774263 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2126 bytes_read=12477 bytes_retransmit=344 bytes_invalid=0 send_seq=233 receive_seq=233 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998204 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.2 pwm=0.000 sysload=0.02 cputime=2.952 memavail=3227764
+Stats 2363.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2862029 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2138 bytes_read=12664 bytes_retransmit=344 bytes_invalid=0 send_seq=235 receive_seq=235 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998333 heater_bed: target=0 temp=29.8 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.3 pwm=0.000 sysload=0.02 cputime=2.957 memavail=3226520
+Stats 2364.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=2949812 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2150 bytes_read=12837 bytes_retransmit=344 bytes_invalid=0 send_seq=237 receive_seq=237 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997965 heater_bed: target=0 temp=29.9 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.5 pwm=0.000 sysload=0.02 cputime=2.962 memavail=3226268
+Stats 2365.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3037616 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2162 bytes_read=13064 bytes_retransmit=344 bytes_invalid=0 send_seq=239 receive_seq=239 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997687 heater_bed: target=0 temp=30.0 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.5 pwm=0.000 sysload=0.02 cputime=2.967 memavail=3226016
+Stats 2366.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3125364 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2174 bytes_read=13260 bytes_retransmit=344 bytes_invalid=0 send_seq=241 receive_seq=241 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997418 heater_bed: target=0 temp=30.0 pwm=0.000 apk温度: temp=26.7 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.6 pwm=0.000 sysload=0.02 cputime=2.972 memavail=3225772
+Stats 2367.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3213132 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2186 bytes_read=13440 bytes_retransmit=344 bytes_invalid=0 send_seq=243 receive_seq=243 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997203 heater_bed: target=0 temp=30.0 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.7 pwm=0.000 sysload=0.02 cputime=2.976 memavail=3226224
+Stats 2368.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3300915 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2198 bytes_read=13652 bytes_retransmit=344 bytes_invalid=0 send_seq=245 receive_seq=245 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179997443 heater_bed: target=0 temp=30.2 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.8 pwm=0.000 sysload=0.02 cputime=2.982 memavail=3226364
+Stats 2369.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3388719 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2210 bytes_read=13848 bytes_retransmit=344 bytes_invalid=0 send_seq=247 receive_seq=247 retransmit_seq=144 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998379 heater_bed: target=0 temp=30.2 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=25.9 pwm=0.000 sysload=0.02 cputime=2.987 memavail=3226556
+Stats 2370.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3476468 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2222 bytes_read=14059 bytes_retransmit=344 bytes_invalid=0 send_seq=249 receive_seq=249 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998774 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.0 pwm=0.000 sysload=0.02 cputime=2.992 memavail=3226872
+Stats 2371.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3564147 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2234 bytes_read=14255 bytes_retransmit=344 bytes_invalid=0 send_seq=251 receive_seq=251 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999083 heater_bed: target=0 temp=30.2 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.1 pwm=0.000 sysload=0.02 cputime=2.996 memavail=3228544
+Stats 2372.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3651933 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2246 bytes_read=14451 bytes_retransmit=344 bytes_invalid=0 send_seq=253 receive_seq=253 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999403 heater_bed: target=0 temp=30.2 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.1 pwm=0.000 sysload=0.01 cputime=3.002 memavail=3228144
+Stats 2373.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3739775 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2258 bytes_read=14647 bytes_retransmit=344 bytes_invalid=0 send_seq=255 receive_seq=255 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999071 heater_bed: target=0 temp=30.2 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.3 pwm=0.000 sysload=0.01 cputime=3.007 memavail=3227788
+Stats 2374.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3827550 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2270 bytes_read=14843 bytes_retransmit=344 bytes_invalid=0 send_seq=257 receive_seq=257 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998823 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.3 pwm=0.000 sysload=0.01 cputime=3.012 memavail=3228404
+Stats 2375.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3915400 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2282 bytes_read=15054 bytes_retransmit=344 bytes_invalid=0 send_seq=259 receive_seq=259 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998888 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.5 pwm=0.000 sysload=0.01 cputime=3.017 memavail=3228804
+Stats 2376.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4003114 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2294 bytes_read=15250 bytes_retransmit=344 bytes_invalid=0 send_seq=261 receive_seq=261 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998934 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=26.8 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.6 pwm=0.000 sysload=0.01 cputime=3.022 memavail=3228908
+Stats 2377.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4090808 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2306 bytes_read=15446 bytes_retransmit=344 bytes_invalid=0 send_seq=263 receive_seq=263 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998671 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.6 pwm=0.000 sysload=0.01 cputime=3.027 memavail=3228916
+Stats 2378.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=4178536 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2318 bytes_read=15642 bytes_retransmit=344 bytes_invalid=0 send_seq=265 receive_seq=265 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998782 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.1 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.6 pwm=0.000 sysload=0.01 cputime=3.032 memavail=3229168
+Stats 2379.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4266261 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2330 bytes_read=15838 bytes_retransmit=344 bytes_invalid=0 send_seq=267 receive_seq=267 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999059 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.1 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.7 pwm=0.000 sysload=0.01 cputime=3.037 memavail=3228268
+Stats 2380.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4354009 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2342 bytes_read=16065 bytes_retransmit=344 bytes_invalid=0 send_seq=269 receive_seq=269 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999095 heater_bed: target=0 temp=30.4 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.6 pwm=0.000 sysload=0.01 cputime=3.043 memavail=3228776
+Stats 2381.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=4441737 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2354 bytes_read=16245 bytes_retransmit=344 bytes_invalid=0 send_seq=271 receive_seq=271 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999326 heater_bed: target=0 temp=30.4 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.7 pwm=0.000 sysload=0.01 cputime=3.048 memavail=3229028
+Stats 2382.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4529499 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2366 bytes_read=16441 bytes_retransmit=344 bytes_invalid=0 send_seq=273 receive_seq=273 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999522 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.8 pwm=0.000 sysload=0.01 cputime=3.053 memavail=3229028
+Stats 2383.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=4617413 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2384 bytes_read=16670 bytes_retransmit=344 bytes_invalid=0 send_seq=276 receive_seq=276 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999656 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.9 pwm=0.000 sysload=0.01 cputime=3.059 memavail=3226800
+Stats 2384.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4705130 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2396 bytes_read=16850 bytes_retransmit=344 bytes_invalid=0 send_seq=278 receive_seq=278 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999489 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=26.9 pwm=0.000 sysload=0.01 cputime=3.064 memavail=3226904
+Stats 2385.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=4792927 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2408 bytes_read=17061 bytes_retransmit=344 bytes_invalid=0 send_seq=280 receive_seq=280 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999711 heater_bed: target=0 temp=30.3 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.0 pwm=0.000 sysload=0.01 cputime=3.069 memavail=3226696
+Stats 2386.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4880703 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2420 bytes_read=17272 bytes_retransmit=344 bytes_invalid=0 send_seq=282 receive_seq=282 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999683 heater_bed: target=0 temp=30.4 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.0 pwm=0.000 sysload=0.01 cputime=3.075 memavail=3226660
+Stats 2387.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=4968536 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2432 bytes_read=17442 bytes_retransmit=344 bytes_invalid=0 send_seq=284 receive_seq=284 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000117 heater_bed: target=0 temp=30.4 pwm=0.000 apk温度: temp=26.9 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.1 pwm=0.000 sysload=0.09 cputime=3.080 memavail=3228676
+Stats 2388.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=5056310 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2444 bytes_read=17649 bytes_retransmit=344 bytes_invalid=0 send_seq=286 receive_seq=286 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999908 heater_bed: target=0 temp=30.5 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.2 pwm=0.000 sysload=0.09 cputime=3.085 memavail=3228808
+Stats 2389.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=5144046 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2456 bytes_read=17845 bytes_retransmit=344 bytes_invalid=0 send_seq=288 receive_seq=288 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000003 heater_bed: target=0 temp=30.6 pwm=0.000 apk温度: temp=27.1 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.4 pwm=0.000 sysload=0.09 cputime=3.090 memavail=3229180
+Stats 2390.3: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=5231744 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2468 bytes_read=18040 bytes_retransmit=344 bytes_invalid=0 send_seq=290 receive_seq=290 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999930 heater_bed: target=0 temp=30.6 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.5 pwm=0.000 sysload=0.09 cputime=3.095 memavail=3229964
+Stats 2391.3: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=5319479 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2480 bytes_read=18252 bytes_retransmit=344 bytes_invalid=0 send_seq=292 receive_seq=292 retransmit_seq=144 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000096 heater_bed: target=0 temp=30.6 pwm=0.000 apk温度: temp=27.0 print_time=421.803 buffer_time=0.000 print_stall=0 extruder: target=0 temp=27.6 pwm=0.000 sysload=0.09 cputime=3.101 memavail=3229696
+b'Got error -1 in can read: (100)Network is down'
+Timeout with MCU 'mcu' (eventtime=7872.963744)
+Transition to shutdown state: Lost communication with MCU 'mcu'
+Dumping gcode input 0 blocks
+Dumping 20 requests for client 139773376800912
+Received 2330.956232: b'{"id":140184625330832,"method":"list_endpoints","params":{}}'
+Received 2331.210721: b'{"id":140184625330832,"method":"info","params":{}}'
+Received 2331.462506: b'{"id":140184625330832,"method":"info","params":{}}'
+Received 2331.463038: b'{"id":140184625330256,"method":"objects/subscribe","params":{"objects":{"webhooks":null},"response_template":{"method":"process_status_update"}}}'
+Received 2331.463502: b'{"id":140184625330256,"method":"gcode/subscribe_output","params":{"response_template":{"method":"process_gcode_response"}}}'
+Received 2331.463725: b'{"id":140184625330640,"method":"list_endpoints","params":{}}'
+Received 2331.469277: b'{"id":140184625331360,"method":"objects/subscribe","params":{"objects":{"webhooks":null,"print_stats":null},"response_template":{"method":"process_status_update"}}}'
+Received 2331.715866: b'{"id":140184625331744,"method":"objects/list","params":{}}'
+Received 2331.716678: b'{"id":140184625331744,"method":"objects/query","params":{"objects":{"configfile":null}}}'
+Received 2331.968117: b'{"id":140184625330256,"method":"register_remote_method","params":{"response_template":{"method":"shutdown_machine"},"remote_method":"shutdown_machine"}}'
+Received 2331.968626: b'{"id":140184625330256,"method":"register_remote_method","params":{"response_template":{"method":"reboot_machine"},"remote_method":"reboot_machine"}}'
+Received 2331.969155: b'{"id":140184625330256,"method":"register_remote_method","params":{"response_template":{"method":"pause_job_queue"},"remote_method":"pause_job_queue"}}'
+Received 2331.969509: b'{"id":140184625330256,"method":"register_remote_method","params":{"response_template":{"method":"start_job_queue"},"remote_method":"start_job_queue"}}'
+Received 2331.970687: b'{"id":140184625331120,"method":"objects/query","params":{"objects":{"heaters":null}}}'
+Received 2331.970687: b'{"id":140184625331264,"method":"objects/query","params":{"objects":{"heaters":null}}}'
+Received 2332.217594: b'{"id":140184625331120,"method":"objects/subscribe","params":{"objects":{"webhooks":null,"print_stats":null,"heater_bed":null,"temperature_sensor apk\xe6\xb8\xa9\xe5\xba\xa6":null,"extruder":null},"response_template":{"method":"process_status_update"}}}'
+Received 2332.468848: b'{"id":140184625331744,"method":"objects/subscribe","params":{"objects":{"webhooks":null,"print_stats":null,"heater_bed":null,"temperature_sensor apk\xe6\xb8\xa9\xe5\xba\xa6":null,"extruder":null},"response_template":{"method":"process_status_update"}}}'
+Received 2383.174955: b'{"id":140184625318448,"method":"info","params":{}}'
+Received 2433.142177: b'{"id":140184625331408,"method":"info","params":{}}'
+Received 3580.001054: b'{"id":140184625331264,"method":"info","params":{}}'
+MCU 'mcu' shutdown: 
+clocksync state: mcu_freq=180000000 last_clock=1072382291139 clock_est=(7838.776 1067239665380 179999893.187) min_half_rtt=0.000162 min_rtt_time=7681.173 time_avg=7838.775(844.328) clock_avg=1067239665380.968(151978946088.234) pred_variance=5764435760.817
+Dumping serial stats: bytes_write=68524 bytes_read=1108462 bytes_retransmit=351 bytes_invalid=21 send_seq=11297 receive_seq=11297 retransmit_seq=8172 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=7
+Dumping send queue 100 messages
+Sent 00 7818.082563 7818.082563 06: seq: 1d, get_clock
+Sent 01 7818.457560 7818.457560 06: seq: 1e, get_canbus_status
+Sent 02 7819.067518 7819.067518 06: seq: 1f, get_clock
+Sent 03 7819.459688 7819.459688 06: seq: 10, get_canbus_status
+Sent 04 7820.052018 7820.052018 06: seq: 11, get_clock
+Sent 05 7820.462574 7820.462574 06: seq: 12, get_canbus_status
+Sent 06 7821.036643 7821.036643 06: seq: 13, get_clock
+Sent 07 7821.465548 7821.465548 06: seq: 14, get_canbus_status
+Sent 08 7822.022113 7822.022113 06: seq: 15, get_clock
+Sent 09 7822.469686 7822.469686 06: seq: 16, get_canbus_status
+Sent 10 7823.007817 7823.007817 06: seq: 17, get_clock
+Sent 11 7823.473050 7823.473050 06: seq: 18, get_canbus_status
+Sent 12 7823.992750 7823.992750 06: seq: 19, get_clock
+Sent 13 7824.476213 7824.476213 06: seq: 1a, get_canbus_status
+Sent 14 7824.978310 7824.978310 06: seq: 1b, get_clock
+Sent 15 7825.478157 7825.478157 06: seq: 1c, get_canbus_status
+Sent 16 7825.962984 7825.962984 06: seq: 1d, get_clock
+Sent 17 7826.480427 7826.480427 06: seq: 1e, get_canbus_status
+Sent 18 7826.948296 7826.948296 06: seq: 1f, get_clock
+Sent 19 7827.482690 7827.482690 06: seq: 10, get_canbus_status
+Sent 20 7827.932919 7827.932919 06: seq: 11, get_clock
+Sent 21 7828.485492 7828.485492 06: seq: 12, get_canbus_status
+Sent 22 7828.917760 7828.917760 06: seq: 13, get_clock
+Sent 23 7829.489058 7829.489058 06: seq: 14, get_canbus_status
+Sent 24 7829.902609 7829.902609 06: seq: 15, get_clock
+Sent 25 7830.492247 7830.492247 06: seq: 16, get_canbus_status
+Sent 26 7830.887052 7830.887052 06: seq: 17, get_clock
+Sent 27 7831.494665 7831.494665 06: seq: 18, get_canbus_status
+Sent 28 7831.872309 7831.872309 06: seq: 19, get_clock
+Sent 29 7832.497875 7832.497875 06: seq: 1a, get_canbus_status
+Sent 30 7832.857481 7832.857481 06: seq: 1b, get_clock
+Sent 31 7833.500780 7833.500780 06: seq: 1c, get_canbus_status
+Sent 32 7833.843449 7833.843449 06: seq: 1d, get_clock
+Sent 33 7834.506482 7834.506482 06: seq: 1e, get_canbus_status
+Sent 34 7834.828050 7834.828050 06: seq: 1f, get_clock
+Sent 35 7835.512590 7835.512590 06: seq: 10, get_canbus_status
+Sent 36 7835.816060 7835.816060 06: seq: 11, get_clock
+Sent 37 7836.517639 7836.517639 06: seq: 12, get_canbus_status
+Sent 38 7836.803984 7836.803984 06: seq: 13, get_clock
+Sent 39 7837.522355 7837.522355 06: seq: 14, get_canbus_status
+Sent 40 7837.790315 7837.790315 06: seq: 15, get_clock
+Sent 41 7838.525674 7838.525674 06: seq: 16, get_canbus_status
+Sent 42 7838.777005 7838.777005 06: seq: 17, get_clock
+Sent 43 7839.528679 7839.528679 06: seq: 18, get_canbus_status
+Sent 44 7839.763212 7839.763212 06: seq: 19, get_clock
+Sent 45 7840.532546 7840.532546 06: seq: 1a, get_canbus_status
+Sent 46 7840.748304 7840.748304 06: seq: 1b, get_clock
+Sent 47 7841.535549 7841.535549 06: seq: 1c, get_canbus_status
+Sent 48 7841.734033 7841.734033 06: seq: 1d, get_clock
+Sent 49 7842.538161 7842.538161 06: seq: 1e, get_canbus_status
+Sent 50 7842.718708 7842.718708 06: seq: 1f, get_clock
+Sent 51 7843.541826 7843.541826 06: seq: 10, get_canbus_status
+Sent 52 7843.704149 7843.704149 06: seq: 11, get_clock
+Sent 53 7844.545398 7844.545398 06: seq: 12, get_canbus_status
+Sent 54 7844.688490 7844.688490 06: seq: 13, get_clock
+Sent 55 7845.548447 7845.548447 06: seq: 14, get_canbus_status
+Sent 56 7845.674260 7845.674260 06: seq: 15, get_clock
+Sent 57 7846.552594 7846.552594 06: seq: 16, get_canbus_status
+Sent 58 7846.659426 7846.659426 06: seq: 17, get_clock
+Sent 59 7847.556070 7847.556070 06: seq: 18, get_canbus_status
+Sent 60 7847.644584 7847.644584 06: seq: 19, get_clock
+Sent 61 7848.557913 7848.557913 06: seq: 1a, get_canbus_status
+Sent 62 7848.629598 7848.629598 06: seq: 1b, get_clock
+Sent 63 7849.560308 7849.560308 06: seq: 1c, get_canbus_status
+Sent 64 7849.614782 7849.614782 06: seq: 1d, get_clock
+Sent 65 7850.562746 7850.562746 06: seq: 1e, get_canbus_status
+Sent 66 7850.599479 7850.599479 06: seq: 1f, get_clock
+Sent 67 7851.566209 7851.566209 06: seq: 10, get_canbus_status
+Sent 68 7851.584121 7851.584121 06: seq: 11, get_clock
+Sent 69 7852.568106 7852.568106 07: seq: 12, get_clock, get_canbus_status
+Sent 70 7853.553281 7853.553281 06: seq: 13, get_clock
+Sent 71 7853.570912 7853.570912 06: seq: 14, get_canbus_status
+Sent 72 7854.537608 7854.537608 06: seq: 15, get_clock
+Sent 73 7854.573275 7854.573275 06: seq: 16, get_canbus_status
+Sent 74 7855.522324 7855.522324 06: seq: 17, get_clock
+Sent 75 7855.574777 7855.574777 06: seq: 18, get_canbus_status
+Sent 76 7856.507660 7856.507660 06: seq: 19, get_clock
+Sent 77 7856.576298 7856.576298 06: seq: 1a, get_canbus_status
+Sent 78 7857.492482 7857.492482 06: seq: 1b, get_clock
+Sent 79 7857.579279 7857.579279 06: seq: 1c, get_canbus_status
+Sent 80 7858.477418 7858.477418 06: seq: 1d, get_clock
+Sent 81 7858.582093 7858.582093 06: seq: 1e, get_canbus_status
+Sent 82 7859.463000 7859.463000 06: seq: 1f, get_clock
+Sent 83 7859.585032 7859.585032 06: seq: 10, get_canbus_status
+Sent 84 7860.448376 7860.448376 06: seq: 11, get_clock
+Sent 85 7860.588800 7860.588800 06: seq: 12, get_canbus_status
+Sent 86 7861.433815 7861.433815 06: seq: 13, get_clock
+Sent 87 7861.592132 7861.592132 06: seq: 14, get_canbus_status
+Sent 88 7862.419251 7862.419251 06: seq: 15, get_clock
+Sent 89 7862.594650 7862.594650 06: seq: 16, get_canbus_status
+Sent 90 7863.405038 7863.405038 06: seq: 17, get_clock
+Sent 91 7863.596186 7863.596186 06: seq: 18, get_canbus_status
+Sent 92 7864.389437 7864.389437 06: seq: 19, get_clock
+Sent 93 7864.599892 7864.599892 06: seq: 1a, get_canbus_status
+Sent 94 7865.374517 7865.374517 06: seq: 1b, get_clock
+Sent 95 7865.602924 7865.602924 06: seq: 1c, get_canbus_status
+Sent 96 7866.359855 7866.359855 06: seq: 1d, get_clock
+Sent 97 7866.606566 7866.606566 06: seq: 1e, get_canbus_status
+Sent 98 7867.345976 7867.345976 06: seq: 1f, get_clock
+Sent 99 7867.610312 7867.610312 06: seq: 10, get_canbus_status
+Dumping receive queue 100 messages
+Receive: 00 7859.694886 7859.585032 16: seq: 11, analog_in_state oid=22 next_clock=1610743296 values=b'\xb5\x1d'
+Receive: 01 7859.784580 7859.585032 16: seq: 11, analog_in_state oid=31 next_clock=1626943296 values=b'\xe9\x7f'
+Receive: 02 7859.974407 7859.585032 16: seq: 11, analog_in_state oid=20 next_clock=1661143296 values=b'\\z'
+Receive: 03 7859.994448 7859.585032 16: seq: 11, analog_in_state oid=22 next_clock=1664743296 values=b'\xb2\x1d'
+Receive: 04 7860.084564 7859.585032 16: seq: 11, analog_in_state oid=31 next_clock=1680943296 values=b'\xe4\x7f'
+Receive: 05 7860.274487 7859.585032 16: seq: 11, analog_in_state oid=20 next_clock=1715143296 values=b'_z'
+Receive: 06 7860.294564 7859.585032 16: seq: 11, analog_in_state oid=22 next_clock=1718743296 values=b'\xb0\x1d'
+Receive: 07 7860.385575 7859.585032 16: seq: 11, analog_in_state oid=31 next_clock=1734943296 values=b'\xe4\x7f'
+Receive: 08 7860.450376 7860.448376 12: seq: 12, clock clock=1693925709
+Receive: 09 7860.574536 7860.448376 16: seq: 12, analog_in_state oid=20 next_clock=1769143296 values=b']z'
+Receive: 10 7860.589833 7860.588800 15: seq: 13, canbus_status rx_error=0 tx_error=484066524 tx_retries=0 canbus_bus_state=off
+Receive: 11 7860.594494 7860.588800 16: seq: 13, analog_in_state oid=22 next_clock=1772743296 values=b'\xaf\x1d'
+Receive: 12 7860.684998 7860.588800 16: seq: 13, analog_in_state oid=31 next_clock=1788943296 values=b'\xe3\x7f'
+Receive: 13 7860.874654 7860.588800 16: seq: 13, analog_in_state oid=20 next_clock=1823143296 values=b'[z'
+Receive: 14 7860.894577 7860.588800 16: seq: 13, analog_in_state oid=22 next_clock=1826743296 values=b'\xb4\x1d'
+Receive: 15 7860.984540 7860.588800 16: seq: 13, analog_in_state oid=31 next_clock=1842943296 values=b'\xe2\x7f'
+Receive: 16 7861.174436 7860.588800 16: seq: 13, analog_in_state oid=20 next_clock=1877143296 values=b'_z'
+Receive: 17 7861.194507 7860.588800 16: seq: 13, analog_in_state oid=22 next_clock=1880743296 values=b'\xb2\x1d'
+Receive: 18 7861.284548 7860.588800 16: seq: 13, analog_in_state oid=31 next_clock=1896943296 values=b'\xe1\x7f'
+Receive: 19 7861.435297 7861.433815 12: seq: 14, clock clock=1871375903
+Receive: 20 7861.474476 7861.433815 16: seq: 14, analog_in_state oid=20 next_clock=1931143296 values=b'Yz'
+Receive: 21 7861.494454 7861.433815 16: seq: 14, analog_in_state oid=22 next_clock=1934743296 values=b'\xb1\x1d'
+Receive: 22 7861.584498 7861.433815 16: seq: 14, analog_in_state oid=31 next_clock=1950943296 values=b'\xe7\x7f'
+Receive: 23 7861.584530 7861.433815 15: seq: 14, stats count=283 sum=288809 sumsq=1819080
+Receive: 24 7861.593408 7861.592132 15: seq: 15, canbus_status rx_error=0 tx_error=484154371 tx_retries=0 canbus_bus_state=off
+Receive: 25 7861.774549 7861.592132 16: seq: 15, analog_in_state oid=20 next_clock=1985143296 values=b'Zz'
+Receive: 26 7861.794528 7861.592132 16: seq: 15, analog_in_state oid=22 next_clock=1988743296 values=b'\xb3\x1d'
+Receive: 27 7861.884458 7861.592132 16: seq: 15, analog_in_state oid=31 next_clock=2004943296 values=b'\xe5\x7f'
+Receive: 28 7862.074389 7861.592132 16: seq: 15, analog_in_state oid=20 next_clock=2039143296 values=b'Zz'
+Receive: 29 7862.094433 7861.592132 16: seq: 15, analog_in_state oid=22 next_clock=2042743296 values=b'\xb0\x1d'
+Receive: 30 7862.184733 7861.592132 16: seq: 15, analog_in_state oid=31 next_clock=2058943296 values=b'\xe6\x7f'
+Receive: 31 7862.374491 7861.592132 16: seq: 15, analog_in_state oid=20 next_clock=2093143296 values=b'Yz'
+Receive: 32 7862.394433 7861.592132 16: seq: 15, analog_in_state oid=22 next_clock=2096743296 values=b'\xaf\x1d'
+Receive: 33 7862.421027 7862.419251 12: seq: 16, clock clock=2048785576
+Receive: 34 7862.484787 7862.419251 16: seq: 16, analog_in_state oid=31 next_clock=2112943296 values=b'\xe2\x7f'
+Receive: 35 7862.595316 7862.594650 15: seq: 17, canbus_status rx_error=0 tx_error=484242078 tx_retries=0 canbus_bus_state=passive
+Receive: 36 7862.674552 7862.594650 16: seq: 17, analog_in_state oid=20 next_clock=2147143296 values=b'Zz'
+Receive: 37 7862.694546 7862.594650 16: seq: 17, analog_in_state oid=22 next_clock=2150743296 values=b'\xaf\x1d'
+Receive: 38 7862.784569 7862.594650 16: seq: 17, analog_in_state oid=31 next_clock=2166943296 values=b'\xe7\x7f'
+Receive: 39 7862.974578 7862.594650 16: seq: 17, analog_in_state oid=20 next_clock=2201143296 values=b'Wz'
+Receive: 40 7862.994591 7862.594650 16: seq: 17, analog_in_state oid=22 next_clock=2204743296 values=b'\xae\x1d'
+Receive: 41 7863.084648 7862.594650 16: seq: 17, analog_in_state oid=31 next_clock=2220943296 values=b'\xe5\x7f'
+Receive: 42 7863.274481 7862.594650 16: seq: 17, analog_in_state oid=20 next_clock=2255143296 values=b'\\z'
+Receive: 43 7863.294472 7862.594650 16: seq: 17, analog_in_state oid=22 next_clock=2258743296 values=b'\xad\x1d'
+Receive: 44 7863.384499 7862.594650 16: seq: 17, analog_in_state oid=31 next_clock=2274943296 values=b'\xe4\x7f'
+Receive: 45 7863.406164 7863.405038 12: seq: 18, clock clock=2226128278
+Receive: 46 7863.574442 7863.405038 16: seq: 18, analog_in_state oid=20 next_clock=2309143296 values=b'Tz'
+Receive: 47 7863.594495 7863.405038 16: seq: 18, analog_in_state oid=22 next_clock=2312743296 values=b'\xb2\x1d'
+Receive: 48 7863.598048 7863.596186 15: seq: 19, canbus_status rx_error=0 tx_error=484329838 tx_retries=0 canbus_bus_state=off
+Receive: 49 7863.684500 7863.596186 16: seq: 19, analog_in_state oid=31 next_clock=2328943296 values=b'\xe3\x7f'
+Receive: 50 7863.874454 7863.596186 16: seq: 19, analog_in_state oid=20 next_clock=2363143296 values=b'Vz'
+Receive: 51 7863.894432 7863.596186 16: seq: 19, analog_in_state oid=22 next_clock=2366743296 values=b'\xb0\x1d'
+Receive: 52 7863.984457 7863.596186 16: seq: 19, analog_in_state oid=31 next_clock=2382943296 values=b'\xe0\x7f'
+Receive: 53 7864.174481 7863.596186 16: seq: 19, analog_in_state oid=20 next_clock=2417143296 values=b'Sz'
+Receive: 54 7864.194431 7863.596186 16: seq: 19, analog_in_state oid=22 next_clock=2420743296 values=b'\xb3\x1d'
+Receive: 55 7864.284447 7863.596186 16: seq: 19, analog_in_state oid=31 next_clock=2436943296 values=b'\xe8\x7f'
+Receive: 56 7864.391033 7864.389437 12: seq: 1a, clock clock=2403425750
+Receive: 57 7864.474536 7864.389437 16: seq: 1a, analog_in_state oid=20 next_clock=2471143296 values=b'Wz'
+Receive: 58 7864.494522 7864.389437 16: seq: 1a, analog_in_state oid=22 next_clock=2474743296 values=b'\xae\x1d'
+Receive: 59 7864.584549 7864.389437 16: seq: 1a, analog_in_state oid=31 next_clock=2490943296 values=b'\xe2\x7f'
+Receive: 60 7864.601640 7864.599892 15: seq: 1b, canbus_status rx_error=0 tx_error=484417678 tx_retries=0 canbus_bus_state=off
+Receive: 61 7864.774539 7864.599892 16: seq: 1b, analog_in_state oid=20 next_clock=2525143296 values=b'Wz'
+Receive: 62 7864.794563 7864.599892 16: seq: 1b, analog_in_state oid=22 next_clock=2528743296 values=b'\xb2\x1d'
+Receive: 63 7864.884980 7864.599892 16: seq: 1b, analog_in_state oid=31 next_clock=2544943296 values=b'\xe5\x7f'
+Receive: 64 7865.074506 7864.599892 16: seq: 1b, analog_in_state oid=20 next_clock=2579143296 values=b'Zz'
+Receive: 65 7865.094557 7864.599892 16: seq: 1b, analog_in_state oid=22 next_clock=2582743296 values=b'\xaf\x1d'
+Receive: 66 7865.184634 7864.599892 16: seq: 1b, analog_in_state oid=31 next_clock=2598943296 values=b'\xe5\x7f'
+Receive: 67 7865.374542 7864.599892 16: seq: 1b, analog_in_state oid=20 next_clock=2633143296 values=b'Sz'
+Receive: 68 7865.375794 7865.374517 12: seq: 1c, clock clock=2580670343
+Receive: 69 7865.394451 7865.374517 16: seq: 1c, analog_in_state oid=22 next_clock=2636743296 values=b'\xb3\x1d'
+Receive: 70 7865.484477 7865.374517 16: seq: 1c, analog_in_state oid=31 next_clock=2652943296 values=b'\xe6\x7f'
+Receive: 71 7865.604482 7865.602924 15: seq: 1d, canbus_status rx_error=0 tx_error=484505469 tx_retries=0 canbus_bus_state=off
+Receive: 72 7865.674476 7865.602924 16: seq: 1d, analog_in_state oid=20 next_clock=2687143296 values=b'Tz'
+Receive: 73 7865.694459 7865.602924 16: seq: 1d, analog_in_state oid=22 next_clock=2690743296 values=b'\xb3\x1d'
+Receive: 74 7865.784516 7865.602924 16: seq: 1d, analog_in_state oid=31 next_clock=2706943296 values=b'\xe5\x7f'
+Receive: 75 7865.974524 7865.602924 16: seq: 1d, analog_in_state oid=20 next_clock=2741143296 values=b'Rz'
+Receive: 76 7865.994465 7865.602924 16: seq: 1d, analog_in_state oid=22 next_clock=2744743296 values=b'\xb0\x1d'
+Receive: 77 7866.084633 7865.602924 16: seq: 1d, analog_in_state oid=31 next_clock=2760943296 values=b'\xe5\x7f'
+Receive: 78 7866.274534 7865.602924 16: seq: 1d, analog_in_state oid=20 next_clock=2795143296 values=b'Tz'
+Receive: 79 7866.294538 7865.602924 16: seq: 1d, analog_in_state oid=22 next_clock=2798743296 values=b'\xb1\x1d'
+Receive: 80 7866.360445 7866.359855 12: seq: 1e, clock clock=2757900586
+Receive: 81 7866.384768 7866.359855 16: seq: 1e, analog_in_state oid=31 next_clock=2814943296 values=b'\xe6\x7f'
+Receive: 82 7866.574541 7866.359855 16: seq: 1e, analog_in_state oid=20 next_clock=2849143296 values=b'Vz'
+Receive: 83 7866.594582 7866.359855 16: seq: 1e, analog_in_state oid=22 next_clock=2852743296 values=b'\xaf\x1d'
+Receive: 84 7866.594603 7866.359855 15: seq: 1e, stats count=284 sum=281649 sumsq=1655884
+Receive: 85 7866.607087 7866.606566 15: seq: 1f, canbus_status rx_error=0 tx_error=484593231 tx_retries=0 canbus_bus_state=off
+Receive: 86 7866.684512 7866.606566 16: seq: 1f, analog_in_state oid=31 next_clock=2868943296 values=b'\xe2\x7f'
+Receive: 87 7866.874449 7866.606566 16: seq: 1f, analog_in_state oid=20 next_clock=2903143296 values=b'Uz'
+Receive: 88 7866.894458 7866.606566 16: seq: 1f, analog_in_state oid=22 next_clock=2906743296 values=b'\xae\x1d'
+Receive: 89 7866.984517 7866.606566 16: seq: 1f, analog_in_state oid=31 next_clock=2922943296 values=b'\xe5\x7f'
+Receive: 90 7867.174484 7866.606566 16: seq: 1f, analog_in_state oid=20 next_clock=2957143296 values=b'Vz'
+Receive: 91 7867.194442 7866.606566 16: seq: 1f, analog_in_state oid=22 next_clock=2960743296 values=b'\xb2\x1d'
+Receive: 92 7867.284525 7866.606566 16: seq: 1f, analog_in_state oid=31 next_clock=2976943296 values=b'\xe4\x7f'
+Receive: 93 7867.346549 7867.345976 12: seq: 10, clock clock=2935434435
+Receive: 94 7867.474477 7867.345976 16: seq: 10, analog_in_state oid=20 next_clock=3011143296 values=b'Uz'
+Receive: 95 7867.494423 7867.345976 16: seq: 10, analog_in_state oid=22 next_clock=3014743296 values=b'\xb0\x1d'
+Receive: 96 7867.584493 7867.345976 16: seq: 10, analog_in_state oid=31 next_clock=3030943296 values=b'\xe6\x7f'
+Receive: 97 7867.612205 7867.610312 15: seq: 11, canbus_status rx_error=0 tx_error=484681213 tx_retries=0 canbus_bus_state=off
+Receive: 98 7867.774439 7867.610312 16: seq: 11, analog_in_state oid=20 next_clock=3065143296 values=b'Rz'
+Receive: 99 7867.794399 7867.610312 16: seq: 11, analog_in_state oid=22 next_clock=3068743296 values=b'\xb0\x1d'
+Lost communication with MCU 'mcu'
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Printer is shutdown
+
+gcode state: absolute_coord=True absolute_extrude=True base_position=[0.0, 0.0, 0.0, 0.0] last_position=[0.0, 0.0, 0.0, 0.0] homing_position=[0.0, 0.0, 0.0, 0.0] speed_factor=0.016666666666666666 extrude_factor=1.0 speed=25.0
+Reactor garbage collection: [2330.656413133, 0.0, 0.0]
+Reactor 7873.071 busy for 0.108 with:
+- 'PrinterStats.generate_stats (statistics.py:64)',
+- 'PrinterHeaterFan.callback (heater_fan.py:28)'
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 12:35:57 2026 (1795523758.0 18.0)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140497845110672: New connection
+webhooks client 140497845110672: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 12:47:47 2026 (1795524467.1 15.6)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140562671585168: New connection
+webhooks client 140562671585168: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 13:19:09 2026 (1795526349.1 16.0)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 139933801662352: New connection
+webhooks client 139933801662352: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 13:23:16 2026 (1795526596.3 12.8)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140041675769744: New connection
+webhooks client 140041675769744: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026
+Starting Klippy...
+Args: ['/home/klipper/klipper/klippy/klippy.py', '/home/klipper/printer_data/config/printer.cfg', '-I', '/home/klipper/printer_data/comms/klippy.serial', '-l', '/home/klipper/printer_data/logs/klippy.log', '-a', '/home/klipper/printer_data/comms/klippy.sock']
+Git version: 'v0.13.0-768-gad425fc2'
+Branch: master
+Remote: origin
+Tracked URL: https://github.com/Klipper3d/klipper
+CPU: 4 core AMD Ryzen 7 6800H with Radeon Graphics
+Device: VMware Virtual Platform
+Linux: Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026
+Python: '3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]'
+Start printer at Tue Nov 24 14:14:49 2026 (1795529689.7 16.1)
+===== Config file =====
+[mcu]
+canbus_uuid = e6c770aa342b
+
+[pause_resume]
+
+[display_status]
+
+[virtual_sdcard]
+path = /home/klipper/printer_data/gcodes
+on_error_gcode = CANCEL_PRINT
+
+[printer]
+kinematics = corexy
+max_z_velocity = 15
+max_z_accel = 200
+max_velocity = 200
+max_accel = 6000
+
+[stepper_x]
+step_pin = PE11
+dir_pin = !PE10
+enable_pin = !PE9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB14
+
+[stepper_y]
+step_pin = PD8
+dir_pin = !PB12
+enable_pin = !PD9
+microsteps = 16
+rotation_distance = 40
+full_steps_per_rotation = 200
+position_min = 0
+position_max = 290
+position_endstop = 0
+homing_speed = 40
+homing_retract_dist = 5
+second_homing_speed = 5
+endstop_pin = !PB13
+
+[stepper_z]
+step_pin = PD14
+dir_pin = PD13
+enable_pin = !PD15
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA0
+position_min = -0.20
+position_endstop = 0.2
+position_max = 299
+homing_speed = 5
+homing_retract_dist = 5.0
+homing_retract_speed = 5
+second_homing_speed = 2
+
+[stepper_z1]
+step_pin = PD5
+dir_pin = !PD6
+enable_pin = !PD4
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA3
+
+[stepper_z2]
+step_pin = PE6
+dir_pin = !PC13
+enable_pin = !PE5
+rotation_distance = 8
+microsteps = 16
+full_steps_per_rotation = 200
+endstop_pin = !PA2
+
+[tmc2209 stepper_x]
+uart_pin = PE7
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[tmc2209 stepper_y]
+uart_pin = PE15
+uart_address = 0
+interpolate = True
+run_current = 0.800
+hold_current = 0.600
+sense_resistor = 0.110
+stealthchop_threshold = 120
+
+[extruder]
+step_pin = PD12
+dir_pin = PC4
+enable_pin = !PE8
+microsteps = 16
+rotation_distance = 8.63938
+gear_ratio = 1:1
+nozzle_diameter = 0.400
+filament_diameter = 1.750
+heater_pin = PB3
+max_power = 1.0
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB1
+pullup_resistor = 4700
+smooth_time = 1
+control = pid
+pid_kp = 30.078
+pid_ki = 1.180
+pid_kd = 191.745
+pwm_cycle_time = 0.100
+min_extrude_temp = 18
+min_temp = -273
+max_temp = 400
+
+[extruder_stepper my_extra_stepper]
+extruder = extruder
+step_pin = PE2
+dir_pin = PE4
+enable_pin = !PE3
+microsteps = 16
+rotation_distance = 8
+
+[delayed_gcode activate_default_extruder]
+initial_duration = 1
+gcode = 
+	ACTIVATE_EXTRUDER EXTRUDER=extruder
+
+[gcode_arcs]
+resolution = 1.0
+
+[heater_bed]
+heater_pin = PB4
+max_power = 1
+sensor_type = EPCOS 100K B57560G104F
+sensor_pin = PB0
+pullup_resistor = 4700
+smooth_time = 1
+pwm_cycle_time = 0.100
+min_temp = -273
+max_temp = 230
+control = pid
+pid_kp = 74.294
+pid_ki = 0.839
+pid_kd = 1643.756
+
+[temperature_sensor apk温度]
+sensor_type = temperature_mcu
+sensor_mcu = mcu
+min_temp = 10
+max_temp = 100
+
+[fan]
+pin = PB2
+max_power = 1.0
+
+[heater_fan 喉管风扇]
+pin = PA14
+heater = extruder
+heater_temp = 50.0
+fan_speed = 0.7
+
+[fan_generic 主板rgb风扇]
+pin = PA13
+max_power = 1
+
+[verify_heater heater_bed]
+max_error = 120
+check_gain_time = 50
+hysteresis = 10
+heating_gain = 2
+
+[verify_heater extruder]
+max_error = 120
+check_gain_time = 20
+hysteresis = 10
+heating_gain = 2
+
+[input_shaper]
+shaper_type_x = mzv
+shaper_freq_x = 43.0
+shaper_type_y = mzv
+shaper_freq_y = 43.2
+
+[gcode_macro PAUSE]
+description = Pause the actual running print
+rename_existing = PAUSE_BASE
+variable_extrude = 1.0
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	
+	{% set x_park = printer.toolhead.axis_minimum.x|float + 10.0 %}
+	{% set y_park = printer.toolhead.axis_minimum.y|float + 10.0 %}
+	
+	{% set max_z = printer.toolhead.axis_maximum.z|float %}
+	{% set act_z = printer.toolhead.position.z|float %}
+	{% if act_z < (max_z - 2.0) %}
+	{% set z_safe = 2.0 %}
+	{% else %}
+	{% set z_safe = max_z - act_z %}
+	{% endif %}
+	
+	PAUSE_BASE
+	G91
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G1 E-{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	{% if "xyz" in printer.toolhead.homed_axes %}
+	G1 Z{z_safe} F900
+	G90
+	G1 X{x_park} Y{y_park} F6000
+	{% else %}
+	{action_respond_info("Printer not homed")}
+	{% endif %}
+
+[gcode_macro RESUME]
+description = Resume the actual running print
+rename_existing = RESUME_BASE
+gcode = 
+	
+	{% set E = printer["gcode_macro PAUSE"].extrude|float %}
+	
+	{% if 'VELOCITY' in params|upper %}
+	{% set get_params = ('VELOCITY=' + params.VELOCITY)  %}
+	{%else %}
+	{% set get_params = "" %}
+	{% endif %}
+	
+	{% if printer.extruder.can_extrude|lower == 'true' %}
+	G91
+	G1 E{E} F2100
+	{% else %}
+	{action_respond_info("Extruder not hot enough")}
+	{% endif %}
+	RESUME_BASE {get_params}
+
+[gcode_macro CANCEL_PRINT]
+description = Cancel the actual running print
+rename_existing = CANCEL_PRINT_BASE
+gcode = 
+	TURN_OFF_HEATERS
+	CANCEL_PRINT_BASE
+
+[duplicate_pin_override]
+pins = PA6,PB9
+=======================
+Extruder max_extrude_ratio=0.266081
+mcu 'mcu': Starting CAN connect
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+webhooks client 140132637050768: New connection
+webhooks client 140132637050768: Client info {'program': 'Moonraker', 'version': '?'}
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+Created a socket
+mcu 'mcu': Unable to open CAN port: [Errno 19] No such device
+MCU error during connect
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/mcu.py", line 864, in _attach
+    self._serial.connect_canbus(self._serialport, nodeid,
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 141, in connect_canbus
+    self._error("Unable to connect")
+  File "/home/klipper/klipper/klippy/serialhdl.py", line 68, in _error
+    raise error(self.warn_prefix + (msg % params))
+serialhdl.error: mcu 'mcu': Unable to connect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/klipper/klipper/klippy/klippy.py", line 131, in _connect
+    self.send_event("klippy:mcu_identify")
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in send_event
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/klippy.py", line 227, in <listcomp>
+    return [cb(*params) for cb in self.event_handlers.get(event, [])]
+  File "/home/klipper/klipper/klippy/mcu.py", line 878, in _mcu_identify
+    self._attach()
+  File "/home/klipper/klipper/klippy/mcu.py", line 873, in _attach
+    raise error(str(e))
+mcu.error: mcu 'mcu': Unable to connect
+mcu 'mcu': Unable to connect
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+Build file /home/klipper/klipper/klippy/../.config(4227): Tue Oct 20 15:32:52 2026
+========= Last MCU build config =========
+CONFIG_LOW_LEVEL_OPTIONS=y
+# CONFIG_MACH_AVR is not set
+# CONFIG_MACH_ATSAM is not set
+# CONFIG_MACH_ATSAMD is not set
+# CONFIG_MACH_LPC176X is not set
+CONFIG_MACH_STM32=y
+# CONFIG_MACH_HC32F460 is not set
+# CONFIG_MACH_RPXXXX is not set
+# CONFIG_MACH_PRU is not set
+# CONFIG_MACH_AR100 is not set
+# CONFIG_MACH_LINUX is not set
+# CONFIG_MACH_SIMU is not set
+CONFIG_BOARD_DIRECTORY="stm32"
+CONFIG_MCU="stm32f446xx"
+CONFIG_CLOCK_FREQ=180000000
+CONFIG_FLASH_SIZE=0x80000
+CONFIG_FLASH_BOOT_ADDRESS=0x8000000
+CONFIG_RAM_START=0x20000000
+CONFIG_RAM_SIZE=0x20000
+CONFIG_STACK_SIZE=512
+CONFIG_FLASH_APPLICATION_ADDRESS=0x8000000
+CONFIG_STM32_SELECT=y
+# CONFIG_MACH_STM32F103 is not set
+# CONFIG_MACH_STM32F207 is not set
+# CONFIG_MACH_STM32F401 is not set
+# CONFIG_MACH_STM32F405 is not set
+# CONFIG_MACH_STM32F407 is not set
+# CONFIG_MACH_STM32F429 is not set
+CONFIG_MACH_STM32F446=y
+# CONFIG_MACH_STM32F765 is not set
+# CONFIG_MACH_STM32F031 is not set
+# CONFIG_MACH_STM32F042 is not set
+# CONFIG_MACH_STM32F070 is not set
+# CONFIG_MACH_STM32F072 is not set
+# CONFIG_MACH_STM32G070 is not set
+# CONFIG_MACH_STM32G071 is not set
+# CONFIG_MACH_STM32G0B0 is not set
+# CONFIG_MACH_STM32G0B1 is not set
+# CONFIG_MACH_STM32G431 is not set
+# CONFIG_MACH_STM32G474 is not set
+# CONFIG_MACH_STM32H723 is not set
+# CONFIG_MACH_STM32H743 is not set
+# CONFIG_MACH_STM32H750 is not set
+# CONFIG_MACH_STM32L412 is not set
+# CONFIG_MACH_N32G452 is not set
+# CONFIG_MACH_N32G455 is not set
+CONFIG_MACH_STM32F4=y
+CONFIG_HAVE_STM32_USBOTG=y
+CONFIG_STM32_USB_DOUBLE_BUFFER_TX=y
+CONFIG_HAVE_STM32_CANBUS=y
+CONFIG_HAVE_STM32_USBCANBUS=y
+CONFIG_STM32_DFU_ROM_ADDRESS=0x1fff0000
+# CONFIG_STM32_FLASH_START_8000 is not set
+# CONFIG_STM32_FLASH_START_10000 is not set
+CONFIG_STM32_FLASH_START_0000=y
+# CONFIG_STM32_CLOCK_REF_8M is not set
+CONFIG_STM32_CLOCK_REF_12M=y
+# CONFIG_STM32_CLOCK_REF_16M is not set
+# CONFIG_STM32_CLOCK_REF_20M is not set
+# CONFIG_STM32_CLOCK_REF_24M is not set
+# CONFIG_STM32_CLOCK_REF_25M is not set
+# CONFIG_STM32_CLOCK_REF_INTERNAL is not set
+CONFIG_CLOCK_REF_FREQ=12000000
+CONFIG_STM32F0_TRIM=16
+# CONFIG_STM32_USB_PA11_PA12 is not set
+# CONFIG_STM32_SERIAL_USART1 is not set
+# CONFIG_STM32_SERIAL_USART1_ALT_PB7_PB6 is not set
+# CONFIG_STM32_SERIAL_USART2 is not set
+# CONFIG_STM32_SERIAL_USART2_ALT_PD6_PD5 is not set
+# CONFIG_STM32_SERIAL_USART3 is not set
+# CONFIG_STM32_SERIAL_USART3_ALT_PD9_PD8 is not set
+# CONFIG_STM32_CANBUS_PA11_PA12 is not set
+# CONFIG_STM32_CANBUS_PA11_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB8_PB9 is not set
+# CONFIG_STM32_MMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_MMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_MMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_USBCANBUS_PA11_PA12=y
+CONFIG_STM32_CMENU_CANBUS_PB8_PB9=y
+# CONFIG_STM32_CMENU_CANBUS_PI9_PH13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB5_PB6 is not set
+# CONFIG_STM32_CMENU_CANBUS_PB12_PB13 is not set
+# CONFIG_STM32_CMENU_CANBUS_PD0_PD1 is not set
+CONFIG_STM32_CANBUS_PB8_PB9=y
+CONFIG_USBCANBUS=y
+CONFIG_USB=y
+CONFIG_USB_VENDOR_ID=0x1d50
+CONFIG_USB_DEVICE_ID=0x614e
+CONFIG_USB_SERIAL_NUMBER_CHIPID=y
+CONFIG_USB_SERIAL_NUMBER="12345"
+
+#
+# USB ids
+#
+# end of USB ids
+
+CONFIG_WANT_ADC=y
+CONFIG_WANT_SPI=y
+CONFIG_WANT_SOFTWARE_SPI=y
+CONFIG_WANT_I2C=y
+CONFIG_WANT_SOFTWARE_I2C=y
+CONFIG_WANT_HARD_PWM=y
+CONFIG_WANT_BUTTONS=y
+CONFIG_WANT_TMCUART=y
+CONFIG_WANT_NEOPIXEL=y
+CONFIG_WANT_PULSE_COUNTER=y
+CONFIG_WANT_ST7920=y
+CONFIG_WANT_HD44780=y
+CONFIG_WANT_ADXL345=y
+CONFIG_WANT_LIS2DW=y
+CONFIG_WANT_BMI160=y
+CONFIG_WANT_MPU9250=y
+CONFIG_WANT_ICM20948=y
+CONFIG_WANT_THERMOCOUPLE=y
+CONFIG_WANT_HX71X=y
+CONFIG_WANT_ADS131M0X=y
+CONFIG_WANT_ADS1220=y
+CONFIG_WANT_LDC1612=y
+CONFIG_WANT_SENSOR_ANGLE=y
+CONFIG_NEED_SENSOR_BULK=y
+CONFIG_WANT_TRIGGER_ANALOG=y
+CONFIG_NEED_SOS_FILTER=y
+CONFIG_CANBUS=y
+CONFIG_CANBUS_FREQUENCY=1000000
+CONFIG_INLINE_STEPPER_HACK=y
+CONFIG_HAVE_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_WANT_STEPPER_OPTIMIZED_BOTH_EDGE=y
+CONFIG_INITIAL_PINS="!PA13"
+CONFIG_HAVE_GPIO=y
+CONFIG_HAVE_GPIO_ADC=y
+CONFIG_HAVE_GPIO_SPI=y
+CONFIG_HAVE_GPIO_SDIO=y
+CONFIG_HAVE_GPIO_I2C=y
+CONFIG_HAVE_GPIO_HARD_PWM=y
+CONFIG_HAVE_STRICT_TIMING=y
+CONFIG_HAVE_CHIPID=y
+CONFIG_HAVE_BOOTLOADER_REQUEST=y
+=======================
+Build file /home/klipper/klipper/klippy/../out/klipper.dict(12373): Fri Oct 23 12:48:57 2026
+Last MCU build version: v0.13.0-768-gad425fc2
+Last MCU build tools: gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38
+Last MCU build config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1
+Build file /home/klipper/klipper/klippy/../out/klipper.elf(1545184): Fri Oct 23 12:48:58 2026

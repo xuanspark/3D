@@ -1,0 +1,164 @@
+-------------------- Log Start | Sun Dec  6 18:54:15 2026 --------------------
+platform: Linux-6.8.0-138-generic-x86_64-with-glibc2.35
+data_path: /home/ikun/printer_data
+is_default_data_path: False
+config_file: /home/ikun/printer_data/config/moonraker.conf
+backup_config: /home/ikun/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: False
+instance_uuid: d1232f543c7a47f985b11cd052ad99c0
+unix_socket_path: /home/ikun/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.9.3-252-gd43a6b2
+git_branch: master
+git_remote: origin
+git_repo_url: https://gitee.com/miroky/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/ikun/printer_data/logs/moonraker.log
+python_version: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+launch_args: /home/ikun/moonraker-env/bin/python /home/ikun/moonraker/moonraker/moonraker.py -d /home/ikun/printer_data
+msgspec_enabled: False
+uvloop_enabled: False
+
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+klippy_uds_address = /home/ikun/printer_data/comms/klippy.sock
+
+[authorization]
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+cors_domains = 
+	*.lan
+	*.local
+	*.internal
+	*://localhost
+	*://localhost:*
+	*://my.mainsail.xyz
+	*://app.fluidd.xyz
+
+[octoprint_compat]
+
+[history]
+
+[update_manager]
+channel = dev
+refresh_interval = 48
+
+[update_manager fluidd-config]
+type = git_repo
+primary_branch = master
+path = ~/fluidd-config
+origin = https://gitee.com/Neko-vecter/fluidd-config.git
+managed_services = klipper
+
+[update_manager fluidd]
+type = web
+channel = stable
+repo = fluidd-core/fluidd
+path = ~/fluidd
+
+#################################################################
+All Configuration Files:
+/home/ikun/printer_data/config/moonraker.conf
+#################################################################
+Loading Sqlite database provider. Sqlite Version: 3.37.2
+Unsafe Shutdown Count: 32
+
+System Info:
+
+***python***
+  version: (3, 10, 12, 'final', 0)
+  version_string: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+
+***cpu_info***
+  cpu_count: 2
+  bits: 64bit
+  processor: x86_64
+  cpu_desc: Intel(R) Celeron(R) CPU  J1800  @ 2.41GHz
+  serial_number: 
+  hardware_desc: 
+  model: 
+  total_memory: 3893232
+  memory_units: kB
+
+***sd_info***
+
+***distribution***
+  name: Ubuntu 22.04.5 LTS
+  id: ubuntu
+  version: 22.04
+  version_parts: {'major': '22', 'minor': '04', 'build_number': ''}
+  like: debian
+  codename: jammy
+  release_info: {}
+  kernel_version: 6.8.0-138-generic
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+Module libcamera unavailable, import failed
+
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', '-.mount', 'network-online.target', 'system.slice']
+**After=['network-online.target', 'system.slice', 'basic.target', 'systemd-journald.socket', 'sysinit.target', '-.mount']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/ikun/printer_data/systemd/moonraker.env
+**ExecStart=/home/ikun/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=/home/ikun/moonraker
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=ikun
+
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['system.slice', 'sysinit.target', '-.mount']
+**After=['-.mount', 'sysinit.target', 'system.slice', 'systemd-journald.socket', 'network-online.target', 'basic.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/ikun/printer_data/systemd/klipper.env
+**ExecStart=/home/ikun/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/ikun/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=ikun
+Git Repo moonraker: No warnings detected
+Git Repo klipper: No warnings detected
+Git Repo fluidd-config: No warnings detected
+Klipper Version: v0.13.0-1011-g4f8df0c9
+2026-12-07 02:54:15,295 [machine.py:_find_public_ip()] - Detected Local IP: 192.168.1.209
