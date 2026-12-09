@@ -1,0 +1,146 @@
+{
+  "motion": {
+    "x": {
+      "forward_mean_mm": 99.96,
+      "reverse_mean_mm": -99.94,
+      "forward_mean_error_mm": -0.04,
+      "forward_max_deviation_from_mean_mm": 0.01,
+      "direction_mean_travel_difference_mm": 0.02
+    },
+    "y": {
+      "forward_mean_mm": 99.95,
+      "reverse_mean_mm": -99.93,
+      "forward_mean_error_mm": -0.05,
+      "forward_max_deviation_from_mean_mm": 0.02,
+      "direction_mean_travel_difference_mm": 0.02
+    },
+    "z": {
+      "forward_mean_mm": 50.01,
+      "reverse_mean_mm": -50.0,
+      "forward_mean_error_mm": 0.01,
+      "forward_max_deviation_from_mean_mm": 0.01,
+      "direction_mean_travel_difference_mm": 0.01
+    },
+    "e": {
+      "forward_mean_mm": 99.4,
+      "reverse_mean_mm": -99.35,
+      "forward_mean_error_mm": -0.6,
+      "forward_max_deviation_from_mean_mm": 0.15,
+      "direction_mean_travel_difference_mm": 0.05
+    }
+  },
+  "homing": {
+    "x": {
+      "mean_reference_offset_mm": 0.001,
+      "max_absolute_reference_offset_mm": 0.01,
+      "peak_to_peak_mm": 0.02,
+      "max_deviation_from_mean_mm": 0.011
+    },
+    "y": {
+      "mean_reference_offset_mm": 0.002,
+      "max_absolute_reference_offset_mm": 0.01,
+      "peak_to_peak_mm": 0.02,
+      "max_deviation_from_mean_mm": 0.012
+    },
+    "z": {
+      "mean_reference_offset_mm": 0.0,
+      "max_absolute_reference_offset_mm": 0.01,
+      "peak_to_peak_mm": 0.02,
+      "max_deviation_from_mean_mm": 0.01
+    }
+  },
+  "temperature": {
+    "hotend": {
+      "sample_points": 18,
+      "first_recorded_target_time_s": 85.0,
+      "maximum_recorded_overshoot_c": 1.8,
+      "point_gaps_s": [
+        5.0,
+        10.0
+      ],
+      "steady": {
+        "sample_points": 21,
+        "min_c": 199.2,
+        "max_c": 200.6,
+        "peak_to_peak_c": 1.4,
+        "max_absolute_error_c": 0.8
+      }
+    },
+    "bed": {
+      "sample_points": 17,
+      "first_recorded_target_time_s": 340.0,
+      "maximum_recorded_overshoot_c": 0.4,
+      "point_gaps_s": [
+        10.0,
+        20.0,
+        30.0
+      ],
+      "steady": {
+        "sample_points": 21,
+        "min_c": 59.5,
+        "max_c": 60.3,
+        "peak_to_peak_c": 0.8,
+        "max_absolute_error_c": 0.5
+      }
+    }
+  },
+  "protection_latency_ms": {
+    "detection_latency_ms": {
+      "count": 10,
+      "mean": 38.0,
+      "min": 35.0,
+      "max": 41.0
+    },
+    "processing_latency_ms": {
+      "count": 10,
+      "mean": 4.0,
+      "min": 4.0,
+      "max": 4.0
+    },
+    "output_latency_ms": {
+      "count": 10,
+      "mean": 3.0,
+      "min": 3.0,
+      "max": 3.0
+    },
+    "total_latency_ms": {
+      "count": 10,
+      "mean": 45.0,
+      "min": 42.0,
+      "max": 48.0
+    }
+  },
+  "communication_rtt_ms": {
+    "count": 10,
+    "mean": 12.0,
+    "min": 10.0,
+    "max": 15.0
+  },
+  "cube": {
+    "x": {
+      "count": 5,
+      "mean": 20.05,
+      "min": 20.04,
+      "max": 20.06,
+      "mean_signed_error_mm": 0.05,
+      "maximum_absolute_error_mm": 0.06
+    },
+    "y": {
+      "count": 5,
+      "mean": 19.96,
+      "min": 19.95,
+      "max": 19.97,
+      "mean_signed_error_mm": -0.04,
+      "maximum_absolute_error_mm": 0.05
+    },
+    "z": {
+      "count": 5,
+      "mean": 20.02,
+      "min": 20.01,
+      "max": 20.03,
+      "mean_signed_error_mm": 0.02,
+      "maximum_absolute_error_mm": 0.03
+    }
+  },
+  "listed_runtime_total_h": 36.0
+}

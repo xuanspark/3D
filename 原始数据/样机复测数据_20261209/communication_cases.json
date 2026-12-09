@@ -1,0 +1,10 @@
+[
+  {"id":"C01","scenario":"正常连续传输","command_count":1200,"disturbance":"无扰动","expected_result":"全部执行","actual_result":null},
+  {"id":"C02","scenario":"响应报文丢失","command_count":1200,"disturbance":"5次ACK丢失","expected_result":"全部执行，可靠确认","actual_result":null},
+  {"id":"C03","scenario":"重复报文","command_count":1200,"disturbance":"10次重复帧","expected_result":"去重，不重复执行","actual_result":null},
+  {"id":"C04","scenario":"校验错误","command_count":1200,"disturbance":"3次帧损坏，支持重传","expected_result":"全部执行","actual_result":null},
+  {"id":"C05","scenario":"缓冲区压力","command_count":1200,"disturbance":"高速连续发送","expected_result":"流控正常，无丢指令","actual_result":null},
+  {"id":"C06","scenario":"网络抖动","command_count":1200,"disturbance":"延迟10～200ms","expected_result":"正常执行","actual_result":null},
+  {"id":"C07","scenario":"中途断连","command_count":1200,"disturbance":"执行600条后断开","expected_result":"按安全策略停止打印","actual_result":null},
+  {"id":"C08","scenario":"连接恢复","command_count":null,"disturbance":"存在未确认指令","expected_result":"不盲目重发，状态同步校验","actual_result":null}
+]

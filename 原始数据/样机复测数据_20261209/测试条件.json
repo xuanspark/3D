@@ -1,0 +1,51 @@
+{
+  "motion": {
+    "repeatability_definition": "各组测量值相对于本组均值的最大绝对偏差",
+    "homing_search_speed_mm_s": 30,
+    "homing_retract_mm": 2,
+    "homing_second_speed_mm_s": 5
+  },
+  "step_timing": {
+    "step_angle_deg": 1.8,
+    "microsteps": 16,
+    "belt_pitch_mm": 2,
+    "pulley_teeth": 20,
+    "rotation_distance_mm": 40,
+    "steps_per_mm": 80,
+    "step_active_level": "高电平",
+    "enable_active_level": "低电平",
+    "step_high_us": 2.5,
+    "dir_setup_us": 5,
+    "enable_setup_us": 100
+  },
+  "temperature": {
+    "hotend_pid": {"kp":22.20,"ki":1.08,"kd":114.00},
+    "bed_pid": {"kp":145.00,"ki":3.20,"kd":285.00},
+    "steady_time_zero": "两路进入稳态后开始计时",
+    "fan_on_min": 10,
+    "fan_off_min": 20,
+    "fan_on_pct": 100
+  },
+  "protection": {
+    "overtemperature_threshold_c": 275,
+    "timing_start": "故障事件触发",
+    "timing_end": "加热输出关断",
+    "detector_design": "独立故障检测任务",
+    "detector_period_ms": null,
+    "instrument_model": null,
+    "observation_point": null
+  },
+  "communication": {
+    "baudrate": 115200,
+    "state_update_hz": 5,
+    "queue_depth_frames": 16,
+    "stress_test_command_count": 1200,
+    "timestamp_origin": null,
+    "timing_layer": null
+  },
+  "cube": {
+    "nominal_mm": [20,20,20],
+    "positions_per_sample": 5,
+    "sample_count": 1
+  }
+}

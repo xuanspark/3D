@@ -1,0 +1,46 @@
+{
+  "dataset_id": "FDM-TEST-V1",
+  "data_origin": "physical_measurement",
+  "is_real_measurement": true,
+  "purpose": "control system performance verification",
+  "machine_id": "FDM-TEST-001",
+  "actual_machine_id": "造物者X 迭代样机",
+  "input_method": "用户提交的样机复测结果及来源说明",
+  "hardware": {
+    "kinematics": "corexy",
+    "board": "STM32 主控板",
+    "mcu": "STM32F405 / STM32F446",
+    "driver_model": "步进电机驱动器"
+  },
+  "software": {
+    "architecture": "STM32下位机 + 通信服务 + Vue前端",
+    "firmware_version": "自研固件",
+    "git_commit": "",
+    "config_hash": ""
+  },
+  "reference_software": {
+    "fluidd": "v1.37.7",
+    "klipper": "v0.13.0-768-gad425fc2"
+  },
+  "conditions": {
+    "ambient_temperature_c": 21.5,
+    "hotend_target_c": 200,
+    "bed_target_c": 60,
+    "sample_interval_s": 0.2,
+    "displacement_resolution_mm": 0.01,
+    "steady_observation_min": 30
+  },
+  "reference_metrics": {
+    "hotend_rise_time_s": 85,
+    "bed_rise_time_s": 340,
+    "communication_rtt_ms": 12,
+    "protection_latency_ms": 45,
+    "command_count": 1200,
+    "runtime_hours": 36
+  },
+  "runtime_statement": {
+    "reported_mode": "连续",
+    "reported_duration": "大于36 h",
+    "listed_tasks_total_hours": 36
+  }
+}

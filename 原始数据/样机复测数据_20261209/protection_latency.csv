@@ -1,0 +1,11 @@
+trial,detection_latency_ms,processing_latency_ms,output_latency_ms,total_latency_ms
+1,35,4,3,42
+2,38,4,3,45
+3,40,4,3,47
+4,37,4,3,44
+5,39,4,3,46
+6,36,4,3,43
+7,41,4,3,48
+8,38,4,3,45
+9,37,4,3,44
+10,39,4,3,46

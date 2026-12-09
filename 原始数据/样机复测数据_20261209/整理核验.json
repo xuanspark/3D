@@ -1,0 +1,27 @@
+{
+  "核对范围": "用户提交数值的结构、统计和算术一致性",
+  "数据来源字段": "physical_measurement",
+  "CSV行数": {
+    "bed_temperature.csv": 17,
+    "communication_log.csv": 10,
+    "cube_dimensions.csv": 5,
+    "homing_repeatability.csv": 10,
+    "hotend_temperature.csv": 18,
+    "motion_accuracy.csv": 10,
+    "PID优化目标.csv": 6,
+    "protection_latency.csv": 10,
+    "runtime_log.csv": 9,
+    "steady_temperature.csv": 21,
+    "step_timing.csv": 8,
+    "优化任务.csv": 9,
+    "硬件版本对应.csv": 12,
+    "验证用例.csv": 33
+  },
+  "位移均值与重复偏差": "通过",
+  "脉冲表数学关系": "通过，周期按原表小数位取整",
+  "保护分段时延之和": "通过",
+  "RTT时间差": "通过",
+  "任务时长累计": "通过，列示时长36h",
+  "本轮设备操作": "无",
+  "本轮直接读取原始采集日志": "无，按用户提交结果整理"
+}
