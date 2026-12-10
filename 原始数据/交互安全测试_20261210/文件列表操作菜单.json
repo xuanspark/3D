@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Script ran on page and returned:\n```json\n{\"time\":\"2026-12-10T15:11:46.974Z\",\"url\":\"http://192.168.2.6/?printer=651129111a95285fc12b694efdd0754f#/\",\"menus\":[\"打印\\n添加到队列\\n编辑\\n刷新元数据\\n预览 Gcode\\n压缩\\n下载\\n重命名\\n复制\\n删除\"],\"fileListed\":true}\n```"
+    }
+  ]
+}

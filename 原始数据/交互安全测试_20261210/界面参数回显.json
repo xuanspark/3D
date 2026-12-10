@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Script ran on page and returned:\n```json\n{\"timestamp\":\"2026-12-10T15:08:26.041Z\",\"url\":\"http://192.168.2.6/?printer=651129111a95285fc12b694efdd0754f#/jobs\",\"socket\":\"ready\",\"device\":{\"state\":\"ready\",\"state_message\":\"Printer is ready\"},\"speed_factor\":0.8,\"files\":true}\n```"
+    }
+  ]
+}
