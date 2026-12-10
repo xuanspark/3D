@@ -8,7 +8,13 @@
     top
     centered
   >
-    <span class="text-pre-wrap">{{ text || $t('app.general.msg.saved') }}</span>
+    <div>
+      <span class="text-pre-wrap">{{ localizedText || $t('app.general.msg.saved') }}</span>
+      <details v-if="localizedText !== text">
+        <summary>{{ $t('app.klippy.original_message') }}</summary>
+        <span class="text-pre-wrap">{{ text }}</span>
+      </details>
+    </div>
 
     <template #action="{ attrs }">
       <app-btn
@@ -26,6 +32,7 @@
 import Vue from 'vue'
 import { Component, Prop, VModel } from 'vue-property-decorator'
 import type { FlashMessageTypes } from '@/types'
+import { localizeKlippyMessage } from '@/util/klippy-status'
 
 @Component({})
 export default class FlashMessage extends Vue {
@@ -40,6 +47,13 @@ export default class FlashMessage extends Vue {
 
   @Prop({ type: Number, default: 1500 })
   readonly timeout!: number
+
+  get localizedText(): string {
+    if (this.type !== 'error') return this.text
+    return localizeKlippyMessage(this.text, this.$i18n.locale, (key, values) =>
+      this.$t(key, values).toString()
+    )
+  }
 }
 </script>
 

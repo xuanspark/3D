@@ -1,3 +1,5 @@
+import { diagnosticRules } from './klippy-diagnostic-rules'
+
 const startupMessage =
   'Printer is not ready The klippy host software is attempting to connect. Please retry in a few moments.'
 
@@ -29,6 +31,7 @@ type TranslateMessage = (key: string, values?: Record<string, string>) => string
 
 // 只转换已确认语义的后端提示；设备名称、参数、错误码和未知诊断保持原样。
 const messageRules: [RegExp, string][] = [
+  ...diagnosticRules,
   [
     /Once the underlying issue is corrected, use the\s+"FIRMWARE_RESTART" command to reset the firmware, reload the\s+config, and restart the host software\./g,
     'firmware_restart'
@@ -91,8 +94,11 @@ export const localizeKlippyMessage = (
 
   return messageRules.reduce((text, [pattern, name]) => {
     return text.replace(pattern, (...args: (string | number)[]) => {
-      const value = args.length > 3 ? String(args[1]) : ''
-      return translate(`app.klippy.diagnostic.${name}`, { value })
+      const values: Record<string, string> = {}
+      args.slice(1, -2).forEach((value, index) => {
+        values[index === 0 ? 'value' : `value${index + 1}`] = String(value)
+      })
+      return translate(`app.klippy.diagnostic.${name}`, values)
     })
   }, message)
 }
