@@ -1,0 +1,268 @@
+{
+  "timestamp_utc": "2026-12-10T12:19:13.457744+00:00",
+  "backup_path": "/root/8101-kiauh-backup-20261210-NgdKWpAj",
+  "before": {
+    "klipper-before.txt": "ad425fc22e01ca05db4852a81dfa9dab17373ff8\n",
+    "moonraker-before.txt": "9e676eba6b02661a4dfa3ec6e7ac3f3504498e6d\n",
+    "kiauh-before.txt": "d3e538de7b3163abe27fdf8116a60716d4db31ce\n",
+    "fluidd-before.json": "{\"project_name\":\"fluidd\",\"project_owner\":\"fluidd-core\",\"version\":\"v1.37.7\"}"
+  },
+  "after": {
+    "kiauh": {
+      "head": {
+        "code": 0,
+        "stdout": "8f5b21280c1e6be6963a7add63484a35c49d8d94\n",
+        "stderr": ""
+      },
+      "version": {
+        "code": 0,
+        "stdout": "v6.3.4\n",
+        "stderr": ""
+      },
+      "status": {
+        "code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "moonraker": {
+      "head": {
+        "code": 0,
+        "stdout": "73e8d797660c157ba5740820bef4238c5537e731\n",
+        "stderr": ""
+      },
+      "version": {
+        "code": 0,
+        "stdout": "v0.11.0-11-g73e8d79\n",
+        "stderr": ""
+      },
+      "status": {
+        "code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "klipper": {
+      "head": {
+        "code": 0,
+        "stdout": "716ec7c2d468b5eb402028cba7104afe3033db10\n",
+        "stderr": ""
+      },
+      "version": {
+        "code": 0,
+        "stdout": "v0.14.0-11-g716ec7c2\n",
+        "stderr": ""
+      },
+      "status": {
+        "code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "fluidd": {
+      "project_name": "fluidd",
+      "project_owner": "fluidd-core",
+      "version": "v1.38.2"
+    }
+  },
+  "services": {
+    "code": 0,
+    "stdout": "active\nactive\nactive\n",
+    "stderr": ""
+  },
+  "config_validation": {
+    "code": 0,
+    "stdout": "/home/klipper/printer_data/config/printer.cfg: OK\n/root/fluidd/config.json: OK\n",
+    "stderr": ""
+  },
+  "server": {
+    "result": {
+      "klippy_connected": true,
+      "klippy_state": "startup",
+      "components": [
+        "secrets",
+        "template",
+        "klippy_connection",
+        "jsonrpc",
+        "internal_transport",
+        "application",
+        "websockets",
+        "database",
+        "dbus_manager",
+        "file_manager",
+        "authorization",
+        "klippy_apis",
+        "shell_command",
+        "machine",
+        "data_store",
+        "proc_stats",
+        "job_state",
+        "job_queue",
+        "history",
+        "http_client",
+        "announcements",
+        "webcam",
+        "extensions",
+        "octoprint_compat",
+        "update_manager"
+      ],
+      "failed_components": [],
+      "registered_directories": [
+        "config",
+        "logs",
+        "gcodes",
+        "config_examples",
+        "docs"
+      ],
+      "warnings": [],
+      "websocket_count": 1,
+      "moonraker_version": "v0.11.0-11-g73e8d79",
+      "missing_klippy_requirements": [],
+      "api_version": [
+        1,
+        5,
+        0
+      ],
+      "api_version_string": "1.5.0"
+    }
+  },
+  "printer": {
+    "result": {
+      "state": "startup",
+      "state_message": "\nPrinter is not ready\nThe klippy host software is attempting to connect.  Please\nretry in a few moments.\n",
+      "hostname": "8101",
+      "klipper_path": "/home/klipper/klipper",
+      "python_path": "/home/klipper/klippy-env/bin/python",
+      "process_id": 4355,
+      "user_id": 1001,
+      "group_id": 1002,
+      "log_file": "/home/klipper/printer_data/logs/klippy.log",
+      "config_file": "/home/klipper/printer_data/config/printer.cfg",
+      "software_version": "v0.14.0-11-g716ec7c2",
+      "cpu_info": "4 core AMD Ryzen 7 6800H with Radeon Graphics"
+    }
+  },
+  "history": {
+    "result": {
+      "job_totals": {
+        "total_jobs": 1.0,
+        "total_time": 51.716799064999805,
+        "total_print_time": 0.0,
+        "total_filament_used": 0.0,
+        "longest_job": 51.716799064999805,
+        "longest_print": 0.0
+      },
+      "auxiliary_totals": []
+    }
+  },
+  "update_manager": {
+    "system": {
+      "version": null,
+      "remote_version": null,
+      "is_valid": null,
+      "warnings": null,
+      "last_error": null
+    },
+    "moonraker": {
+      "version": "?",
+      "remote_version": "?",
+      "is_valid": false,
+      "warnings": [],
+      "last_error": null
+    },
+    "klipper": {
+      "version": "v0.14.0-11",
+      "remote_version": "v0.14.0-11",
+      "is_valid": true,
+      "warnings": [],
+      "last_error": null
+    },
+    "fluidd": {
+      "version": "v1.38.2",
+      "remote_version": "?",
+      "is_valid": true,
+      "warnings": [],
+      "last_error": "HTTP 403: rate limit exceeded"
+    },
+    "fluidd-config": {
+      "version": "?",
+      "remote_version": "?",
+      "is_valid": false,
+      "warnings": [],
+      "last_error": null
+    }
+  },
+  "can": {
+    "code": 1,
+    "stdout": "",
+    "stderr": "Device \"can0\" does not exist.\n"
+  },
+  "logs": {
+    "fluidd-update.log": [
+      "Downloading: [###################-]97.37% (4.11/4.22MB)",
+      "Downloading: [###################-]97.55% (4.12/4.22MB)",
+      "Downloading: [###################-]97.74% (4.12/4.22MB)",
+      "Downloading: [###################-]97.92% (4.13/4.22MB)",
+      "Downloading: [###################-]98.11% (4.14/4.22MB)",
+      "Downloading: [###################-]98.29% (4.15/4.22MB)",
+      "Downloading: [###################-]98.48% (4.16/4.22MB)",
+      "Downloading: [###################-]98.66% (4.16/4.22MB)",
+      "Downloading: [###################-]98.85% (4.17/4.22MB)",
+      "Downloading: [###################-]99.03% (4.18/4.22MB)",
+      "Downloading: [###################-]99.22% (4.19/4.22MB)",
+      "Downloading: [###################-]99.40% (4.20/4.22MB)",
+      "Downloading: [###################-]99.59% (4.20/4.22MB)",
+      "Downloading: [###################-]99.78% (4.21/4.22MB)",
+      "Downloading: [###################-]99.96% (4.22/4.22MB)",
+      "Downloading: [####################]100.00% (4.23/4.22MB)",
+      "\u001b[92m[OK] Download complete!\u001b[0m",
+      "\u001b[35m",
+      "###### Extracting fluidd.zip ...\u001b[0m",
+      "\u001b[92m[OK] OK!\u001b[0m"
+    ],
+    "moonraker-update.log": [
+      "Requirement already satisfied: zipp>=3.20 in ./moonraker-env/lib/python3.10/site-packages (from importlib_metadata<=9.0.0,>=6.7.0->-r /root/moonraker/scripts/moonraker-requirements.txt (line 18)) (4.1.1)",
+      "Requirement already satisfied: wrapt in ./moonraker-env/lib/python3.10/site-packages (from smart-open>=7.0.5->streaming-form-data<=2.1.0,>=1.11.0->-r /root/moonraker/scripts/moonraker-requirements.txt (line 6)) (2.5.1)",
+      "Requirement already satisfied: charset_normalizer<4,>=2 in ./moonraker-env/lib/python3.10/site-packages (from requests->apprise<=1.13.0,>=1.9.3->-r /root/moonraker/scripts/moonraker-requirements.txt (line 15)) (3.5.2)",
+      "Requirement already satisfied: idna<4,>=2.5 in ./moonraker-env/lib/python3.10/site-packages (from requests->apprise<=1.13.0,>=1.9.3->-r /root/moonraker/scripts/moonraker-requirements.txt (line 15)) (3.20)",
+      "Requirement already satisfied: urllib3<3,>=1.26 in ./moonraker-env/lib/python3.10/site-packages (from requests->apprise<=1.13.0,>=1.9.3->-r /root/moonraker/scripts/moonraker-requirements.txt (line 15)) (2.8.0)",
+      "Requirement already satisfied: oauthlib>=3.0.0 in ./moonraker-env/lib/python3.10/site-packages (from requests-oauthlib->apprise<=1.13.0,>=1.9.3->-r /root/moonraker/scripts/moonraker-requirements.txt (line 15)) (4.0.0)",
+      "\u001b[35m",
+      "###### Stop moonraker.service ...\u001b[0m",
+      "\u001b[92m[OK] OK!\u001b[0m",
+      "\u001b[35m",
+      "###### Updating repository ...\u001b[0m",
+      "\u001b[35m",
+      "###### Parsing Moonraker system dependencies  ...\u001b[0m",
+      "\u001b[37m[INFO] Parsing system dependencies from system-dependencies.json ...\u001b[0m",
+      "\u001b[35m",
+      "###### Installing Python requirements ...\u001b[0m",
+      "\u001b[92m[OK] Installing Python requirements successful!\u001b[0m",
+      "\u001b[35m",
+      "###### Start moonraker.service ...\u001b[0m",
+      "\u001b[92m[OK] OK!\u001b[0m"
+    ],
+    "klipper-update.log": [
+      "Requirement already satisfied: wrapt~=1.10 in /home/klipper/klippy-env/lib/python3.10/site-packages (from python-can==3.3.4->-r /home/klipper/klipper/scripts/klippy-requirements.txt (line 18)) (1.17.3)",
+      "\u001b[35m",
+      "###### Stop klipper.service ...\u001b[0m",
+      "\u001b[92m[OK] OK!\u001b[0m",
+      "\u001b[35m",
+      "###### Updating repository ...\u001b[0m",
+      "\u001b[35m",
+      "###### Installing dependencies ...\u001b[0m",
+      "\u001b[37m[INFO] The following packages need installation:\u001b[0m",
+      "\u001b[96m● libusb-1.0\u001b[0m",
+      "\u001b[35m",
+      "###### Updating package list...\u001b[0m",
+      "\u001b[92m[OK] System package list update successful!\u001b[0m",
+      "\u001b[92m[OK] Packages successfully installed.\u001b[0m",
+      "\u001b[35m",
+      "###### Installing Python requirements ...\u001b[0m",
+      "\u001b[92m[OK] Installing Python requirements successful!\u001b[0m",
+      "\u001b[35m",
+      "###### Start klipper.service ...\u001b[0m",
+      "\u001b[92m[OK] OK!\u001b[0m"
+    ]
+  }
+}
