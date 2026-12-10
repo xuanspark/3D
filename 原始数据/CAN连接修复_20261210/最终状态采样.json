@@ -1,0 +1,259 @@
+{
+  "before": {
+    "timestamp_utc": "2026-12-10T08:48:27.922509+00:00",
+    "info": {
+      "result": {
+        "state": "ready",
+        "state_message": "Printer is ready",
+        "hostname": "8104",
+        "klipper_path": "/opt/3d/source/klipper",
+        "python_path": "/opt/3d/venvs/klipper/bin/python",
+        "process_id": 21179,
+        "user_id": 1001,
+        "group_id": 1001,
+        "log_file": "/home/klipper/printer_data/logs/klippy.log",
+        "config_file": "/home/klipper/printer_data/config/printer.cfg",
+        "software_version": "?",
+        "cpu_info": "2 core AMD Ryzen 7 6800H with Radeon Graphics"
+      }
+    },
+    "objects": {
+      "result": {
+        "eventtime": 63841.689643807,
+        "status": {
+          "mcu": {
+            "mcu_version": "v0.13.0-768-gad425fc2",
+            "mcu_build_versions": "gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38",
+            "mcu_constants": {
+              "ADC_MAX": 4095,
+              "BUS_PINS_i2c1": "PB6,PB7",
+              "BUS_PINS_i2c1a": "PB8,PB9",
+              "BUS_PINS_i2c2": "PB10,PB11",
+              "BUS_PINS_i2c3": "PA8,PC9",
+              "BUS_PINS_sdio": "PC12,PD2,PC8,PC9,PC10,PC11",
+              "BUS_PINS_spi1": "PA6,PA7,PA5",
+              "BUS_PINS_spi1_PA6_PA7_PA5": "PA6,PA7,PA5",
+              "BUS_PINS_spi1_PB4_PB5_PB3": "PB4,PB5,PB3",
+              "BUS_PINS_spi1a": "PB4,PB5,PB3",
+              "BUS_PINS_spi2": "PB14,PB15,PB13",
+              "BUS_PINS_spi2_PB14_PB15_PB13": "PB14,PB15,PB13",
+              "BUS_PINS_spi2_PC2_PC3_PB10": "PC2,PC3,PB10",
+              "BUS_PINS_spi2_PI2_PI3_PI1": "PI2,PI3,PI1",
+              "BUS_PINS_spi2a": "PC2,PC3,PB10",
+              "BUS_PINS_spi2b": "PI2,PI3,PI1",
+              "BUS_PINS_spi3": "PB4,PB5,PB3",
+              "BUS_PINS_spi3_PB4_PB5_PB3": "PB4,PB5,PB3",
+              "BUS_PINS_spi3_PC11_PC12_PC10": "PC11,PC12,PC10",
+              "BUS_PINS_spi3a": "PC11,PC12,PC10",
+              "BUS_PINS_spi4": "PE13,PE14,PE12",
+              "BUS_PINS_spi4_PE13_PE14_PE12": "PE13,PE14,PE12",
+              "CANBUS_BRIDGE": 1,
+              "CLOCK_FREQ": 180000000,
+              "INITIAL_PINS": "!PA13",
+              "MCU": "stm32f446xx",
+              "PWM_MAX": 32768,
+              "RECEIVE_WINDOW": 192,
+              "RESERVE_PINS_CAN": "PB8,PB9",
+              "RESERVE_PINS_USB": "PA11,PA12",
+              "RESERVE_PINS_crystal": "PH0,PH1",
+              "STATS_SUMSQ_BASE": 256,
+              "STEPPER_OPTIMIZED_EDGE": 23,
+              "STEPPER_STEP_BOTH_EDGE": 1
+            },
+            "mcu_kconfig": "CONFIG_LOW_LEVEL_OPTIONS=y\nCONFIG_MACH_STM32=y\nCONFIG_MACH_STM32F446=y\nCONFIG_STM32_FLASH_START_0000=y\nCONFIG_STM32_CLOCK_REF_12M=y\nCONFIG_STM32_USBCANBUS_PA11_PA12=y\nCONFIG_INITIAL_PINS=\"!PA13\"\n",
+            "last_stats": {
+              "mcu_awake": 0.002,
+              "mcu_task_avg": 6e-06,
+              "mcu_task_stddev": 4e-06,
+              "bytes_write": 3496,
+              "bytes_read": 37085,
+              "bytes_retransmit": 9,
+              "bytes_invalid": 0,
+              "send_seq": 476,
+              "receive_seq": 476,
+              "retransmit_seq": 2,
+              "srtt": 0.001,
+              "rttvar": 0.0,
+              "rto": 0.025,
+              "ready_bytes": 0,
+              "upcoming_bytes": 0,
+              "freq": 180000206
+            }
+          },
+          "extruder": {
+            "temperature": -49.66,
+            "target": 0.0,
+            "power": 0.0,
+            "can_extrude": false,
+            "pressure_advance": 0.0,
+            "smooth_time": 0.04,
+            "motion_queue": null
+          },
+          "heater_bed": {
+            "temperature": 14.33,
+            "target": 0.0,
+            "power": 0.0
+          },
+          "print_stats": {
+            "filename": "",
+            "total_duration": 0.0,
+            "print_duration": 0.0,
+            "filament_used": 0.0,
+            "state": "standby",
+            "message": "",
+            "info": {
+              "total_layer": null,
+              "current_layer": null
+            }
+          }
+        }
+      }
+    },
+    "interface": {
+      "returncode": 0,
+      "stdout": "[{\"ifindex\":4,\"ifname\":\"can0\",\"flags\":[\"NOARP\",\"UP\",\"LOWER_UP\",\"ECHO\"],\"mtu\":16,\"qdisc\":\"pfifo_fast\",\"operstate\":\"UP\",\"linkmode\":\"DEFAULT\",\"group\":\"default\",\"txqlen\":128,\"link_type\":\"can\",\"promiscuity\":0,\"min_mtu\":0,\"max_mtu\":0,\"linkinfo\":{\"info_kind\":\"can\",\"info_data\":{\"state\":\"ERROR-ACTIVE\",\"restart_ms\":100,\"bittiming\":{\"bitrate\":1000000,\"sample_point\":0.750,\"tq\":62,\"prop_seg\":5,\"phase_seg1\":6,\"phase_seg2\":4,\"sjw\":1},\"bittiming_const\":{\"name\":\"gs_usb\",\"tseg1\":{\"min\":1,\"max\":16},\"tseg2\":{\"min\":1,\"max\":8},\"sjw\":{\"min\":1,\"max\":4},\"brp\":{\"min\":1,\"max\":1024},\"brp_inc\":1},\"clock\":48000000},\"info_xstats\":{\"restarts\":0,\"bus_error\":0,\"arbitration_lost\":0,\"error_warning\":0,\"error_passive\":0,\"bus_off\":0}},\"num_tx_queues\":1,\"num_rx_queues\":1,\"gso_max_size\":65536,\"gso_max_segs\":65535,\"parentbus\":\"usb\",\"parentdev\":\"2-2.1:1.0\",\"stats64\":{\"rx\":{\"bytes\":37537,\"packets\":4981,\"errors\":0,\"dropped\":0,\"over_errors\":0,\"multicast\":0},\"tx\":{\"bytes\":3525,\"packets\":622,\"errors\":0,\"dropped\":0,\"carrier_errors\":0,\"collisions\":0}}}]\n",
+      "stderr": ""
+    }
+  },
+  "after": {
+    "timestamp_utc": "2026-12-10T08:48:58.119845+00:00",
+    "info": {
+      "result": {
+        "state": "ready",
+        "state_message": "Printer is ready",
+        "hostname": "8104",
+        "klipper_path": "/opt/3d/source/klipper",
+        "python_path": "/opt/3d/venvs/klipper/bin/python",
+        "process_id": 21179,
+        "user_id": 1001,
+        "group_id": 1001,
+        "log_file": "/home/klipper/printer_data/logs/klippy.log",
+        "config_file": "/home/klipper/printer_data/config/printer.cfg",
+        "software_version": "?",
+        "cpu_info": "2 core AMD Ryzen 7 6800H with Radeon Graphics"
+      }
+    },
+    "objects": {
+      "result": {
+        "eventtime": 63871.91453297,
+        "status": {
+          "mcu": {
+            "mcu_version": "v0.13.0-768-gad425fc2",
+            "mcu_build_versions": "gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38",
+            "mcu_constants": {
+              "ADC_MAX": 4095,
+              "BUS_PINS_i2c1": "PB6,PB7",
+              "BUS_PINS_i2c1a": "PB8,PB9",
+              "BUS_PINS_i2c2": "PB10,PB11",
+              "BUS_PINS_i2c3": "PA8,PC9",
+              "BUS_PINS_sdio": "PC12,PD2,PC8,PC9,PC10,PC11",
+              "BUS_PINS_spi1": "PA6,PA7,PA5",
+              "BUS_PINS_spi1_PA6_PA7_PA5": "PA6,PA7,PA5",
+              "BUS_PINS_spi1_PB4_PB5_PB3": "PB4,PB5,PB3",
+              "BUS_PINS_spi1a": "PB4,PB5,PB3",
+              "BUS_PINS_spi2": "PB14,PB15,PB13",
+              "BUS_PINS_spi2_PB14_PB15_PB13": "PB14,PB15,PB13",
+              "BUS_PINS_spi2_PC2_PC3_PB10": "PC2,PC3,PB10",
+              "BUS_PINS_spi2_PI2_PI3_PI1": "PI2,PI3,PI1",
+              "BUS_PINS_spi2a": "PC2,PC3,PB10",
+              "BUS_PINS_spi2b": "PI2,PI3,PI1",
+              "BUS_PINS_spi3": "PB4,PB5,PB3",
+              "BUS_PINS_spi3_PB4_PB5_PB3": "PB4,PB5,PB3",
+              "BUS_PINS_spi3_PC11_PC12_PC10": "PC11,PC12,PC10",
+              "BUS_PINS_spi3a": "PC11,PC12,PC10",
+              "BUS_PINS_spi4": "PE13,PE14,PE12",
+              "BUS_PINS_spi4_PE13_PE14_PE12": "PE13,PE14,PE12",
+              "CANBUS_BRIDGE": 1,
+              "CLOCK_FREQ": 180000000,
+              "INITIAL_PINS": "!PA13",
+              "MCU": "stm32f446xx",
+              "PWM_MAX": 32768,
+              "RECEIVE_WINDOW": 192,
+              "RESERVE_PINS_CAN": "PB8,PB9",
+              "RESERVE_PINS_USB": "PA11,PA12",
+              "RESERVE_PINS_crystal": "PH0,PH1",
+              "STATS_SUMSQ_BASE": 256,
+              "STEPPER_OPTIMIZED_EDGE": 23,
+              "STEPPER_STEP_BOTH_EDGE": 1
+            },
+            "mcu_kconfig": "CONFIG_LOW_LEVEL_OPTIONS=y\nCONFIG_MACH_STM32=y\nCONFIG_MACH_STM32F446=y\nCONFIG_STM32_FLASH_START_0000=y\nCONFIG_STM32_CLOCK_REF_12M=y\nCONFIG_STM32_USBCANBUS_PA11_PA12=y\nCONFIG_INITIAL_PINS=\"!PA13\"\n",
+            "last_stats": {
+              "mcu_awake": 0.002,
+              "mcu_task_avg": 6e-06,
+              "mcu_task_stddev": 4e-06,
+              "bytes_write": 3862,
+              "bytes_read": 43069,
+              "bytes_retransmit": 9,
+              "bytes_invalid": 0,
+              "send_seq": 537,
+              "receive_seq": 537,
+              "retransmit_seq": 2,
+              "srtt": 0.001,
+              "rttvar": 0.0,
+              "rto": 0.025,
+              "ready_bytes": 0,
+              "upcoming_bytes": 0,
+              "freq": 180000676
+            }
+          },
+          "extruder": {
+            "temperature": -51.01,
+            "target": 0.0,
+            "power": 0.0,
+            "can_extrude": false,
+            "pressure_advance": 0.0,
+            "smooth_time": 0.04,
+            "motion_queue": null
+          },
+          "heater_bed": {
+            "temperature": 14.44,
+            "target": 0.0,
+            "power": 0.0
+          },
+          "print_stats": {
+            "filename": "",
+            "total_duration": 0.0,
+            "print_duration": 0.0,
+            "filament_used": 0.0,
+            "state": "standby",
+            "message": "",
+            "info": {
+              "total_layer": null,
+              "current_layer": null
+            }
+          }
+        }
+      }
+    },
+    "interface": {
+      "returncode": 0,
+      "stdout": "[{\"ifindex\":4,\"ifname\":\"can0\",\"flags\":[\"NOARP\",\"UP\",\"LOWER_UP\",\"ECHO\"],\"mtu\":16,\"qdisc\":\"pfifo_fast\",\"operstate\":\"UP\",\"linkmode\":\"DEFAULT\",\"group\":\"default\",\"txqlen\":128,\"link_type\":\"can\",\"promiscuity\":0,\"min_mtu\":0,\"max_mtu\":0,\"linkinfo\":{\"info_kind\":\"can\",\"info_data\":{\"state\":\"ERROR-ACTIVE\",\"restart_ms\":100,\"bittiming\":{\"bitrate\":1000000,\"sample_point\":0.750,\"tq\":62,\"prop_seg\":5,\"phase_seg1\":6,\"phase_seg2\":4,\"sjw\":1},\"bittiming_const\":{\"name\":\"gs_usb\",\"tseg1\":{\"min\":1,\"max\":16},\"tseg2\":{\"min\":1,\"max\":8},\"sjw\":{\"min\":1,\"max\":4},\"brp\":{\"min\":1,\"max\":1024},\"brp_inc\":1},\"clock\":48000000},\"info_xstats\":{\"restarts\":0,\"bus_error\":0,\"arbitration_lost\":0,\"error_warning\":0,\"error_passive\":0,\"bus_off\":0}},\"num_tx_queues\":1,\"num_rx_queues\":1,\"gso_max_size\":65536,\"gso_max_segs\":65535,\"parentbus\":\"usb\",\"parentdev\":\"2-2.1:1.0\",\"stats64\":{\"rx\":{\"bytes\":43537,\"packets\":5774,\"errors\":0,\"dropped\":0,\"over_errors\":0,\"multicast\":0},\"tx\":{\"bytes\":3885,\"packets\":682,\"errors\":0,\"dropped\":0,\"carrier_errors\":0,\"collisions\":0}}}]\n",
+      "stderr": ""
+    }
+  },
+  "services": {
+    "returncode": 0,
+    "stdout": "active\nactive\nactive\nactive\n",
+    "stderr": ""
+  },
+  "enabled": {
+    "returncode": 0,
+    "stdout": "enabled\nenabled\n",
+    "stderr": ""
+  },
+  "network": {
+    "returncode": 0,
+    "stdout": "● 4: can0               \n             Link File: /etc/systemd/network/60-can0.link\n          Network File: /etc/systemd/network/60-can0.network\n                  Type: can\n                 State: carrier (configured)\n          Online state: unknown\n                  Path: pci-0000:02:00.0-usb-0:2.1:1.0\n                Driver: gs_usb\n                Vendor: OpenMoko, Inc.\n                 Model: Geschwister Schneider CAN adapter\n                   MTU: 16\n                 QDisc: pfifo_fast\n  Queue Length (Tx/Rx): 1/1\n     Activation Policy: up\n   Required For Online: no\n\nDec 10 08:44:06 8104 systemd-networkd[845]: can0: Gained carrier\nDec 10 08:44:24 8104 systemd-networkd[845]: can0: Re-configuring with /etc/systemd/network/60-can0.network\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Link DOWN\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Lost carrier\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Link UP\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Gained carrier\nDec 10 08:45:50 8104 systemd-networkd[845]: can0: Link DOWN\nDec 10 08:45:50 8104 systemd-networkd[845]: can0: Lost carrier\nDec 10 08:45:51 8104 systemd-networkd[845]: can0: Link UP\nDec 10 08:45:51 8104 systemd-networkd[845]: can0: Gained carrier\n",
+    "stderr": ""
+  },
+  "config_hash": {
+    "returncode": 0,
+    "stdout": "e24eef8cab8593c50c0c2d2f957aa88cd36013b88a98df42c133491b416215da  /home/klipper/printer_data/config/printer.cfg\n",
+    "stderr": ""
+  },
+  "log_tail": {
+    "returncode": 0,
+    "stdout": "\tRESUME_BASE {get_params}\n\n[gcode_macro CANCEL_PRINT]\ndescription = Cancel the actual running print\nrename_existing = CANCEL_PRINT_BASE\ngcode = \n\tTURN_OFF_HEATERS\n\tCANCEL_PRINT_BASE\n\n[duplicate_pin_override]\npins = PA6,PB9\n=======================\nExtruder max_extrude_ratio=0.266081\nmcu 'mcu': Starting CAN connect\nCreated a socket\nwebhooks client 140637047136672: New connection\nwebhooks client 140637047136672: Client info {'program': 'Moonraker', 'version': '?'}\nmcu 'mcu': got {'oid': 20, 'next_clock': 2066412416, 'values': b'h|', '#name': 'analog_in_state', '#sent_time': 63686.424065712, '#receive_time': 63686.436741766}\nmcu 'mcu': got {'oid': 22, 'next_clock': 2070012416, 'values': b'\\xb9\\x1c', '#name': 'analog_in_state', '#sent_time': 63686.424065712, '#receive_time': 63686.457179202}\nmcu 'mcu': got {'oid': 31, 'next_clock': 2086212416, 'values': b'\\xe5\\x7f', '#name': 'analog_in_state', '#sent_time': 63686.529614417, '#receive_time': 63686.546893983}\nmcu 'mcu': got {'oid': 20, 'next_clock': 2120412416, 'values': b'i|', '#name': 'analog_in_state', '#sent_time': 63686.687641776, '#receive_time': 63686.736805822}\nmcu 'mcu': got {'oid': 22, 'next_clock': 2124012416, 'values': b'\\xbd\\x1c', '#name': 'analog_in_state', '#sent_time': 63686.7406877, '#receive_time': 63686.757610818}\nmcu 'mcu': got {'oid': 31, 'next_clock': 2140212416, 'values': b'\\xe2\\x7f', '#name': 'analog_in_state', '#sent_time': 63686.793348572, '#receive_time': 63686.847191548}\nLoaded MCU 'mcu' 156 commands (v0.13.0-768-gad425fc2 / gcc: (15:10.3-2021.07-4) 10.3.1 20210621 (release) binutils: (2.38-3ubuntu1+15build1) 2.38)\nMCU 'mcu' config: ADC_MAX=4095 BUS_PINS_i2c1=PB6,PB7 BUS_PINS_i2c1a=PB8,PB9 BUS_PINS_i2c2=PB10,PB11 BUS_PINS_i2c3=PA8,PC9 BUS_PINS_sdio=PC12,PD2,PC8,PC9,PC10,PC11 BUS_PINS_spi1=PA6,PA7,PA5 BUS_PINS_spi1_PA6_PA7_PA5=PA6,PA7,PA5 BUS_PINS_spi1_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi1a=PB4,PB5,PB3 BUS_PINS_spi2=PB14,PB15,PB13 BUS_PINS_spi2_PB14_PB15_PB13=PB14,PB15,PB13 BUS_PINS_spi2_PC2_PC3_PB10=PC2,PC3,PB10 BUS_PINS_spi2_PI2_PI3_PI1=PI2,PI3,PI1 BUS_PINS_spi2a=PC2,PC3,PB10 BUS_PINS_spi2b=PI2,PI3,PI1 BUS_PINS_spi3=PB4,PB5,PB3 BUS_PINS_spi3_PB4_PB5_PB3=PB4,PB5,PB3 BUS_PINS_spi3_PC11_PC12_PC10=PC11,PC12,PC10 BUS_PINS_spi3a=PC11,PC12,PC10 BUS_PINS_spi4=PE13,PE14,PE12 BUS_PINS_spi4_PE13_PE14_PE12=PE13,PE14,PE12 CANBUS_BRIDGE=1 CLOCK_FREQ=180000000 INITIAL_PINS=!PA13 MCU=stm32f446xx PWM_MAX=32768 RECEIVE_WINDOW=192 RESERVE_PINS_CAN=PB8,PB9 RESERVE_PINS_USB=PA11,PA12 RESERVE_PINS_crystal=PH0,PH1 STATS_SUMSQ_BASE=256 STEPPER_OPTIMIZED_EDGE=23 STEPPER_STEP_BOTH_EDGE=1\nMCU 'mcu' kconfig: 'CONFIG_LOW_LEVEL_OPTIONS=y\\nCONFIG_MACH_STM32=y\\nCONFIG_MACH_STM32F446=y\\nCONFIG_STM32_FLASH_START_0000=y\\nCONFIG_STM32_CLOCK_REF_12M=y\\nCONFIG_STM32_USBCANBUS_PA11_PA12=y\\nCONFIG_INITIAL_PINS=\"!PA13\"\\n'\nmcu_temperature 'mcu' nominal base=-272.470120 slope=1305.179283\nConfigured MCU 'mcu' (1024 moves)\nTMC stepper_x failed to init: Unable to read tmc uart 'stepper_x' register IFCNT\nTMC stepper_y failed to init: Unable to read tmc uart 'stepper_y' register IFCNT\nStarting heater checks for heater_bed\nStarting heater checks for extruder\nUnable to obtain tmc stepper_x phase\nUnable to obtain tmc stepper_y phase\nStats 63687.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075253581 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1642 bytes_read=6542 bytes_retransmit=9 bytes_invalid=0 send_seq=167 receive_seq=167 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180046492 heater_bed: target=0 temp=0.0 pwm=0.000 apk温度: temp=0.0 print_time=84217.179 buffer_time=0.231 print_stall=0 extruder: target=0 temp=0.0 pwm=0.000 sysload=0.03 cputime=0.392 memavail=1405136\nwebhooks: registering remote method 'shutdown_machine' for connection id: 140637047136672\nwebhooks: registering remote method 'reboot_machine' for connection id: 140637047136672\nwebhooks: registering remote method 'pause_job_queue' for connection id: 140637047136672\nwebhooks: registering remote method 'start_job_queue' for connection id: 140637047136672\nExtruder extruder already active\nStats 63688.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075341558 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1654 bytes_read=6579 bytes_retransmit=9 bytes_invalid=0 send_seq=169 receive_seq=169 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180027947 heater_bed: target=0 temp=0.0 pwm=0.000 apk温度: temp=0.0 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=0.0 pwm=0.000 sysload=0.03 cputime=0.403 memavail=1405136\nStats 63689.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3075429365 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1666 bytes_read=6760 bytes_retransmit=9 bytes_invalid=0 send_seq=171 receive_seq=171 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179998992 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.03 cputime=0.413 memavail=1405148\nStats 63690.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075517136 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1678 bytes_read=6941 bytes_retransmit=9 bytes_invalid=0 send_seq=173 receive_seq=173 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179975607 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.8 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.03 cputime=0.421 memavail=1404896\nStats 63691.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075604924 tx_retries=0 mcu: mcu_awake=0.000 mcu_task_avg=0.000000 mcu_task_stddev=0.000000 bytes_write=1690 bytes_read=7154 bytes_retransmit=9 bytes_invalid=0 send_seq=175 receive_seq=175 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179993777 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.03 cputime=0.428 memavail=1404896\nStats 63692.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075692623 tx_retries=0 mcu: mcu_awake=0.005 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1702 bytes_read=7366 bytes_retransmit=9 bytes_invalid=0 send_seq=177 receive_seq=177 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180003382 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.02 cputime=0.435 memavail=1404896\nStats 63693.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075780483 tx_retries=0 mcu: mcu_awake=0.005 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1714 bytes_read=7547 bytes_retransmit=9 bytes_invalid=0 send_seq=179 receive_seq=179 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180007788 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.02 cputime=0.442 memavail=1404900\nStats 63694.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075868251 tx_retries=0 mcu: mcu_awake=0.005 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1726 bytes_read=7760 bytes_retransmit=9 bytes_invalid=0 send_seq=181 receive_seq=181 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180003982 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.02 cputime=0.449 memavail=1404904\nStats 63695.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3075956010 tx_retries=0 mcu: mcu_awake=0.005 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1738 bytes_read=7957 bytes_retransmit=9 bytes_invalid=0 send_seq=183 receive_seq=183 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180005297 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.0 pwm=0.000 sysload=0.02 cputime=0.455 memavail=1404904\nStats 63696.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3076043755 tx_retries=0 mcu: mcu_awake=0.005 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1750 bytes_read=8138 bytes_retransmit=9 bytes_invalid=0 send_seq=185 receive_seq=185 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180005935 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-46.9 pwm=0.000 sysload=0.02 cputime=0.462 memavail=1404904\nStats 63697.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3076131586 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1762 bytes_read=8366 bytes_retransmit=9 bytes_invalid=0 send_seq=187 receive_seq=187 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180007763 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-54.8 pwm=0.000 sysload=0.02 cputime=0.468 memavail=1404904\nStats 63698.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076219318 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1774 bytes_read=8563 bytes_retransmit=9 bytes_invalid=0 send_seq=189 receive_seq=189 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180007378 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-53.9 pwm=0.000 sysload=0.02 cputime=0.475 memavail=1404904\nStats 63699.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076307125 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1786 bytes_read=8739 bytes_retransmit=9 bytes_invalid=0 send_seq=191 receive_seq=191 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180006934 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.02 cputime=0.481 memavail=1404904\nStats 63700.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076394898 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1798 bytes_read=8942 bytes_retransmit=9 bytes_invalid=0 send_seq=193 receive_seq=193 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180003316 heater_bed: target=0 temp=14.1 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.02 cputime=0.487 memavail=1404904\nStats 63701.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076482711 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1810 bytes_read=9139 bytes_retransmit=9 bytes_invalid=0 send_seq=195 receive_seq=195 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180003689 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.02 cputime=0.493 memavail=1404904\nStats 63702.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076570532 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1822 bytes_read=9335 bytes_retransmit=9 bytes_invalid=0 send_seq=197 receive_seq=197 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180002549 heater_bed: target=0 temp=14.0 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.02 cputime=0.500 memavail=1404908\nStats 63703.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076658241 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1834 bytes_read=9548 bytes_retransmit=9 bytes_invalid=0 send_seq=199 receive_seq=199 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001821 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.02 cputime=0.506 memavail=1404908\nStats 63704.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076745997 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1846 bytes_read=9745 bytes_retransmit=9 bytes_invalid=0 send_seq=201 receive_seq=201 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001724 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.02 cputime=0.513 memavail=1404908\nStats 63705.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076833770 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1858 bytes_read=9926 bytes_retransmit=9 bytes_invalid=0 send_seq=203 receive_seq=203 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000252 heater_bed: target=0 temp=14.1 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.02 cputime=0.519 memavail=1404908\nStats 63706.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3076921604 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1870 bytes_read=10139 bytes_retransmit=9 bytes_invalid=0 send_seq=205 receive_seq=205 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000381 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.02 cputime=0.525 memavail=1404908\nStats 63707.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077009360 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1882 bytes_read=10351 bytes_retransmit=9 bytes_invalid=0 send_seq=207 receive_seq=207 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001326 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.0 pwm=0.000 sysload=0.02 cputime=0.532 memavail=1404908\nStats 63708.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077097150 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1894 bytes_read=10532 bytes_retransmit=9 bytes_invalid=0 send_seq=209 receive_seq=209 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000988 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.02 cputime=0.538 memavail=1404908\nStats 63709.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077184949 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1906 bytes_read=10745 bytes_retransmit=9 bytes_invalid=0 send_seq=211 receive_seq=211 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001437 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.0 pwm=0.000 sysload=0.02 cputime=0.545 memavail=1404908\nStats 63710.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077272716 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1918 bytes_read=10942 bytes_retransmit=9 bytes_invalid=0 send_seq=213 receive_seq=213 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001185 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.02 cputime=0.551 memavail=1404912\nStats 63711.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077360451 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1930 bytes_read=11123 bytes_retransmit=9 bytes_invalid=0 send_seq=215 receive_seq=215 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001423 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-47.4 pwm=0.000 sysload=0.02 cputime=0.557 memavail=1404912\nStats 63712.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077448268 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1942 bytes_read=11351 bytes_retransmit=9 bytes_invalid=0 send_seq=217 receive_seq=217 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001684 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.02 cputime=0.564 memavail=1404912\nStats 63713.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3077536049 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1954 bytes_read=11548 bytes_retransmit=9 bytes_invalid=0 send_seq=219 receive_seq=219 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001983 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.02 cputime=0.571 memavail=1404912\nStats 63714.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077623747 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1966 bytes_read=11729 bytes_retransmit=9 bytes_invalid=0 send_seq=221 receive_seq=221 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180002079 heater_bed: target=0 temp=14.1 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.02 cputime=0.577 memavail=1404700\nStats 63715.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3077711573 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1978 bytes_read=11942 bytes_retransmit=9 bytes_invalid=0 send_seq=223 receive_seq=223 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180002597 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.02 cputime=0.584 memavail=1404700\nStats 63716.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077799284 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=1990 bytes_read=12139 bytes_retransmit=9 bytes_invalid=0 send_seq=225 receive_seq=225 retransmit_seq=2 srtt=0.002 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180002673 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.02 cputime=0.592 memavail=1404700\nStats 63717.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077887326 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2002 bytes_read=12335 bytes_retransmit=9 bytes_invalid=0 send_seq=227 receive_seq=227 retransmit_seq=2 srtt=0.002 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001692 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.02 cputime=0.598 memavail=1389836\nStats 63718.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3077975160 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2014 bytes_read=12548 bytes_retransmit=9 bytes_invalid=0 send_seq=229 receive_seq=229 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001769 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.02 cputime=0.604 memavail=1389836\nStats 63719.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078062894 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2026 bytes_read=12745 bytes_retransmit=9 bytes_invalid=0 send_seq=231 receive_seq=231 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001899 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.02 cputime=0.611 memavail=1389840\nStats 63720.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078150637 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2038 bytes_read=12926 bytes_retransmit=9 bytes_invalid=0 send_seq=233 receive_seq=233 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001746 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.02 cputime=0.617 memavail=1389840\nStats 63721.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3078238436 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2050 bytes_read=13139 bytes_retransmit=9 bytes_invalid=0 send_seq=235 receive_seq=235 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001875 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.02 cputime=0.623 memavail=1389844\nStats 63722.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078326170 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2062 bytes_read=13351 bytes_retransmit=9 bytes_invalid=0 send_seq=237 receive_seq=237 retransmit_seq=2 srtt=0.002 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001958 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.01 cputime=0.629 memavail=1389844\nStats 63723.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078413841 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2074 bytes_read=13526 bytes_retransmit=9 bytes_invalid=0 send_seq=239 receive_seq=239 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001294 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.01 cputime=0.635 memavail=1389844\nStats 63724.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078501581 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2086 bytes_read=13729 bytes_retransmit=9 bytes_invalid=0 send_seq=241 receive_seq=241 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001116 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.641 memavail=1389852\nStats 63725.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3078589310 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2098 bytes_read=13926 bytes_retransmit=9 bytes_invalid=0 send_seq=243 receive_seq=243 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001306 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.01 cputime=0.648 memavail=1389852\nStats 63726.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3078677001 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2110 bytes_read=14107 bytes_retransmit=9 bytes_invalid=0 send_seq=245 receive_seq=245 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180001171 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.01 cputime=0.654 memavail=1389852\nStats 63727.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3078764837 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2122 bytes_read=14335 bytes_retransmit=9 bytes_invalid=0 send_seq=247 receive_seq=247 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000678 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.01 cputime=0.660 memavail=1389852\nStats 63728.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078852626 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2134 bytes_read=14532 bytes_retransmit=9 bytes_invalid=0 send_seq=249 receive_seq=249 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000233 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.666 memavail=1389852\nStats 63729.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3078940465 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2146 bytes_read=14713 bytes_retransmit=9 bytes_invalid=0 send_seq=251 receive_seq=251 retransmit_seq=2 srtt=0.001 rttvar=0.001 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000549 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-46.9 pwm=0.000 sysload=0.01 cputime=0.672 memavail=1389852\nStats 63730.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3079028192 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2158 bytes_read=14926 bytes_retransmit=9 bytes_invalid=0 send_seq=253 receive_seq=253 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000526 heater_bed: target=0 temp=14.1 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.01 cputime=0.679 memavail=1389852\nStats 63731.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079116007 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000005 mcu_task_stddev=0.000004 bytes_write=2170 bytes_read=15123 bytes_retransmit=9 bytes_invalid=0 send_seq=255 receive_seq=255 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000165 heater_bed: target=0 temp=14.1 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.0 pwm=0.000 sysload=0.01 cputime=0.686 memavail=1389852\nStats 63732.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079203724 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2182 bytes_read=15319 bytes_retransmit=9 bytes_invalid=0 send_seq=257 receive_seq=257 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000333 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.693 memavail=1389860\nStats 63733.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079291482 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2194 bytes_read=15532 bytes_retransmit=9 bytes_invalid=0 send_seq=259 receive_seq=259 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000529 heater_bed: target=0 temp=14.1 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.01 cputime=0.700 memavail=1389860\nStats 63734.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079379188 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2206 bytes_read=15729 bytes_retransmit=9 bytes_invalid=0 send_seq=261 receive_seq=261 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000188 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.01 cputime=0.706 memavail=1389864\nStats 63735.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079466961 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2218 bytes_read=15910 bytes_retransmit=9 bytes_invalid=0 send_seq=263 receive_seq=263 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000245 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.712 memavail=1389864\nStats 63736.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3079554743 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2230 bytes_read=16123 bytes_retransmit=9 bytes_invalid=0 send_seq=265 receive_seq=265 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000196 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.01 cputime=0.718 memavail=1389864\nStats 63737.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079642431 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2242 bytes_read=16335 bytes_retransmit=9 bytes_invalid=0 send_seq=267 receive_seq=267 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000147 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.01 cputime=0.724 memavail=1389864\nStats 63738.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079730143 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2254 bytes_read=16516 bytes_retransmit=9 bytes_invalid=0 send_seq=269 receive_seq=269 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000315 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.7 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-51.7 pwm=0.000 sysload=0.01 cputime=0.730 memavail=1389864\nStats 63739.0: gcodein=0 canstat_mcu: bus_state=passive rx_error=0 tx_error=3079817941 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2266 bytes_read=16729 bytes_retransmit=9 bytes_invalid=0 send_seq=271 receive_seq=271 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000415 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.01 cputime=0.737 memavail=1389864\nStats 63740.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079905689 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2278 bytes_read=16926 bytes_retransmit=9 bytes_invalid=0 send_seq=273 receive_seq=273 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000692 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.1 pwm=0.000 sysload=0.01 cputime=0.743 memavail=1389864\nStats 63741.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3079993334 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2296 bytes_read=17140 bytes_retransmit=9 bytes_invalid=0 send_seq=276 receive_seq=276 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000174 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.01 cputime=0.750 memavail=1389864\nStats 63742.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3080081105 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2308 bytes_read=17352 bytes_retransmit=9 bytes_invalid=0 send_seq=278 receive_seq=278 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000159 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-47.4 pwm=0.000 sysload=0.01 cputime=0.756 memavail=1389864\nStats 63743.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3080168887 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2320 bytes_read=17549 bytes_retransmit=9 bytes_invalid=0 send_seq=280 receive_seq=280 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000326 heater_bed: target=0 temp=14.2 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.762 memavail=1389864\nStats 63744.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3080256694 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2332 bytes_read=17746 bytes_retransmit=9 bytes_invalid=0 send_seq=282 receive_seq=282 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000083 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.5 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-50.3 pwm=0.000 sysload=0.01 cputime=0.769 memavail=1389872\nStats 63745.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3080344514 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2344 bytes_read=17943 bytes_retransmit=9 bytes_invalid=0 send_seq=284 receive_seq=284 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=180000053 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.4 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.775 memavail=1389872\nStats 63746.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3080432248 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2356 bytes_read=18140 bytes_retransmit=9 bytes_invalid=0 send_seq=286 receive_seq=286 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999782 heater_bed: target=0 temp=14.4 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-48.5 pwm=0.000 sysload=0.01 cputime=0.782 memavail=1389872\nStats 63747.0: gcodein=0 canstat_mcu: bus_state=off rx_error=0 tx_error=3080520042 tx_retries=0 mcu: mcu_awake=0.002 mcu_task_avg=0.000006 mcu_task_stddev=0.000004 bytes_write=2368 bytes_read=18342 bytes_retransmit=9 bytes_invalid=0 send_seq=288 receive_seq=288 retransmit_seq=2 srtt=0.001 rttvar=0.000 rto=0.025 ready_bytes=0 upcoming_bytes=0 freq=179999594 heater_bed: target=0 temp=14.3 pwm=0.000 apk温度: temp=20.6 print_time=84217.179 buffer_time=0.000 print_stall=0 extruder: target=0 temp=-49.7 pwm=0.000 sysload=0.01 cputime=0.788 memavail=1389872\n",
+    "stderr": ""
+  }
+}

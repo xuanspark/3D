@@ -1,0 +1,18 @@
+# 速率来自已归档的实机固件配置；设备接入后由networkd自动启用。
+[Match]
+Name=can0
+Driver=gs_usb
+
+[Link]
+RequiredForOnline=no
+ActivationPolicy=up
+
+[Network]
+DHCP=no
+LinkLocalAddressing=no
+IPv6AcceptRA=no
+
+[CAN]
+BitRate=1M
+SamplePoint=75%
+RestartSec=100ms

@@ -1,0 +1,124 @@
+{
+  "before": {
+    "print_stats": {
+      "filename": "",
+      "total_duration": 0.0,
+      "print_duration": 0.0,
+      "filament_used": 0.0,
+      "state": "standby",
+      "message": "",
+      "info": {
+        "total_layer": null,
+        "current_layer": null
+      }
+    },
+    "extruder": {
+      "temperature": -50.54,
+      "target": 0.0,
+      "power": 0.0,
+      "can_extrude": false,
+      "pressure_advance": 0.0,
+      "smooth_time": 0.04,
+      "motion_queue": null
+    },
+    "heater_bed": {
+      "temperature": 14.23,
+      "target": 0.0,
+      "power": 0.0
+    }
+  },
+  "device": "/sys/devices/pci0000:00/0000:00:11.0/0000:02:00.0/usb2/2-2/2-2.1/2-2.1:1.0",
+  "driver": "/sys/bus/usb/drivers/gs_usb",
+  "after": [
+    {
+      "ifindex": 4,
+      "ifname": "can0",
+      "flags": [
+        "NOARP",
+        "UP",
+        "LOWER_UP",
+        "ECHO"
+      ],
+      "mtu": 16,
+      "qdisc": "pfifo_fast",
+      "operstate": "UP",
+      "linkmode": "DEFAULT",
+      "group": "default",
+      "txqlen": 128,
+      "link_type": "can",
+      "promiscuity": 0,
+      "min_mtu": 0,
+      "max_mtu": 0,
+      "linkinfo": {
+        "info_kind": "can",
+        "info_data": {
+          "state": "ERROR-ACTIVE",
+          "restart_ms": 100,
+          "bittiming": {
+            "bitrate": 1000000,
+            "sample_point": 0.75,
+            "tq": 62,
+            "prop_seg": 5,
+            "phase_seg1": 6,
+            "phase_seg2": 4,
+            "sjw": 1
+          },
+          "bittiming_const": {
+            "name": "gs_usb",
+            "tseg1": {
+              "min": 1,
+              "max": 16
+            },
+            "tseg2": {
+              "min": 1,
+              "max": 8
+            },
+            "sjw": {
+              "min": 1,
+              "max": 4
+            },
+            "brp": {
+              "min": 1,
+              "max": 1024
+            },
+            "brp_inc": 1
+          },
+          "clock": 48000000
+        },
+        "info_xstats": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        }
+      },
+      "num_tx_queues": 1,
+      "num_rx_queues": 1,
+      "gso_max_size": 65536,
+      "gso_max_segs": 65535,
+      "parentbus": "usb",
+      "parentdev": "2-2.1:1.0",
+      "stats64": {
+        "rx": {
+          "bytes": 272,
+          "packets": 34,
+          "errors": 0,
+          "dropped": 0,
+          "over_errors": 0,
+          "multicast": 0
+        },
+        "tx": {
+          "bytes": 0,
+          "packets": 0,
+          "errors": 0,
+          "dropped": 0,
+          "carrier_errors": 0,
+          "collisions": 0
+        }
+      }
+    }
+  ],
+  "networkctl": "● 4: can0               \n             Link File: /etc/systemd/network/60-can0.link\n          Network File: /etc/systemd/network/60-can0.network\n                  Type: can\n                 State: carrier (configured)\n          Online state: unknown\n                  Path: pci-0000:02:00.0-usb-0:2.1:1.0\n                Driver: gs_usb\n                Vendor: OpenMoko, Inc.\n                 Model: Geschwister Schneider CAN adapter\n                   MTU: 16\n                 QDisc: pfifo_fast\n  Queue Length (Tx/Rx): 1/1\n     Activation Policy: up\n   Required For Online: no\n\nDec 10 08:44:06 8104 systemd-networkd[845]: can0: Gained carrier\nDec 10 08:44:24 8104 systemd-networkd[845]: can0: Re-configuring with /etc/systemd/network/60-can0.network\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Link DOWN\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Lost carrier\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Link UP\nDec 10 08:44:25 8104 systemd-networkd[845]: can0: Gained carrier\nDec 10 08:45:50 8104 systemd-networkd[845]: can0: Link DOWN\nDec 10 08:45:50 8104 systemd-networkd[845]: can0: Lost carrier\nDec 10 08:45:51 8104 systemd-networkd[845]: can0: Link UP\nDec 10 08:45:51 8104 systemd-networkd[845]: can0: Gained carrier"
+}

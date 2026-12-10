@@ -1,0 +1,7 @@
+# 仅匹配USB-CAN接口，不影响管理网卡ens33。
+[Match]
+OriginalName=can0
+Driver=gs_usb
+
+[Link]
+TransmitQueueLength=128
